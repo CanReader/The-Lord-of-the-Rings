@@ -1,5 +1,7 @@
 package lotr;
 
+import java.util.function.UnaryOperator;
+
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DropExperienceBlock;
@@ -47,12 +49,12 @@ public class LOTROres {
 
     // Mineable/needs_*_tool tags are in data/minecraft/tags/block
     private static void ore(String name, int light, int xpMin, int xpMax, boolean tool) {
-        var props = BlockBehaviour.Properties.of().strength(3f, 5f).sound(SoundType.STONE).lightLevel(s -> light);
-        if (tool) {
-            props = props.requiresCorrectToolForDrops();
-        }
         var b = BLOCKS.registerBlock(name,
-                p -> xpMin < 0 ? new Block(p) : new DropExperienceBlock(UniformInt.of(xpMin, xpMax), p), props);
+                p -> xpMin < 0 ? new Block(p) : new DropExperienceBlock(UniformInt.of(xpMin, xpMax), p),
+                (UnaryOperator<BlockBehaviour.Properties>) p -> {
+                    p = p.strength(3f, 5f).sound(SoundType.STONE).lightLevel(s -> light);
+                    return tool ? p.requiresCorrectToolForDrops() : p;
+                });
         ITEMS.registerSimpleBlockItem(name, b);
     }
 }
