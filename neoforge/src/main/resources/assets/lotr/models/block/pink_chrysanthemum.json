@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "lotr:block/rhun_flower_chrys_pink"
+  }
+}
