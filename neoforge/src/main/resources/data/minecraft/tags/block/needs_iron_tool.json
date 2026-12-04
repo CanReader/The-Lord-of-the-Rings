@@ -1,6 +1,10 @@
 {
   "values": [
     "lotr:ore_silver",
-    "lotr:ore_mithril"
+    "lotr:ore_mithril",
+    "lotr:silver_block",
+    "lotr:mithril_block",
+    "lotr:galvorn_block",
+    "lotr:morgul_steel_block"
   ]
 }

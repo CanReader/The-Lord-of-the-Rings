@@ -1,6 +1,14 @@
 {
   "values": [
     "lotr:ore_copper",
-    "lotr:ore_tin"
+    "lotr:ore_tin",
+    "lotr:copper_block",
+    "lotr:tin_block",
+    "lotr:bronze_block",
+    "lotr:orc_steel_block",
+    "lotr:dwarf_steel_block",
+    "lotr:uruk_steel_block",
+    "lotr:blue_dwarf_steel_block",
+    "lotr:black_uruk_steel_block"
   ]
 }
