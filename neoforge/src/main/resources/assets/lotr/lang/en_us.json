@@ -1,0 +1,13 @@
+{
+  "itemGroup.lotr": "Example Mod Tab",
+  "block.lotr.example_block": "Example Block",
+  "item.lotr.example_item": "Example Item",
+
+  "lotr.configuration.title": "Example Mod Configs",
+  "lotr.configuration.section.lotr.common.toml": "Example Mod Configs",
+  "lotr.configuration.section.lotr.common.toml.title": "Example Mod Configs",
+  "lotr.configuration.items": "Item List",
+  "lotr.configuration.logDirtBlock": "Log Dirt Block",
+  "lotr.configuration.magicNumberIntroduction": "Magic Number Text",
+  "lotr.configuration.magicNumber": "Magic Number"
+}
