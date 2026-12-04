@@ -17,6 +17,19 @@
     "lotr:rohan_brick",
     "lotr:gondor_brick_carved",
     "lotr:dwarven_brick",
-    "lotr:mordor_brick_cracked"
+    "lotr:mordor_brick_cracked",
+    "lotr:copper_block",
+    "lotr:tin_block",
+    "lotr:silver_block",
+    "lotr:mithril_block",
+    "lotr:bronze_block",
+    "lotr:orc_steel_block",
+    "lotr:dwarf_steel_block",
+    "lotr:galvorn_block",
+    "lotr:uruk_steel_block",
+    "lotr:morgul_steel_block",
+    "lotr:blue_dwarf_steel_block",
+    "lotr:black_uruk_steel_block",
+    "lotr:elf_steel_block"
   ]
 }
