@@ -3,6 +3,20 @@
     "lotr:ore_copper",
     "lotr:ore_tin",
     "lotr:ore_silver",
-    "lotr:ore_mithril"
+    "lotr:ore_mithril",
+    "lotr:mordor_rock",
+    "lotr:gondor_rock",
+    "lotr:rohan_rock",
+    "lotr:blue_rock",
+    "lotr:red_rock",
+    "lotr:chalk",
+    "lotr:mordor_brick",
+    "lotr:gondor_brick",
+    "lotr:gondor_brick_mossy",
+    "lotr:gondor_brick_cracked",
+    "lotr:rohan_brick",
+    "lotr:gondor_brick_carved",
+    "lotr:dwarven_brick",
+    "lotr:mordor_brick_cracked"
   ]
 }
