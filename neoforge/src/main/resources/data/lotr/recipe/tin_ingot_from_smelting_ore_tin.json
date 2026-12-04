@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "group": "tin_ingot",
+  "ingredient": "lotr:ore_tin",
+  "result": {
+    "id": "lotr:tin_ingot"
+  }
+}
