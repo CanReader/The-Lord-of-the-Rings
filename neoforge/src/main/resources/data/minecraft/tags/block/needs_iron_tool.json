@@ -1,6 +1,16 @@
 {
   "values": [
     "lotr:ore_silver",
-    "lotr:ore_mithril"
+    "lotr:ore_mithril",
+    "lotr:ore_topaz",
+    "lotr:ore_amethyst",
+    "lotr:ore_sapphire",
+    "lotr:ore_ruby",
+    "lotr:ore_amber",
+    "lotr:ore_diamond",
+    "lotr:ore_opal",
+    "lotr:ore_emerald",
+    "lotr:ore_quendite",
+    "lotr:ore_gulduril"
   ]
 }

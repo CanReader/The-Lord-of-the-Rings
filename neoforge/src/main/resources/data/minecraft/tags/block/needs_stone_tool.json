@@ -1,6 +1,8 @@
 {
   "values": [
     "lotr:ore_copper",
-    "lotr:ore_tin"
+    "lotr:ore_tin",
+    "lotr:ore_glowstone",
+    "lotr:ore_morgul_iron"
   ]
 }
