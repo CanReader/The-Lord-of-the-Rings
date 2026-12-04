@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "group": "copper_ingot",
+  "ingredient": "lotr:ore_copper",
+  "result": {
+    "id": "lotr:copper_ingot"
+  }
+}

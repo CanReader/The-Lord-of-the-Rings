@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "group": "silver_ingot",
+  "ingredient": "lotr:ore_silver",
+  "result": {
+    "id": "lotr:silver_ingot"
+  }
+}
