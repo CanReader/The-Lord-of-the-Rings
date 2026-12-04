@@ -6878,5 +6878,10 @@
   "block.lotr.black_uruk_steel_block": "Block of Black Uruk Steel",
   "item.lotr.black_uruk_steel_ingot": "Black Uruk Steel Ingot",
   "block.lotr.elf_steel_block": "Block of Elven Steel",
-  "item.lotr.elf_steel_ingot": "Elven Steel Ingot"
+  "item.lotr.elf_steel_ingot": "Elven Steel Ingot",
+  "item.lotr.sword_mithril": "Mithril Sword",
+  "item.lotr.pickaxe_mithril": "Mithril Pickaxe",
+  "item.lotr.axe_mithril": "Mithril Axe",
+  "item.lotr.shovel_mithril": "Mithril Shovel",
+  "item.lotr.hoe_mithril": "Mithril Hoe"
 }
