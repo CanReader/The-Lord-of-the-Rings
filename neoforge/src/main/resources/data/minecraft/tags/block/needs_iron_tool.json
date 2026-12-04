@@ -11,6 +11,10 @@
     "lotr:ore_opal",
     "lotr:ore_emerald",
     "lotr:ore_quendite",
-    "lotr:ore_gulduril"
+    "lotr:ore_gulduril",
+    "lotr:silver_block",
+    "lotr:mithril_block",
+    "lotr:galvorn_block",
+    "lotr:morgul_steel_block"
   ]
 }

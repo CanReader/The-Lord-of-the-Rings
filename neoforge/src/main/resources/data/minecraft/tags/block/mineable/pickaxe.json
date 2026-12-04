@@ -33,6 +33,19 @@
     "lotr:ore_sulfur",
     "lotr:ore_saltpeter",
     "lotr:ore_morgul_iron",
-    "lotr:ore_salt"
+    "lotr:ore_salt",
+    "lotr:copper_block",
+    "lotr:tin_block",
+    "lotr:silver_block",
+    "lotr:mithril_block",
+    "lotr:bronze_block",
+    "lotr:orc_steel_block",
+    "lotr:dwarf_steel_block",
+    "lotr:galvorn_block",
+    "lotr:uruk_steel_block",
+    "lotr:morgul_steel_block",
+    "lotr:blue_dwarf_steel_block",
+    "lotr:black_uruk_steel_block",
+    "lotr:elf_steel_block"
   ]
 }
