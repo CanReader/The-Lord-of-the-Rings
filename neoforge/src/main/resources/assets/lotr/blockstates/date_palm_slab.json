@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/date_palm_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/date_palm_planks"
+    },
+    "type=top": {
+      "model": "lotr:block/date_palm_slab_top"
+    }
+  }
+}

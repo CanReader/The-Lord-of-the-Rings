@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/lebethron_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/lebethron_planks"
+    },
+    "type=top": {
+      "model": "lotr:block/lebethron_slab_top"
+    }
+  }
+}
