@@ -6815,5 +6815,16 @@
   "lotr.road.JungleMangroveRoad": "Taurethrim Road",
   "lotr.road.JungleDeepRoad": "Deep Jungle Road",
   "lotr.road.JungleWestEastRoad": "Taurethrim Road",
-  "lotr.road.JungleLakeRoad": "Old Taurethrim Road"
+  "lotr.road.JungleLakeRoad": "Old Taurethrim Road",
+  "block.lotr.ore_copper": "Copper Ore",
+  "block.lotr.ore_tin": "Tin Ore",
+  "block.lotr.ore_silver": "Silver Ore",
+  "block.lotr.ore_mithril": "Mithril Ore",
+  "item.lotr.copper_ingot": "Copper Ingot",
+  "item.lotr.tin_ingot": "Tin Ingot",
+  "item.lotr.silver_ingot": "Silver Ingot",
+  "item.lotr.mithril_ingot": "Mithril Ingot",
+  "item.lotr.silver_nugget": "Silver Nugget",
+  "item.lotr.mithril_nugget": "Mithril Nugget",
+  "itemGroup.lotr": "The Lord of the Rings Mod"
 }
