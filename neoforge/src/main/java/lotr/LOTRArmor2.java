@@ -1,12 +1,14 @@
 package lotr;
 
 import java.util.Map;
+import java.util.function.Supplier;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.equipment.ArmorMaterial;
@@ -64,11 +66,14 @@ public class LOTRArmor2 {
         horse("rhun_gold", 0.6f);
         horse("rivendell", 0.6f);
         horse("umbar", 0.6f);
-        // shortcut: plain items until the LOTR warg/elk/rhino/boar mounts exist to wear them
-        for (String id : new String[] {"warg_armor_uruk", "warg_armor_mordor", "warg_armor_angmar", "elk_armor_wood_elven",
-                "rhino_armor_half_troll", "boar_armor_dwarven", "boar_armor_blue_dwarven"}) {
+        // shortcut: plain items until the LOTR warg mount exists to wear them
+        for (String id : new String[] {"warg_armor_uruk", "warg_armor_mordor", "warg_armor_angmar"}) {
             ITEMS.registerSimpleItem(id, p -> p.stacksTo(1));
         }
+        mountArmor("elk_armor_wood_elven", 0.6f, "elk_wood_elven", LOTRAnimals1.ELK);
+        mountArmor("rhino_armor_half_troll", 0.5f, "rhino_half_troll", LOTRAnimals1.RHINO);
+        mountArmor("boar_armor_dwarven", 0.7f, "boar_dwarven", LOTRAnimals1.BOAR);
+        mountArmor("boar_armor_blue_dwarven", 0.7f, "boar_blue_dwarven", LOTRAnimals1.BOAR);
     }
 
     public LOTRArmor2(IEventBus modBus) {
@@ -122,5 +127,14 @@ public class LOTRArmor2 {
         // horseArmor() ignores durability and the repair tag: old mount armor was undamageable
         ArmorMaterial m = material(0, prot, 0, n, "horse_" + n);
         ITEMS.registerSimpleItem("horse_armor_" + n, p -> p.horseArmor(m));
+    }
+
+    /** LOTRItemMountArmor for one LOTR mount: horse-armor behaviour, but only that animal may wear it. */
+    private static void mountArmor(String id, float prot, String asset, Supplier<? extends EntityType<?>> mount) {
+        ArmorMaterial m = material(0, prot, 0, "none", asset);
+        ITEMS.registerSimpleItem(id, p -> p.attributes(m.createAttributes(ArmorType.BODY)).stacksTo(1).component(DataComponents.EQUIPPABLE,
+                Equippable.builder(EquipmentSlot.BODY).setEquipSound(SoundEvents.HORSE_ARMOR).setAsset(m.assetId())
+                        .setAllowedEntities(mount.get()).setDamageOnHurt(false).setCanBeSheared(true)
+                        .setShearingSound(SoundEvents.HORSE_ARMOR_UNEQUIP).build()));
     }
 }

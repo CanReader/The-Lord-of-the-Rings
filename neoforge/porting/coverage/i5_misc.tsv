@@ -66,7 +66,7 @@ pouch	0	pouch_small	placeholder	pouch inventory/GUI missing; dyeing ported (vani
 pouch	1	pouch_medium	placeholder	pouch inventory/GUI missing; dyeing ported (vanilla crafting_dye, dye tint, cauldron un-dye); faction pouch recipes missing
 pouch	2	pouch_large	placeholder	pouch inventory/GUI missing; dyeing ported (vanilla crafting_dye, dye tint, cauldron un-dye); faction pouch recipes missing
 hobbitPipe	SmokeColour 0-16	hobbit_pipe	placeholder	smoke mechanic missing (use action, smoke particles, magic smoke); smoke-colour dye recipe missing; durability 300 kept
-spawnEgg	entity ids	spawn_egg	placeholder	the ported small animals have their own eggs (lotr:<mob>_spawn_egg, LOTRAnimals2, old egg colours as item tints); this generic item stays for LOTR NPCs and the other animals until they exist
+spawnEgg	entity ids	spawn_egg	placeholder	the ported small and land animals have their own eggs (lotr:<mob>_spawn_egg, LOTRAnimals1/LOTRAnimals2, old egg colours as item tints); this generic item stays for LOTR NPCs and the other animals until they exist
 structureSpawner	structure ids	structure_spawner	placeholder	no LOTR structures yet; all per-structure metas collapse here; overlay untinted
 dye	0	dye_elanor	ported	vanilla DyeItem, DyeColor.YELLOW (old ore-dict dyeYellow); in c:dyes/yellow + minecraft:dyes
 dye	1	dye_niphredil	ported	vanilla DyeItem, DyeColor.WHITE (old ore-dict dyeWhite); in c:dyes/white + minecraft:dyes
