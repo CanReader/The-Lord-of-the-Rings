@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:dalish_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:dale_brick",
+    [
+      "minecraft:vine",
+      "lotr:willow_vines",
+      "lotr:mirkwood_vines"
+    ]
+  ],
+  "result": {
+    "id": "lotr:dale_brick_mossy",
+    "count": 1
+  }
+}

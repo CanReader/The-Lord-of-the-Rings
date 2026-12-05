@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:haradric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XYX",
+    " Z "
+  ],
+  "key": {
+    "X": "#c:rods/wooden",
+    "Y": "minecraft:leather",
+    "Z": "lotr:helmet_near_harad"
+  },
+  "result": {
+    "id": "lotr:helmet_near_harad_warlord",
+    "count": 1
+  }
+}

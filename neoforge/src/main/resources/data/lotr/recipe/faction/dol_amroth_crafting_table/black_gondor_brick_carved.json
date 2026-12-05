@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_amroth_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:numenorean_brick"
+  },
+  "result": {
+    "id": "lotr:black_gondor_brick_carved",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morwaith_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "YY"
+  ],
+  "key": {
+    "X": "#minecraft:planks",
+    "Y": "lotr:red_clay"
+  },
+  "result": {
+    "id": "lotr:morwaith_crafting_table",
+    "count": 1
+  }
+}

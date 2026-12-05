@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:obsidian_shard"
+  },
+  "result": {
+    "id": "minecraft:obsidian",
+    "count": 1
+  }
+}

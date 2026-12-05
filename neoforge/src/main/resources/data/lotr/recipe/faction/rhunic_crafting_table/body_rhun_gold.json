@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rhunic_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:gilded_iron"
+  },
+  "result": {
+    "id": "lotr:body_rhun_gold",
+    "count": 1
+  }
+}

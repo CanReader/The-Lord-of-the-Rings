@@ -1,0 +1,14 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:hobbit_crafting_table",
+  "category": "misc",
+  "ingredients": [
+    "lotr:maple_syrup",
+    "lotr:hobbit_pancake",
+    "lotr:hobbit_pancake"
+  ],
+  "result": {
+    "id": "lotr:hobbit_pancake_maple_syrup",
+    "count": 2
+  }
+}

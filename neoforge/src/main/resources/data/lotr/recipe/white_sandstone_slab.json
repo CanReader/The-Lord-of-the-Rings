@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:white_sandstone"
+  },
+  "result": {
+    "id": "lotr:white_sandstone_slab",
+    "count": 6
+  }
+}

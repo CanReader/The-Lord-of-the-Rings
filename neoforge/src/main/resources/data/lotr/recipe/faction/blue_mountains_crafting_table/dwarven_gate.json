@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:blue_mountains_crafting_table",
+  "category": "building",
+  "pattern": [
+    "ZYZ",
+    "YXY",
+    "ZYZ"
+  ],
+  "key": {
+    "X": "lotr:gate_gear",
+    "Y": "lotr:dwarven_brick",
+    "Z": "lotr:blue_dwarf_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:dwarven_gate",
+    "count": 4
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:shire_pine_leaves"
+  },
+  "result": {
+    "id": "lotr:fallen_shire_pine_leaves",
+    "count": 6
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:ranger_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:arnor_brick"
+  },
+  "result": {
+    "id": "lotr:arnor_brick_carved",
+    "count": 1
+  }
+}

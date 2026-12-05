@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:uruk_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:uruk_brick"
+  },
+  "result": {
+    "id": "lotr:uruk_brick_stairs",
+    "count": 4
+  }
+}

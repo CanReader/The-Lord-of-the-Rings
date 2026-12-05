@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "key": {
+    "X": "#minecraft:wool",
+    "Y": "lotr:mallorn_stick",
+    "Z": "lotr:mallorn_planks"
+  },
+  "result": {
+    "id": "lotr:banner_lothlorien",
+    "count": 1
+  }
+}

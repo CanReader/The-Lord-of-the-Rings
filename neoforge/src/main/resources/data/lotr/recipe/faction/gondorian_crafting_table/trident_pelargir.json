@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "misc",
+  "pattern": [
+    " XX",
+    " YX",
+    "Y  "
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:trident_pelargir",
+    "count": 1
+  }
+}

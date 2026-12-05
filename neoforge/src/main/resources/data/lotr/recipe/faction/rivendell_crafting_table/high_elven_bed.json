@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rivendell_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "YYY"
+  ],
+  "key": {
+    "X": "#minecraft:wool",
+    "Y": "#minecraft:planks"
+  },
+  "result": {
+    "id": "lotr:high_elven_bed",
+    "count": 1
+  }
+}

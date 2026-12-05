@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": "lotr:gondor_rock"
+  },
+  "result": {
+    "id": "lotr:smooth_gondor_rock",
+    "count": 2
+  }
+}

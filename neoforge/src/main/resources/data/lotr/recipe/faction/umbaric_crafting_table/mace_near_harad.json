@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " XX",
+    " XX",
+    "Y  "
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:mace_near_harad",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:angmar_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:angmar_pillar"
+  },
+  "result": {
+    "id": "lotr:angmar_pillar_slab",
+    "count": 6
+  }
+}

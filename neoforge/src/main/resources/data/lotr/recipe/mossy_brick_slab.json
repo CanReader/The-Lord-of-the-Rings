@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:brick_mossy"
+  },
+  "result": {
+    "id": "lotr:mossy_brick_slab",
+    "count": 6
+  }
+}

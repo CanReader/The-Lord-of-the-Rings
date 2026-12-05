@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_guldur_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:orc_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:body_dol_guldur",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rhunic_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:rhun_brick_flowers"
+  },
+  "result": {
+    "id": "lotr:rhun_brick_flowers_wall",
+    "count": 6
+  }
+}

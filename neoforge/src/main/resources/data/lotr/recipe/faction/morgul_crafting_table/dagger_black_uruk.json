@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morgul_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "Y"
+  ],
+  "key": {
+    "X": "lotr:black_uruk_steel_ingot",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:dagger_black_uruk",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:galadhrim_brick"
+  },
+  "result": {
+    "id": "lotr:galadhrim_brick_carved",
+    "count": 1
+  }
+}

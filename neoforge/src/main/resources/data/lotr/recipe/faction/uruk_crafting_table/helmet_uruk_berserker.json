@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:uruk_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XYX",
+    " Z "
+  ],
+  "key": {
+    "X": "lotr:uruk_steel_ingot",
+    "Y": "#c:dyes/white",
+    "Z": "lotr:helmet_uruk"
+  },
+  "result": {
+    "id": "lotr:helmet_uruk_berserker",
+    "count": 1
+  }
+}

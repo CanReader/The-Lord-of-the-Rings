@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "key": {
+    "X": "#c:ingots/gold",
+    "Y": "lotr:copper_ingot"
+  },
+  "result": {
+    "id": "minecraft:clock",
+    "count": 1
+  }
+}

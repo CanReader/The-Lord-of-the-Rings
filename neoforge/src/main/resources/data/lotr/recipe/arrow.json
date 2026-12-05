@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "key": {
+    "X": [
+      "minecraft:flint",
+      "lotr:rhino_horn",
+      "lotr:kine_araw_horn",
+      "lotr:horn"
+    ],
+    "Y": "#c:rods/wooden",
+    "Z": "#c:feathers"
+  },
+  "result": {
+    "id": "minecraft:arrow",
+    "count": 4
+  }
+}

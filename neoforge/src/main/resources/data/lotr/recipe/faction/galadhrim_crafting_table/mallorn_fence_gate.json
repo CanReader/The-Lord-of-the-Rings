@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XYX",
+    "XYX"
+  ],
+  "key": {
+    "X": "lotr:mallorn_stick",
+    "Y": "lotr:mallorn_planks"
+  },
+  "result": {
+    "id": "lotr:mallorn_fence_gate",
+    "count": 1
+  }
+}

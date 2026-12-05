@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "Y Y",
+    "X X"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": [
+      "lotr:iron_nugget",
+      "minecraft:iron_nugget"
+    ]
+  },
+  "result": {
+    "id": "minecraft:chainmail_boots",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "YYY",
+    "XXX"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "minecraft:leather"
+  },
+  "result": {
+    "id": "lotr:body_lossarnach",
+    "count": 1
+  }
+}

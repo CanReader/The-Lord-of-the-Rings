@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:plum_planks"
+  },
+  "result": {
+    "id": "lotr:plum_slab",
+    "count": 6
+  }
+}

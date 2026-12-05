@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rivendell_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:high_elven_brick"
+  },
+  "result": {
+    "id": "lotr:high_elven_brick_carved",
+    "count": 1
+  }
+}

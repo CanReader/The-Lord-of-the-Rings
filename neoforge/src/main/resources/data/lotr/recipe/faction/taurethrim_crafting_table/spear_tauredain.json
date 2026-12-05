@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:taurethrim_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "  X",
+    " Y ",
+    "Y  "
+  ],
+  "key": {
+    "X": "lotr:obsidian_shard",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:spear_tauredain",
+    "count": 1
+  }
+}

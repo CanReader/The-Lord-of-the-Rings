@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:mallorn_planks"
+  },
+  "result": {
+    "id": "lotr:mallorn_door",
+    "count": 1
+  }
+}

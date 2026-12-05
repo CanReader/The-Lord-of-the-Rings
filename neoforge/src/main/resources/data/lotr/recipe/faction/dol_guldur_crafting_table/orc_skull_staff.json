@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_guldur_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "Y",
+    "Y"
+  ],
+  "key": {
+    "X": "minecraft:skeleton_skull",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:orc_skull_staff",
+    "count": 1
+  }
+}

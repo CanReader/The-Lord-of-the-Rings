@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": [
+      "minecraft:clay_ball",
+      "lotr:red_clay_ball"
+    ]
+  },
+  "result": {
+    "id": "lotr:clay_plate",
+    "count": 2
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:half_troll_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "XYX",
+    "XYX"
+  ],
+  "key": {
+    "X": "lotr:gemsbok_hide",
+    "Y": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:body_half_troll",
+    "count": 1
+  }
+}

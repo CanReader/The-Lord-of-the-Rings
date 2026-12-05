@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:lindon_crafting_table",
+  "category": "building",
+  "pattern": [
+    "ZYZ",
+    "YXY",
+    "ZYZ"
+  ],
+  "key": {
+    "X": "lotr:gate_gear",
+    "Y": "#minecraft:planks",
+    "Z": "lotr:elf_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:high_elven_gate",
+    "count": 4
+  }
+}

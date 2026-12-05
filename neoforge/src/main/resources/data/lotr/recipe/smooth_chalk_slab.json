@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:smooth_chalk"
+  },
+  "result": {
+    "id": "lotr:smooth_chalk_slab",
+    "count": 6
+  }
+}

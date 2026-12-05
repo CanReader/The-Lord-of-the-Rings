@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_amroth_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "lotr:boots_dol_amroth",
+    "count": 1
+  }
+}

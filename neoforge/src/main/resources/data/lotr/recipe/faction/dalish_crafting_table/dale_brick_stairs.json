@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dalish_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:dale_brick"
+  },
+  "result": {
+    "id": "lotr:dale_brick_stairs",
+    "count": 4
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "XA",
+    "Y ",
+    "Z "
+  ],
+  "key": {
+    "X": "#minecraft:wool",
+    "Y": "#c:rods/wooden",
+    "Z": "#minecraft:planks",
+    "A": "lotr:blackroot"
+  },
+  "result": {
+    "id": "lotr:banner_blackroot_vale",
+    "count": 1
+  }
+}

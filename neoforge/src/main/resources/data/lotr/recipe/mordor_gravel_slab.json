@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:mordor_gravel"
+  },
+  "result": {
+    "id": "lotr:mordor_gravel_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "XYX"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "#c:dyes/black"
+  },
+  "result": {
+    "id": "lotr:helmet_blackroot",
+    "count": 1
+  }
+}

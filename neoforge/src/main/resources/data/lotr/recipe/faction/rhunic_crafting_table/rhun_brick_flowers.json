@@ -1,0 +1,13 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:rhunic_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:rhun_brick",
+    "lotr:orange_chrysanthemum"
+  ],
+  "result": {
+    "id": "lotr:rhun_brick_flowers",
+    "count": 1
+  }
+}

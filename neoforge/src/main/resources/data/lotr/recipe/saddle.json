@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    "Y Y"
+  ],
+  "key": {
+    "X": "minecraft:leather",
+    "Y": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "minecraft:saddle",
+    "count": 1
+  }
+}

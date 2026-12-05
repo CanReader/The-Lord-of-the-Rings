@@ -1,0 +1,15 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:half_troll_crafting_table",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "minecraft:rotten_flesh",
+    "#c:bones",
+    "minecraft:dirt"
+  ],
+  "result": {
+    "id": "lotr:torog_stew",
+    "count": 1
+  }
+}

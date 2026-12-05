@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "ingredient": "lotr:pipeweed_leaf",
+  "result": {
+    "id": "lotr:pipeweed",
+    "count": 1
+  }
+}

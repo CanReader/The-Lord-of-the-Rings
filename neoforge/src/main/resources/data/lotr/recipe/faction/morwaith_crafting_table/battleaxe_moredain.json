@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morwaith_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "XYX",
+    " Y "
+  ],
+  "key": {
+    "X": "lotr:rhino_horn",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:battleaxe_moredain",
+    "count": 1
+  }
+}

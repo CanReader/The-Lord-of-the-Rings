@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:mahogany_log"
+  ],
+  "result": {
+    "id": "lotr:mahogany_planks",
+    "count": 4
+  }
+}

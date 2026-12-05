@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dalish_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " XY",
+    "X Y",
+    " XY"
+  ],
+  "key": {
+    "X": "#c:rods/wooden",
+    "Y": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:dale_bow",
+    "count": 1
+  }
+}

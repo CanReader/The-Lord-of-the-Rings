@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:taurethrim_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "key": {
+    "X": "lotr:obsidian_shard",
+    "Y": "#c:rods/wooden",
+    "Z": "#c:feathers"
+  },
+  "result": {
+    "id": "lotr:tauredain_dart",
+    "count": 4
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:smooth_blue_rock"
+  },
+  "result": {
+    "id": "lotr:smooth_blue_rock_slab",
+    "count": 6
+  }
+}

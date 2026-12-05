@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA",
+    "BCB",
+    "DDD"
+  ],
+  "key": {
+    "A": "minecraft:milk_bucket",
+    "B": "lotr:banana",
+    "C": "#minecraft:eggs",
+    "D": "minecraft:wheat"
+  },
+  "result": {
+    "id": "lotr:banana_cake",
+    "count": 1
+  }
+}

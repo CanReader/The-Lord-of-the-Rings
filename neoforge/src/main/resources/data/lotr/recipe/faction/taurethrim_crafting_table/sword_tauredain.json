@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:taurethrim_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XZX",
+    "XZX",
+    " Y "
+  ],
+  "key": {
+    "X": "lotr:obsidian_shard",
+    "Y": "#c:rods/wooden",
+    "Z": "#minecraft:planks"
+  },
+  "result": {
+    "id": "lotr:sword_tauredain",
+    "count": 1
+  }
+}

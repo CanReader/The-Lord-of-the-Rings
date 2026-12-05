@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:blue_mountains_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "YY"
+  ],
+  "key": {
+    "X": "#minecraft:planks",
+    "Y": "lotr:blue_rock_brick"
+  },
+  "result": {
+    "id": "lotr:blue_mountains_crafting_table",
+    "count": 1
+  }
+}

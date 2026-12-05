@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:haradric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "lotr:bronze_ingot"
+  },
+  "result": {
+    "id": "lotr:legs_near_harad",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:angmar_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:orc_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:orc_steel_bars",
+    "count": 16
+  }
+}

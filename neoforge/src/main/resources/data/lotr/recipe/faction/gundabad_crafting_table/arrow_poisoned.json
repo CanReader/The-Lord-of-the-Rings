@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gundabad_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "key": {
+    "X": "minecraft:arrow",
+    "Y": "lotr:bottle_poison"
+  },
+  "result": {
+    "id": "lotr:arrow_poisoned",
+    "count": 4
+  }
+}

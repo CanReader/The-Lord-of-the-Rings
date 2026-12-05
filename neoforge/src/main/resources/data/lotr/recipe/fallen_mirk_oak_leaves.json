@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:mirk_oak_leaves"
+  },
+  "result": {
+    "id": "lotr:fallen_mirk_oak_leaves",
+    "count": 6
+  }
+}
