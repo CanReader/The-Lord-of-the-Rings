@@ -1,0 +1,21 @@
+{
+  "values": [
+    "lotr:quendite_block",
+    "lotr:naurite_block",
+    "lotr:gulduril_block",
+    "lotr:sulfur_block",
+    "lotr:saltpeter_block",
+    "lotr:gilded_iron_block",
+    "lotr:salt_block",
+    "lotr:topaz_block",
+    "lotr:amethyst_block",
+    "lotr:sapphire_block",
+    "lotr:ruby_block",
+    "lotr:amber_block",
+    "lotr:diamond_block",
+    "lotr:pearl_block",
+    "lotr:opal_block",
+    "lotr:coral_block",
+    "lotr:emerald_block"
+  ]
+}

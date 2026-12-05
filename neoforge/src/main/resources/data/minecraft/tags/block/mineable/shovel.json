@@ -18,6 +18,17 @@
     "lotr:white_sand_slab",
     "lotr:gravel_slab",
     "lotr:mordor_gravel_slab",
-    "lotr:obsidian_gravel_slab"
+    "lotr:obsidian_gravel_slab",
+    "lotr:remains",
+    "lotr:mordor_gravel",
+    "lotr:gravel",
+    "lotr:obsidian_gravel",
+    "lotr:white_sand",
+    "lotr:red_clay",
+    "lotr:wattle_and_daub",
+    "lotr:termite_mound",
+    "lotr:infested_termite_mound",
+    "lotr:quagmire",
+    "lotr:waste_block"
   ]
 }

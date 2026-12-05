@@ -15,6 +15,18 @@
     "lotr:silver_block",
     "lotr:mithril_block",
     "lotr:galvorn_block",
-    "lotr:morgul_steel_block"
+    "lotr:morgul_steel_block",
+    "lotr:quendite_block",
+    "lotr:gulduril_block",
+    "lotr:topaz_block",
+    "lotr:amethyst_block",
+    "lotr:sapphire_block",
+    "lotr:ruby_block",
+    "lotr:amber_block",
+    "lotr:diamond_block",
+    "lotr:pearl_block",
+    "lotr:opal_block",
+    "lotr:emerald_block",
+    "lotr:ore_gulduril_mordor"
   ]
 }
