@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:mallorn_nut",
+    "lotr:mallorn_nut",
+    "lotr:mallorn_nut",
+    "lotr:elanor",
+    "lotr:niphredil",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "lotr:mug_miruvor",
+    "count": 16
+  }
+}

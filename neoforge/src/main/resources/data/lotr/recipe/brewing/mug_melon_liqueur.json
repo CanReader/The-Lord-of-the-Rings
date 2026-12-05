@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "minecraft:melon_slice",
+    "minecraft:melon_slice",
+    "minecraft:melon_slice",
+    "minecraft:melon_slice",
+    "minecraft:melon_slice",
+    "minecraft:melon_slice"
+  ],
+  "result": {
+    "id": "lotr:mug_melon_liqueur",
+    "count": 16
+  }
+}

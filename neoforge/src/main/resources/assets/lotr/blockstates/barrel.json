@@ -14,12 +14,6 @@
     "facing=west": {
       "model": "lotr:block/barrel",
       "y": 270
-    },
-    "facing=up": {
-      "model": "lotr:block/barrel"
-    },
-    "facing=down": {
-      "model": "lotr:block/barrel"
     }
   }
 }

@@ -1,0 +1,7 @@
+{
+  "type": "lotr:millstone",
+  "ingredient": "lotr:ore_salt",
+  "result": {
+    "id": "lotr:salt"
+  }
+}

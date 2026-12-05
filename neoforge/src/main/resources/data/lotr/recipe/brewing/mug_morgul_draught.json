@@ -1,0 +1,39 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:morgul_flower",
+    "lotr:morgul_flower",
+    "lotr:morgul_flower",
+    [
+      "minecraft:bone",
+      "lotr:orc_bone",
+      "lotr:elf_bone",
+      "lotr:dwarf_bone",
+      "lotr:hobbit_bone",
+      "lotr:troll_bone",
+      "lotr:warg_bone"
+    ],
+    [
+      "minecraft:bone",
+      "lotr:orc_bone",
+      "lotr:elf_bone",
+      "lotr:dwarf_bone",
+      "lotr:hobbit_bone",
+      "lotr:troll_bone",
+      "lotr:warg_bone"
+    ],
+    [
+      "minecraft:bone",
+      "lotr:orc_bone",
+      "lotr:elf_bone",
+      "lotr:dwarf_bone",
+      "lotr:hobbit_bone",
+      "lotr:troll_bone",
+      "lotr:warg_bone"
+    ]
+  ],
+  "result": {
+    "id": "lotr:mug_morgul_draught",
+    "count": 16
+  }
+}

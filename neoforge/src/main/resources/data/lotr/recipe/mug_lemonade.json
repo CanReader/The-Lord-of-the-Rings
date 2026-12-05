@@ -1,7 +1,7 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "lotr:vessel_drink",
+  "base": "lotr:mug_water",
   "ingredients": [
-    "lotr:mug_water",
     "lotr:lemon",
     "minecraft:sugar"
   ],

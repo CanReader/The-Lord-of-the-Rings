@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:cherry",
+    "lotr:cherry",
+    "lotr:cherry",
+    "lotr:cherry",
+    "lotr:cherry",
+    "lotr:cherry"
+  ],
+  "result": {
+    "id": "lotr:mug_cherry_liqueur",
+    "count": 16
+  }
+}

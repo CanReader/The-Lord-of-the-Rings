@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:wheat",
+    "minecraft:wheat",
+    "minecraft:wheat",
+    "lotr:maple_syrup",
+    "lotr:maple_syrup"
+  ],
+  "result": {
+    "id": "lotr:mug_maple_beer",
+    "count": 16
+  }
+}

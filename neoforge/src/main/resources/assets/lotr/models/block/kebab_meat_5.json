@@ -1,0 +1,76 @@
+{
+  "textures": {
+    "particle": "lotr:block/kebab_raw",
+    "meat": "lotr:block/kebab_raw"
+  },
+  "elements": [
+    {
+      "from": [
+        5.0,
+        3,
+        5.0
+      ],
+      "to": [
+        11.0,
+        14,
+        11.0
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            3.0,
+            0.0,
+            6.0,
+            3.0
+          ],
+          "texture": "#meat"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            0.0,
+            9.0,
+            3.0
+          ],
+          "texture": "#meat"
+        },
+        "west": {
+          "uv": [
+            0.0,
+            3.0,
+            3.0,
+            8.5
+          ],
+          "texture": "#meat"
+        },
+        "north": {
+          "uv": [
+            3.0,
+            3.0,
+            6.0,
+            8.5
+          ],
+          "texture": "#meat"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            3.0,
+            9.0,
+            8.5
+          ],
+          "texture": "#meat"
+        },
+        "south": {
+          "uv": [
+            9.0,
+            3.0,
+            12.0,
+            8.5
+          ],
+          "texture": "#meat"
+        }
+      }
+    }
+  ]
+}

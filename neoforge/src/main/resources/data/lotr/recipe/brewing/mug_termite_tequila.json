@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "minecraft:cactus",
+    "minecraft:cactus",
+    "minecraft:cactus",
+    "minecraft:cactus",
+    "minecraft:cactus",
+    "lotr:termite"
+  ],
+  "result": {
+    "id": "lotr:mug_termite_tequila",
+    "count": 16
+  }
+}

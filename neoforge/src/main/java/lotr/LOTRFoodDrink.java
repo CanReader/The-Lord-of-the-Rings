@@ -1,29 +1,27 @@
 package lotr;
 
-import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Function;
 import java.util.function.Supplier;
+import java.util.function.UnaryOperator;
+import lotr.LOTRBrewing.Drink;
+import lotr.LOTRBrewing.Vessel;
+import lotr.LOTRBrewing.VesselItem;
 
 import net.minecraft.core.Holder;
-import net.minecraft.core.HolderSet;
 import net.minecraft.core.component.DataComponents;
-import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
-import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.item.component.Consumables;
 import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
-import net.minecraft.world.item.consume_effects.ClearAllStatusEffectsConsumeEffect;
 import net.minecraft.world.item.consume_effects.ConsumeEffect;
-import net.minecraft.world.item.consume_effects.RemoveStatusEffectsConsumeEffect;
-import net.minecraft.world.level.Level;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
@@ -33,31 +31,26 @@ import org.jspecify.annotations.Nullable;
 
 /**
  * Drinks, drink vessels and the foods LOTRFood does not cover (1.7.10 LOTRItemMug/Vessel/Stew/EntDraught and friends).
- * Each drink is one item in a mug at "moderate" brew strength (x1.0, i.e. the raw old numbers); vessel and strength
- * variants are not ported. Faction alignment does not exist yet, so alignment-dependent items act as for an unaligned player.
+ * Mug drinks are LOTRBrewing.Drink: the vessel and the brew strength are data components on the one item per drink
+ * (LOTRBrewing). Faction alignment does not exist yet, so alignment-dependent items act as for an unaligned player.
  */
 @Mod(LOTR.MODID)
 public class LOTRFoodDrink {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(LOTR.MODID);
-    /** 1.7.10 Potion.isBadEffect set plus the newer harmful vanilla effects. */
-    private static final HolderSet<MobEffect> HARMFUL = HolderSet.direct(MobEffects.SLOWNESS, MobEffects.MINING_FATIGUE,
-        MobEffects.INSTANT_DAMAGE, MobEffects.NAUSEA, MobEffects.BLINDNESS, MobEffects.HUNGER, MobEffects.WEAKNESS, MobEffects.POISON,
-        MobEffects.WITHER, MobEffects.LEVITATION, MobEffects.UNLUCK, MobEffects.DARKNESS, MobEffects.WIND_CHARGED, MobEffects.WEAVING,
-        MobEffects.OOZING, MobEffects.INFESTED);
 
-    /** Empty vessels (LOTRItemVessel); filling with water and placing as mug blocks are not ported. */
-    public static final DeferredItem<Item> MUG = ITEMS.registerSimpleItem("mug");
+    /** Empty vessels (empty LOTRItemMug): right-click water to fill; placing them as mug blocks is not ported. */
+    public static final DeferredItem<VesselItem> MUG = ITEMS.registerItem("mug", VesselItem::new);
 
     static {
         for (String v : new String[] {"ceramic_mug", "goblet_gold", "goblet_silver", "goblet_copper", "goblet_wood", "skull_cup",
             "wine_glass", "waterskin", "ale_horn", "ale_horn_gold"}) {
-            ITEMS.registerSimpleItem(v);
+            ITEMS.registerItem(v, VesselItem::new);
         }
 
-        // LOTRItemMug(full, food) drinks: water/milk/remedy are always drinkable, food drinks need hunger
-        drink("mug_water", Item::new, MUG, null);
-        drink("mug_milk", Item::new, MUG, null, ClearAllStatusEffectsConsumeEffect.INSTANCE);
-        drink("mug_tauredain_cure", Item::new, MUG, null, new RemoveStatusEffectsConsumeEffect(HARMFUL));
+        // LOTRItemMug(full, food) drinks: water/milk/cure are always drinkable, food drinks need hunger
+        mug("mug_water", p -> new Drink(p, false, 0f, false));
+        mug("mug_milk", p -> new Drink(p, false, 0f, false).milk());
+        mug("mug_tauredain_cure", p -> new Drink(p, false, 0f, false).cure());
         juice("mug_chocolate", 6, 0.6f);
         juice("mug_mango_juice", 6, 0.6f);
         juice("mug_blueberry_juice", 5, 0.5f);
@@ -72,39 +65,37 @@ public class LOTRFoodDrink {
         juice("mug_white_grape_juice", 5, 0.5f);
         juice("mug_pomegranate_juice", 6, 0.6f);
 
-        // LOTRItemMug(alcoholicity) brews
-        brew("mug_ale", Item::new, 0.3f, 3, 0.3f);
-        brew("mug_miruvor", Item::new, 0f, 8, 0.8f, eff(MobEffects.STRENGTH, 40), eff(MobEffects.SPEED, 40));
-        brew("mug_orc_draught", p -> new Drink(p, 2, false), 0f, 6, 0.6f, eff(MobEffects.STRENGTH, 60), eff(MobEffects.SPEED, 60));
-        brew("mug_mead", Item::new, 0.6f, 4, 0.4f);
-        brew("mug_red_wine", Item::new, 1.0f, 4, 0.4f);
-        brew("mug_cider", Item::new, 0.3f, 4, 0.4f);
-        brew("mug_perry", Item::new, 0.3f, 4, 0.4f);
-        brew("mug_cherry_liqueur", Item::new, 1.0f, 3, 0.3f);
-        brew("mug_rum", Item::new, 1.5f, 3, 0.3f);
-        drink("mug_athelas_brew", Item::new, MUG, fp(6, 0.6f, true),
-            apply(eff(MobEffects.STRENGTH, 120), eff(MobEffects.REGENERATION, 60)), new RemoveStatusEffectsConsumeEffect(HARMFUL));
-        brew("mug_dwarven_tonic", Item::new, 0.2f, 4, 0.4f, eff(MobEffects.NIGHT_VISION, 240));
-        brew("mug_dwarven_ale", Item::new, 0.4f, 3, 0.3f);
-        brew("mug_vodka", Item::new, 1.75f, 3, 0.3f);
-        brew("mug_maple_beer", Item::new, 0.4f, 4, 0.6f);
-        brew("mug_araq", Item::new, 1.4f, 4, 0.4f);
-        brew("mug_carrot_wine", Item::new, 0.8f, 3, 0.4f);
-        brew("mug_banana_beer", Item::new, 0.5f, 4, 0.6f);
-        brew("mug_melon_liqueur", Item::new, 1.0f, 3, 0.3f);
-        brew("mug_cactus_liqueur", Item::new, 0.8f, 2, 0.3f);
-        brew("mug_torog_draught", Item::new, 0.6f, 6, 0.6f, eff(MobEffects.STRENGTH, 90));
-        brew("mug_lemon_liqueur", Item::new, 1.0f, 3, 0.3f);
-        brew("mug_lime_liqueur", Item::new, 1.0f, 3, 0.3f);
-        brew("mug_tauredain_cocoa", Item::new, 0f, 6, 0.6f, eff(MobEffects.STRENGTH, 40), eff(MobEffects.SPEED, 40));
-        brew("mug_corn_liquor", Item::new, 1.0f, 3, 0.3f);
-        brew("mug_white_wine", Item::new, 0.9f, 4, 0.4f);
-        // unaligned behaviour: Mordor-aligned players got night vision 300s instead of poison
-        brew("mug_morgul_draught", p -> new Drink(p, 3, false), 0f, 4, 0.4f, eff(MobEffects.POISON, 5));
-        brew("mug_plum_kvass", Item::new, 0.2f, 4, 0.4f);
-        brew("mug_termite_tequila", p -> new Drink(p, 0, true), 1.5f, 3, 0.3f);
-        brew("mug_sour_milk", Item::new, 0.2f, 5, 0.5f);
-        brew("mug_pomegranate_wine", Item::new, 0.9f, 4, 0.4f);
+        // LOTRItemMug(alcoholicity) brews: barrel-brewable, always drinkable, effects scaled by strength
+        brew("mug_ale", 0.3f, 3, 0.3f);
+        brew("mug_miruvor", 0f, 8, 0.8f, d -> d.effect(MobEffects.STRENGTH, 40).effect(MobEffects.SPEED, 40));
+        brew("mug_orc_draught", 0f, 6, 0.6f, d -> d.effect(MobEffects.STRENGTH, 60).effect(MobEffects.SPEED, 60).damage(2));
+        brew("mug_mead", 0.6f, 4, 0.4f);
+        brew("mug_red_wine", 1.0f, 4, 0.4f);
+        brew("mug_cider", 0.3f, 4, 0.4f);
+        brew("mug_perry", 0.3f, 4, 0.4f);
+        brew("mug_cherry_liqueur", 1.0f, 3, 0.3f);
+        brew("mug_rum", 1.5f, 3, 0.3f);
+        brew("mug_athelas_brew", 0f, 6, 0.6f, d -> d.effect(MobEffects.STRENGTH, 120).effect(MobEffects.REGENERATION, 60).cure());
+        brew("mug_dwarven_tonic", 0.2f, 4, 0.4f, d -> d.effect(MobEffects.NIGHT_VISION, 240));
+        brew("mug_dwarven_ale", 0.4f, 3, 0.3f);
+        brew("mug_vodka", 1.75f, 3, 0.3f);
+        brew("mug_maple_beer", 0.4f, 4, 0.6f);
+        brew("mug_araq", 1.4f, 4, 0.4f);
+        brew("mug_carrot_wine", 0.8f, 3, 0.4f);
+        brew("mug_banana_beer", 0.5f, 4, 0.6f);
+        brew("mug_melon_liqueur", 1.0f, 3, 0.3f);
+        brew("mug_cactus_liqueur", 0.8f, 2, 0.3f);
+        brew("mug_torog_draught", 0.6f, 6, 0.6f, d -> d.effect(MobEffects.STRENGTH, 90));
+        brew("mug_lemon_liqueur", 1.0f, 3, 0.3f);
+        brew("mug_lime_liqueur", 1.0f, 3, 0.3f);
+        brew("mug_tauredain_cocoa", 0f, 6, 0.6f, d -> d.effect(MobEffects.STRENGTH, 40).effect(MobEffects.SPEED, 40));
+        brew("mug_corn_liquor", 1.0f, 3, 0.3f);
+        brew("mug_white_wine", 0.9f, 4, 0.4f);
+        brew("mug_morgul_draught", 0f, 4, 0.4f, d -> d.effect(MobEffects.NIGHT_VISION, 300).damage(3).morgul());
+        brew("mug_plum_kvass", 0.2f, 4, 0.4f);
+        brew("mug_termite_tequila", 1.5f, 3, 0.3f, Drink::explosive);
+        brew("mug_sour_milk", 0.2f, 5, 0.5f);
+        brew("mug_pomegranate_wine", 0.9f, 4, 0.4f);
 
         // LOTRItemEntDraught variants return a bowl; the golden one's Huorn summoning is not ported
         Supplier<Item> bowl = () -> Items.BOWL;
@@ -117,7 +108,8 @@ public class LOTRFoodDrink {
         drink("ent_draught_silver", Item::new, bowl, null, apply(eff(MobEffects.NIGHT_VISION, 180)));
         drink("ent_draught_blue", Item::new, bowl, null, apply(eff(MobEffects.WATER_BREATHING, 150)));
         // shortcut: vanilla poison stands in for the LOTR killing poison (which could kill); swap when that effect is ported
-        drink("bottle_poison", Item::new, () -> Items.GLASS_BOTTLE, null, apply(eff(MobEffects.POISON, 15)));
+        ITEMS.registerItem("bottle_poison", Item::new, p -> drinkProps(p, () -> Items.GLASS_BOTTLE, null, apply(eff(MobEffects.POISON, 15)))
+            .craftRemainder(Items.GLASS_BOTTLE));
 
         // LOTRItemFood / LOTRItemStew: old (heal, saturation modifier) map directly to FoodProperties
         food("maggoty_bread", 4, 0.5f, new ApplyStatusEffectsConsumeEffect(eff(MobEffects.HUNGER, 20), 0.4f));
@@ -157,7 +149,13 @@ public class LOTRFoodDrink {
         ITEMS.register(modBus);
         modBus.addListener(BuildCreativeModeTabContentsEvent.class, e -> {
             if (LOTR.TAB.is(e.getTabKey())) {
-                ITEMS.getEntries().forEach(i -> e.accept(i.get()));
+                ITEMS.getEntries().forEach(i -> {
+                    if (i.get() instanceof Drink d) {
+                        acceptDrink(e, d);
+                    } else {
+                        e.accept(i.get());
+                    }
+                });
             }
         });
     }
@@ -183,60 +181,45 @@ public class LOTRFoodDrink {
         ITEMS.registerSimpleItem(name, p -> p.food(fp(nutrition, saturation, false), c.build()));
     }
 
-    private static void juice(String name, int nutrition, float saturation) {
-        drink(name, Item::new, MUG, fp(nutrition, saturation, false));
+    /** LOTRItemMug.getSubItems: the mug in the LOTR tab, every other vessel only in search; brews once per strength. */
+    private static void acceptDrink(BuildCreativeModeTabContentsEvent e, Drink d) {
+        for (Vessel v : Vessel.values()) {
+            for (int s = 0; s < (d.brewable ? LOTRBrewing.STRENGTH_NAMES.length : 1); s++) {
+                ItemStack stack = LOTRBrewing.inVessel(LOTRBrewing.withStrength(new ItemStack(d), s), v);
+                if (stack.is(d)) {
+                    e.accept(stack, v == Vessel.MUG ? CreativeModeTab.TabVisibility.PARENT_AND_SEARCH_TABS : CreativeModeTab.TabVisibility.SEARCH_TAB_ONLY);
+                }
+            }
+        }
     }
 
-    /** Brewed drinks are always drinkable; alcohol gives nausea with chance = alcoholicity, for 60-90 s x alcoholicity (average used). */
-    private static void brew(String name, Function<Item.Properties, Item> factory, float alcohol, int nutrition, float saturation,
-        MobEffectInstance... effects) {
-        List<ConsumeEffect> list = new ArrayList<>();
-        if (alcohol > 0) {
-            // shortcut: no alcohol tolerance (1.7.10 lowered the chance per drink taken); add with player data
-            list.add(new ApplyStatusEffectsConsumeEffect(eff(MobEffects.NAUSEA, Math.round(75 * alcohol)), Math.min(alcohol, 1f)));
-        }
-        if (effects.length > 0) {
-            list.add(apply(effects));
-        }
-        drink(name, factory, MUG, fp(nutrition, saturation, true), list.toArray(ConsumeEffect[]::new));
+    private static void mug(String name, Function<Item.Properties, Drink> factory) {
+        ITEMS.registerItem(name, factory, p -> p.stacksTo(1).component(DataComponents.CONSUMABLE, Consumables.defaultDrink().build()));
+    }
+
+    private static void juice(String name, int nutrition, float saturation) {
+        mug(name, p -> new Drink(p, false, 0f, true).stats(nutrition, saturation));
+    }
+
+    private static void brew(String name, float alcohol, int nutrition, float saturation) {
+        brew(name, alcohol, nutrition, saturation, d -> d);
+    }
+
+    private static void brew(String name, float alcohol, int nutrition, float saturation, UnaryOperator<Drink> extra) {
+        mug(name, p -> extra.apply(new Drink(p, true, alcohol, false).stats(nutrition, saturation)));
     }
 
     private static void drink(String name, Function<Item.Properties, Item> factory, Supplier<Item> remainder, @Nullable FoodProperties food,
         ConsumeEffect... effects) {
-        ITEMS.registerItem(name, factory, p -> {
-            Consumable.Builder c = Consumables.defaultDrink();
-            for (ConsumeEffect e : effects) {
-                c.onConsume(e);
-            }
-            p.stacksTo(1).usingConvertsTo(remainder.get()).component(DataComponents.CONSUMABLE, c.build());
-            return food == null ? p : p.component(DataComponents.FOOD, food);
-        });
+        ITEMS.registerItem(name, factory, p -> drinkProps(p, remainder, food, effects));
     }
 
-    /** LOTRItemMug side effects with no vanilla consume effect: magic damage and the termite tequila 1-in-6 explosion. */
-    private static class Drink extends Item {
-        private final float damage;
-        private final boolean explosive;
-
-        Drink(Item.Properties properties, float damage, boolean explosive) {
-            super(properties);
-            this.damage = damage;
-            this.explosive = explosive;
+    private static Item.Properties drinkProps(Item.Properties p, Supplier<Item> remainder, @Nullable FoodProperties food, ConsumeEffect... effects) {
+        Consumable.Builder c = Consumables.defaultDrink();
+        for (ConsumeEffect e : effects) {
+            c.onConsume(e);
         }
-
-        @Override
-        public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity user) {
-            ItemStack result = super.finishUsingItem(stack, level, user);
-            if (level instanceof ServerLevel server) {
-                if (damage > 0) {
-                    user.hurtServer(server, level.damageSources().magic(), damage);
-                }
-                if (explosive && level.getRandom().nextInt(6) == 0) {
-                    // 1.7.10 createExplosion(..., isSmoking=false): no block damage
-                    level.explode(null, user.getX(), user.getY(), user.getZ(), 3.0f, Level.ExplosionInteraction.NONE);
-                }
-            }
-            return result;
-        }
+        p.stacksTo(1).usingConvertsTo(remainder.get()).component(DataComponents.CONSUMABLE, c.build());
+        return food == null ? p : p.component(DataComponents.FOOD, food);
     }
 }

@@ -1,0 +1,7 @@
+{
+  "type": "lotr:millstone",
+  "ingredient": "lotr:gondor_brick_rustic",
+  "result": {
+    "id": "lotr:gondor_brick_rustic_cracked"
+  }
+}

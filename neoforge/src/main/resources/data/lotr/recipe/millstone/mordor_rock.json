@@ -1,0 +1,8 @@
+{
+  "type": "lotr:millstone",
+  "ingredient": "lotr:mordor_rock",
+  "result": {
+    "id": "lotr:mordor_gravel"
+  },
+  "chance": 0.75
+}
