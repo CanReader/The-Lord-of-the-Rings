@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/banana_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/banana_planks"
+    },
+    "type=top": {
+      "model": "lotr:block/banana_slab_top"
+    }
+  }
+}
