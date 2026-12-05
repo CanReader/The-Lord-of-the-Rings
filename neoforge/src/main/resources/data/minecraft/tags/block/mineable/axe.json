@@ -221,6 +221,25 @@
     "lotr:pomegranate_stairs",
     "lotr:palm_stairs",
     "lotr:dragon_stairs",
-    "lotr:kanuka_stairs"
+    "lotr:kanuka_stairs",
+    "lotr:galadhrim_crafting_table",
+    "lotr:wood_elven_crafting_table",
+    "lotr:rohirric_crafting_table",
+    "lotr:lindon_crafting_table",
+    "lotr:ranger_crafting_table",
+    "lotr:taurethrim_crafting_table",
+    "lotr:dalish_crafting_table",
+    "lotr:hobbit_crafting_table",
+    "lotr:rivendell_crafting_table",
+    "lotr:bree_land_crafting_table",
+    "lotr:lebethron_casket",
+    "lotr:mallorn_box",
+    "lotr:spawner_chest",
+    "lotr:barrel",
+    "lotr:beacon_of_gondor",
+    "lotr:weapon_rack",
+    "lotr:wooden_bird_cage",
+    "lotr:kebab_stand",
+    "lotr:sandstone_kebab_stand"
   ]
 }
