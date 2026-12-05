@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:lemon",
+    "lotr:lemon",
+    "lotr:lemon",
+    "lotr:lemon",
+    "lotr:lemon",
+    "lotr:lemon"
+  ],
+  "result": {
+    "id": "lotr:mug_lemon_liqueur",
+    "count": 16
+  }
+}

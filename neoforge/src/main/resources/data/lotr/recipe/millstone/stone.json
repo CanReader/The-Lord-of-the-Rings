@@ -1,0 +1,7 @@
+{
+  "type": "lotr:millstone",
+  "ingredient": "minecraft:stone",
+  "result": {
+    "id": "minecraft:cobblestone"
+  }
+}

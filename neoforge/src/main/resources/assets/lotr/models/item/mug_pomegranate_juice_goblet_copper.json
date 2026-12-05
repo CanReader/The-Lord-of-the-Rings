@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lotr:item/mug_pomegranate_juice_goblet_copper"
+  }
+}

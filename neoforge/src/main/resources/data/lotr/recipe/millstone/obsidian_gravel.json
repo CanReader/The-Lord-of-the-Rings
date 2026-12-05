@@ -1,0 +1,7 @@
+{
+  "type": "lotr:millstone",
+  "ingredient": "lotr:obsidian_gravel",
+  "result": {
+    "id": "lotr:obsidian_shard"
+  }
+}

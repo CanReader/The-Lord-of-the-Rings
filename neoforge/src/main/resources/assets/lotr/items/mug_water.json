@@ -1,6 +1,83 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "lotr:item/mug_water"
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "lotr:vessel",
+    "cases": [
+      {
+        "when": "clay",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_water_clay"
+        }
+      },
+      {
+        "when": "goblet_gold",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_water_goblet_gold"
+        }
+      },
+      {
+        "when": "goblet_silver",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_water_goblet_silver"
+        }
+      },
+      {
+        "when": "goblet_copper",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_water_goblet_copper"
+        }
+      },
+      {
+        "when": "goblet_wood",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_water_goblet_wood"
+        }
+      },
+      {
+        "when": "skull",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_water_skull"
+        }
+      },
+      {
+        "when": "glass",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_water_glass"
+        }
+      },
+      {
+        "when": "skin",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_water_skin"
+        }
+      },
+      {
+        "when": "horn",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_water_horn"
+        }
+      },
+      {
+        "when": "horn_gold",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_water_horn_gold"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "lotr:item/mug_water"
+    }
   }
 }

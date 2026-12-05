@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:pear",
+    "lotr:pear",
+    "lotr:pear",
+    "lotr:pear",
+    "lotr:pear",
+    "lotr:pear"
+  ],
+  "result": {
+    "id": "lotr:mug_perry",
+    "count": 16
+  }
+}

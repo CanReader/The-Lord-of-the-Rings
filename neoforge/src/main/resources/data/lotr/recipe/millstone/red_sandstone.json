@@ -1,0 +1,8 @@
+{
+  "type": "lotr:millstone",
+  "ingredient": "minecraft:red_sandstone",
+  "result": {
+    "id": "minecraft:red_sand",
+    "count": 2
+  }
+}

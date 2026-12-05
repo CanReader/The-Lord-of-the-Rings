@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:wheat",
+    "minecraft:wheat",
+    "lotr:dwarfwort",
+    "lotr:dwarfwort",
+    "lotr:mithril_nugget"
+  ],
+  "result": {
+    "id": "lotr:mug_dwarven_tonic",
+    "count": 16
+  }
+}

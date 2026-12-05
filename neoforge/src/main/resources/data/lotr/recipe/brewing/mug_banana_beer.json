@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:banana",
+    "lotr:banana",
+    "lotr:banana",
+    "lotr:banana",
+    "lotr:banana",
+    "lotr:banana"
+  ],
+  "result": {
+    "id": "lotr:mug_banana_beer",
+    "count": 16
+  }
+}

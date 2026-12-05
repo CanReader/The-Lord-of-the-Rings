@@ -1,19 +1,183 @@
 {
-  "variants": {
-    "facing=north": {
-      "model": "lotr:block/sandstone_kebab_stand"
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "lotr:block/sandstone_kebab_stand"
+      }
     },
-    "facing=east": {
-      "model": "lotr:block/sandstone_kebab_stand",
-      "y": 90
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "lotr:block/sandstone_kebab_stand",
+        "y": 90
+      }
     },
-    "facing=south": {
-      "model": "lotr:block/sandstone_kebab_stand",
-      "y": 180
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "lotr:block/sandstone_kebab_stand",
+        "y": 180
+      }
     },
-    "facing=west": {
-      "model": "lotr:block/sandstone_kebab_stand",
-      "y": 270
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "lotr:block/sandstone_kebab_stand",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "meats": "1",
+        "cooked": "false"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_1"
+      }
+    },
+    {
+      "when": {
+        "meats": "1",
+        "cooked": "true"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_1_cooked"
+      }
+    },
+    {
+      "when": {
+        "meats": "2",
+        "cooked": "false"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_2"
+      }
+    },
+    {
+      "when": {
+        "meats": "2",
+        "cooked": "true"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_2_cooked"
+      }
+    },
+    {
+      "when": {
+        "meats": "3",
+        "cooked": "false"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_3"
+      }
+    },
+    {
+      "when": {
+        "meats": "3",
+        "cooked": "true"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_3_cooked"
+      }
+    },
+    {
+      "when": {
+        "meats": "4",
+        "cooked": "false"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_4"
+      }
+    },
+    {
+      "when": {
+        "meats": "4",
+        "cooked": "true"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_4_cooked"
+      }
+    },
+    {
+      "when": {
+        "meats": "5",
+        "cooked": "false"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_5"
+      }
+    },
+    {
+      "when": {
+        "meats": "5",
+        "cooked": "true"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_5_cooked"
+      }
+    },
+    {
+      "when": {
+        "meats": "6",
+        "cooked": "false"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_6"
+      }
+    },
+    {
+      "when": {
+        "meats": "6",
+        "cooked": "true"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_6_cooked"
+      }
+    },
+    {
+      "when": {
+        "meats": "7",
+        "cooked": "false"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_7"
+      }
+    },
+    {
+      "when": {
+        "meats": "7",
+        "cooked": "true"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_7_cooked"
+      }
+    },
+    {
+      "when": {
+        "meats": "8",
+        "cooked": "false"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_8"
+      }
+    },
+    {
+      "when": {
+        "meats": "8",
+        "cooked": "true"
+      },
+      "apply": {
+        "model": "lotr:block/kebab_meat_8_cooked"
+      }
     }
-  }
+  ]
 }

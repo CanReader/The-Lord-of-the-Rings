@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:grape_red",
+    "lotr:grape_red",
+    "lotr:grape_red",
+    "lotr:grape_red",
+    "lotr:grape_red",
+    "lotr:grape_red"
+  ],
+  "result": {
+    "id": "lotr:mug_red_wine",
+    "count": 16
+  }
+}
