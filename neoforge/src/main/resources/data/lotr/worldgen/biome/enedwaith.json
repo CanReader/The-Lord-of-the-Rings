@@ -1,5 +1,87 @@
 {
   "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "ambient": [
+            {
+              "type": "minecraft:bat",
+              "count": 8,
+              "weight": 10
+            },
+            {
+              "type": "lotr:butterfly",
+              "count": 4,
+              "weight": 8
+            },
+            {
+              "type": "lotr:rabbit",
+              "count": 4,
+              "weight": 8
+            },
+            {
+              "type": "lotr:bird",
+              "count": 4,
+              "weight": 10
+            }
+          ],
+          "creature": [
+            {
+              "type": "minecraft:sheep",
+              "count": 4,
+              "weight": 12
+            },
+            {
+              "type": "lotr:boar",
+              "count": 4,
+              "weight": 10
+            },
+            {
+              "type": "minecraft:chicken",
+              "count": 4,
+              "weight": 8
+            },
+            {
+              "type": "lotr:deer",
+              "count": 4,
+              "weight": 10
+            },
+            {
+              "type": "lotr:aurochs",
+              "count": 4,
+              "weight": 6
+            },
+            {
+              "type": "lotr:horse",
+              "count": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 6,
+                "min_inclusive": 2
+              },
+              "weight": 5
+            },
+            {
+              "type": "lotr:bear",
+              "count": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 4,
+                "min_inclusive": 1
+              },
+              "weight": 4
+            }
+          ],
+          "water_ambient": [
+            {
+              "type": "lotr:fish",
+              "count": 4,
+              "weight": 10
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    },
     "minecraft:visual/sky_color": "#7aa6ff"
   },
   "carvers": [],

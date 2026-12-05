@@ -50,8 +50,8 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 /**
- * 1.7.10 small, flying, water and ambient animals: entity types, attributes, spawn placement rules (no biome spawns
- * yet, the LOTR biomes do not exist), spawn eggs, sounds, the throwable termite and the infested termite mound.
+ * 1.7.10 small, flying, water and ambient animals: entity types, attributes, spawn placement rules (the per-biome spawn
+ * lists are in data/lotr/worldgen/biome/*.json), spawn eggs, sounds, the throwable termite and the infested termite mound.
  * Entity logic is in {@link LOTRAnimals2Entities}, rendering in LOTRAnimals2Client / LOTRAnimals2Models.
  */
 @Mod(LOTR.MODID)
@@ -78,6 +78,8 @@ public class LOTRAnimals2 {
     public static final DeferredHolder<SoundEvent, SoundEvent> SWAN_HISS = sound("swan.hiss");
 
     // sizes from the old setSize, categories from the old LOTRAmbientCreature / EntityWaterMob / EntityAnimal / EntityMob
+    // shortcut: the old LOTRAmbient category had its own cap of 45 (vanilla AMBIENT, shared with bats, has 15) and fish shared the
+    // water creature cap of 5 (WATER_AMBIENT has 20); caps are global in 26.3, add a custom MobCategory if the density matters
     public static final DeferredHolder<EntityType<?>, EntityType<Bird>> BIRD = mob("bird", Bird::new, MobCategory.AMBIENT, 0.5F, 0.5F);
     public static final DeferredHolder<EntityType<?>, EntityType<Crebain>> CREBAIN = mob("crebain", Crebain::new, MobCategory.AMBIENT, 0.9F, 0.9F);
     public static final DeferredHolder<EntityType<?>, EntityType<Gorcrow>> GORCROW = mob("gorcrow", Gorcrow::new, MobCategory.AMBIENT, 0.7F, 0.7F);
@@ -150,7 +152,7 @@ public class LOTRAnimals2 {
         e.put(TERMITE.get(), Termite.createAttributes().build());
     }
 
-    /** Placement rules only: the old spawn biomes are listed in the PR, biome modifiers come with the LOTR biomes. */
+    /** Placement rules; the biomes they spawn in are the natural_mob_spawns attribute of data/lotr/worldgen/biome/*.json. */
     static void onSpawnPlacements(RegisterSpawnPlacementsEvent e) {
         var ground = SpawnPlacementTypes.ON_GROUND;
         var heightmap = Heightmap.Types.MOTION_BLOCKING_NO_LEAVES;
