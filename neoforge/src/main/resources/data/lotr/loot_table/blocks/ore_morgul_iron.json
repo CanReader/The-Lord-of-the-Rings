@@ -9,11 +9,9 @@
           "name": "lotr:ore_morgul_iron"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:survives_explosion"
-        }
-      ]
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
     }
   ],
   "random_sequence": "lotr:blocks/ore_morgul_iron"
