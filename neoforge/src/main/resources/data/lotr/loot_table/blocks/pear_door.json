@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "lotr:pear_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "lotr:pear_door"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "lotr:blocks/pear_door"
+}

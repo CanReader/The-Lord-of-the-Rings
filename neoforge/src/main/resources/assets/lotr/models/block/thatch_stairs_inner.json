@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "lotr:block/thatch_thatch",
+    "side": "lotr:block/thatch_thatch",
+    "top": "lotr:block/thatch_thatch"
+  }
+}

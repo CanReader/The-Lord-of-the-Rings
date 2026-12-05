@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right_open",
+  "textures": {
+    "bottom": "lotr:block/door_apple_lower",
+    "top": "lotr:block/door_apple_upper"
+  }
+}
