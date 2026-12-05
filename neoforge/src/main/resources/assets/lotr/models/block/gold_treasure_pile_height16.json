@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "lotr:block/treasure_gold",
+    "bottom": "lotr:block/treasure_gold",
+    "side": "lotr:block/treasure_gold_side"
+  }
+}

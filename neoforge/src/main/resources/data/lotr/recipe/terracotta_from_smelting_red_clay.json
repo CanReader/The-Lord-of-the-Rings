@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": "lotr:red_clay",
+  "result": {
+    "id": "minecraft:terracotta"
+  }
+}

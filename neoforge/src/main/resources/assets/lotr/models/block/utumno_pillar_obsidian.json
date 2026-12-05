@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "lotr:block/utumno_pillar_obsidian_face",
+    "side": "lotr:block/utumno_pillar_obsidian_side"
+  }
+}

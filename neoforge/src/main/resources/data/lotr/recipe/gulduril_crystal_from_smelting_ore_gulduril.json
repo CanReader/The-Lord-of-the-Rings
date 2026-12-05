@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": [
+    "lotr:ore_gulduril",
+    "lotr:ore_gulduril_mordor"
+  ],
+  "result": {
+    "id": "lotr:gulduril_crystal"
+  }
+}
