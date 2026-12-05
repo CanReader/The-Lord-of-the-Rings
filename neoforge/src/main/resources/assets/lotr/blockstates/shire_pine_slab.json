@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/shire_pine_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/shire_pine_planks"
+    },
+    "type=top": {
+      "model": "lotr:block/shire_pine_slab_top"
+    }
+  }
+}

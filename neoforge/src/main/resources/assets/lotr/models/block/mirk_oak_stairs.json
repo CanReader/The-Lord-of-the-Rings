@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "lotr:block/planks_mirk_oak",
+    "side": "lotr:block/planks_mirk_oak",
+    "top": "lotr:block/planks_mirk_oak"
+  }
+}

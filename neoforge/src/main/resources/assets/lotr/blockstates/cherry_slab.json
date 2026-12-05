@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/cherry_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/cherry_planks"
+    },
+    "type=top": {
+      "model": "lotr:block/cherry_slab_top"
+    }
+  }
+}
