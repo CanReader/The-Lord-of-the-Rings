@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "lotr:block/planks_banana",
+    "side": "lotr:block/planks_banana",
+    "top": "lotr:block/planks_banana"
+  }
+}

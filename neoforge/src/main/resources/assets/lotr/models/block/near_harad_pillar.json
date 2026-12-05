@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "lotr:block/pillar_near_harad_face",
+    "side": "lotr:block/pillar_near_harad_side"
+  }
+}

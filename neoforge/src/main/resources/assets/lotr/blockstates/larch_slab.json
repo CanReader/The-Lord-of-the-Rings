@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/larch_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/larch_planks"
+    },
+    "type=top": {
+      "model": "lotr:block/larch_slab_top"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/pear_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/pear_planks"
+    },
+    "type=top": {
+      "model": "lotr:block/pear_slab_top"
+    }
+  }
+}
