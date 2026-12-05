@@ -9,18 +9,21 @@
           "name": "lotr:yellow_iris"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:survives_explosion"
-        },
-        {
-          "condition": "minecraft:block_state_property",
-          "block": "lotr:yellow_iris",
-          "properties": {
-            "half": "lower"
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:survives_explosion"
+          },
+          {
+            "type": "minecraft:match_block",
+            "blocks": "lotr:yellow_iris",
+            "state": {
+              "half": "lower"
+            }
           }
-        }
-      ]
+        ]
+      }
     }
   ]
 }

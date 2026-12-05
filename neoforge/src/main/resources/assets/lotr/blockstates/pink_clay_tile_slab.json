@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/pink_clay_tile_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/pink_clay_tile_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/pink_clay_tile_slab_top"
+    }
+  }
+}

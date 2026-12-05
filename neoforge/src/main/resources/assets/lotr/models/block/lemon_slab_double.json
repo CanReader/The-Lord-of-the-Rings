@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "lotr:block/planks2_lemon",
+    "side": "lotr:block/planks2_lemon",
+    "top": "lotr:block/planks2_lemon"
+  }
+}

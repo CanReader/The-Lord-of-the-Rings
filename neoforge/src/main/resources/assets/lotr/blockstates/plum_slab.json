@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/plum_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/plum_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/plum_slab_top"
+    }
+  }
+}

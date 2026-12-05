@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/almond_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/almond_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/almond_slab_top"
+    }
+  }
+}

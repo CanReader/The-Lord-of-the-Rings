@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "lotr:block/obsidian_gravel",
+    "side": "lotr:block/obsidian_gravel",
+    "top": "lotr:block/obsidian_gravel"
+  }
+}

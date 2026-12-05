@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/rhun_brick_flowers_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/rhun_brick_flowers_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/rhun_brick_flowers_slab_top"
+    }
+  }
+}

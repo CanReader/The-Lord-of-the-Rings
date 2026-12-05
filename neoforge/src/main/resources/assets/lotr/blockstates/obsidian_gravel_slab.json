@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/obsidian_gravel_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/obsidian_gravel_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/obsidian_gravel_slab_top"
+    }
+  }
+}
