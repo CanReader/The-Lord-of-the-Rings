@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:date",
+    "lotr:date",
+    "lotr:date",
+    "lotr:date",
+    "lotr:date",
+    "lotr:date"
+  ],
+  "result": {
+    "id": "lotr:mug_araq",
+    "count": 16
+  }
+}

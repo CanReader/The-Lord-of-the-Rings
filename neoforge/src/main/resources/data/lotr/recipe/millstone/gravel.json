@@ -1,0 +1,8 @@
+{
+  "type": "lotr:millstone",
+  "ingredient": "minecraft:gravel",
+  "result": {
+    "id": "minecraft:flint"
+  },
+  "chance": 0.25
+}

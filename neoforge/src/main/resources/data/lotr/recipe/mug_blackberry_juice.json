@@ -1,0 +1,11 @@
+{
+  "type": "lotr:vessel_drink",
+  "ingredients": [
+    "lotr:blackberry",
+    "lotr:blackberry",
+    "lotr:blackberry"
+  ],
+  "result": {
+    "id": "lotr:mug_blackberry_juice"
+  }
+}

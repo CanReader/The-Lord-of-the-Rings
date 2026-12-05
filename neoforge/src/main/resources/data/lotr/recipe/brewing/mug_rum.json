@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "minecraft:sugar_cane",
+    "minecraft:sugar_cane",
+    "minecraft:sugar_cane",
+    "minecraft:sugar_cane",
+    "minecraft:sugar_cane",
+    "minecraft:sugar_cane"
+  ],
+  "result": {
+    "id": "lotr:mug_rum",
+    "count": 16
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "lotr:millstone",
+  "ingredient": "lotr:dorwinion_brick",
+  "result": {
+    "id": "lotr:dorwinion_brick_cracked"
+  }
+}

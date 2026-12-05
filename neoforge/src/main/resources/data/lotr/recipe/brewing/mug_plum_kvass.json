@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "minecraft:wheat",
+    "minecraft:wheat",
+    "minecraft:wheat",
+    "lotr:plum",
+    "lotr:plum",
+    "lotr:plum"
+  ],
+  "result": {
+    "id": "lotr:mug_plum_kvass",
+    "count": 16
+  }
+}

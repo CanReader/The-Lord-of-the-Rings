@@ -1,0 +1,7 @@
+{
+  "type": "lotr:millstone",
+  "ingredient": "lotr:angmar_brick",
+  "result": {
+    "id": "lotr:angmar_brick_cracked"
+  }
+}

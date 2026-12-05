@@ -1,0 +1,33 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    [
+      "minecraft:apple",
+      "lotr:apple_green"
+    ],
+    [
+      "minecraft:apple",
+      "lotr:apple_green"
+    ],
+    [
+      "minecraft:apple",
+      "lotr:apple_green"
+    ],
+    [
+      "minecraft:apple",
+      "lotr:apple_green"
+    ],
+    [
+      "minecraft:apple",
+      "lotr:apple_green"
+    ],
+    [
+      "minecraft:apple",
+      "lotr:apple_green"
+    ]
+  ],
+  "result": {
+    "id": "lotr:mug_cider",
+    "count": 16
+  }
+}

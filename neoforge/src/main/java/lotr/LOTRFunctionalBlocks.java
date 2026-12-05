@@ -14,11 +14,9 @@ import net.minecraft.world.entity.item.PrimedTnt;
 import net.minecraft.world.inventory.ContainerLevelAccess;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Explosion;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.BarrelBlock;
 import net.minecraft.world.level.block.BedBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.ChestBlock;
@@ -58,7 +56,6 @@ public class LOTRFunctionalBlocks {
 
     private static final List<DeferredBlock<?>> FURNACES = new ArrayList<>(), SMOKERS = new ArrayList<>(),
             CHESTS = new ArrayList<>(), BARRELS = new ArrayList<>(), SPAWNERS = new ArrayList<>();
-    private static final VoxelShape BARREL_SHAPE = Block.box(2, 0, 2, 14, 13, 14);
     private static final VoxelShape PORTAL_SHAPE = Block.box(0, 0, 0, 16, 1, 16);
 
     static {
@@ -91,19 +88,6 @@ public class LOTRFunctionalBlocks {
         CHESTS.add(BLOCKS.registerBlock("spawner_chest", LOTRFunctionalBlocks::chest, p -> p.strength(2.5f).sound(SoundType.WOOD).ignitedByLava()));
         CHESTS.add(BLOCKS.registerBlock("stone_spawner_chest", LOTRFunctionalBlocks::chest, p -> p.strength(3f).sound(SoundType.STONE).requiresCorrectToolForDrops()));
         CHESTS.add(BLOCKS.registerBlock("ancient_haradric_spawner_chest", LOTRFunctionalBlocks::chest, p -> p.strength(3f).sound(SoundType.STONE).requiresCorrectToolForDrops()));
-
-        // LOTRBlockBarrel: hardness 3, resistance 5
-        BARRELS.add(item(BLOCKS.registerBlock("barrel", p -> new BarrelBlock(p) {
-            @Override
-            public BlockState getStateForPlacement(BlockPlaceContext context) {
-                return defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite()); // old barrels only turn sideways
-            }
-
-            @Override
-            protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-                return BARREL_SHAPE;
-            }
-        }, p -> p.strength(3f, 5f).sound(SoundType.WOOD).noOcclusion().ignitedByLava())));
 
         // LOTRBlockBed: hardness 0.2; 26.3 beds are block models, so the old textures are kept
         bed("galadhrim_bed", DyeColor.WHITE);

@@ -1,0 +1,11 @@
+{
+  "type": "lotr:vessel_drink",
+  "ingredients": [
+    "lotr:elderberry",
+    "lotr:elderberry",
+    "lotr:elderberry"
+  ],
+  "result": {
+    "id": "lotr:mug_elderberry_juice"
+  }
+}

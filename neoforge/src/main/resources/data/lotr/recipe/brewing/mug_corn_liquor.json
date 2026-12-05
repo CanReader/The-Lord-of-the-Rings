@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:corn",
+    "lotr:corn",
+    "lotr:corn",
+    "lotr:corn",
+    "lotr:corn",
+    "lotr:corn"
+  ],
+  "result": {
+    "id": "lotr:mug_corn_liquor",
+    "count": 16
+  }
+}

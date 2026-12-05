@@ -1,0 +1,76 @@
+{
+  "textures": {
+    "particle": "lotr:block/kebab_cooked",
+    "meat": "lotr:block/kebab_cooked"
+  },
+  "elements": [
+    {
+      "from": [
+        7.0,
+        3,
+        7.0
+      ],
+      "to": [
+        9.0,
+        14,
+        9.0
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            1.0,
+            0.0,
+            2.0,
+            1.0
+          ],
+          "texture": "#meat"
+        },
+        "down": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            1.0
+          ],
+          "texture": "#meat"
+        },
+        "west": {
+          "uv": [
+            0.0,
+            1.0,
+            1.0,
+            6.5
+          ],
+          "texture": "#meat"
+        },
+        "north": {
+          "uv": [
+            1.0,
+            1.0,
+            2.0,
+            6.5
+          ],
+          "texture": "#meat"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            1.0,
+            3.0,
+            6.5
+          ],
+          "texture": "#meat"
+        },
+        "south": {
+          "uv": [
+            3.0,
+            1.0,
+            4.0,
+            6.5
+          ],
+          "texture": "#meat"
+        }
+      }
+    }
+  ]
+}

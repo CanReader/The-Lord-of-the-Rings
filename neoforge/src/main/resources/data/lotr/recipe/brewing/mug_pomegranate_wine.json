@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:pomegranate",
+    "lotr:pomegranate",
+    "lotr:pomegranate",
+    "lotr:pomegranate",
+    "lotr:pomegranate",
+    "lotr:pomegranate"
+  ],
+  "result": {
+    "id": "lotr:mug_pomegranate_wine",
+    "count": 16
+  }
+}

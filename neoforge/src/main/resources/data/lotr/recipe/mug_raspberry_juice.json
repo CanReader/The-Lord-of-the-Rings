@@ -1,0 +1,11 @@
+{
+  "type": "lotr:vessel_drink",
+  "ingredients": [
+    "lotr:raspberry",
+    "lotr:raspberry",
+    "lotr:raspberry"
+  ],
+  "result": {
+    "id": "lotr:mug_raspberry_juice"
+  }
+}

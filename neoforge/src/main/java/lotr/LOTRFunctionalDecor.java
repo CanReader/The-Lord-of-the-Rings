@@ -86,7 +86,6 @@ public class LOTRFunctionalDecor {
         // Stand-ins: old bounds and hardness only
         deco("beacon_of_gondor", Block.box(0, 0, 0, 16, 13, 16), true, p -> p.strength(0f, 5f).sound(SoundType.WOOD).ignitedByLava());
         deco("weapon_rack", Block.box(0, 0, 3.2, 16, 14.4, 12.8), true, p -> p.strength(0.5f, 1f).sound(SoundType.WOOD));
-        deco("ent_jar", Block.box(4, 0, 4, 12, 14, 12), true, p -> p.strength(1f).sound(SoundType.GLASS));
         deco("butterfly_jar", Block.box(3, 0, 3, 13, 12, 13), true, p -> p.instabreak().sound(SoundType.GLASS));
         for (String n : new String[] {"troll_totem_head", "troll_totem_body", "troll_totem_base"}) {
             deco(n, CUBE, true, p -> p.strength(5f, 20f).sound(SoundType.STONE).requiresCorrectToolForDrops());
@@ -98,10 +97,7 @@ public class LOTRFunctionalDecor {
         for (String n : new String[] {"carved_sign", "carved_ithildin_sign"}) {
             deco(n, Block.box(0, 0, 14, 16, 16, 16), false, p -> p.strength(0.5f).sound(SoundType.STONE).noCollision());
         }
-        deco("kebab_stand", CUBE, true, p -> p.strength(0f, 1f).sound(SoundType.WOOD));
-        deco("sandstone_kebab_stand", CUBE, true, p -> p.strength(0f, 1f).sound(SoundType.WOOD));
-        for (String n : new String[] {"taurethrim_dart_trap", "golden_taurethrim_dart_trap", "obsidian_taurethrim_dart_trap",
-                "millstone"}) {
+        for (String n : new String[] {"taurethrim_dart_trap", "golden_taurethrim_dart_trap", "obsidian_taurethrim_dart_trap"}) {
             deco(n, CUBE, true, p -> p.strength(4f).sound(SoundType.STONE).requiresCorrectToolForDrops());
         }
         deco("table_of_command", CUBE, true, p -> p.strength(2.5f).sound(SoundType.METAL).requiresCorrectToolForDrops());

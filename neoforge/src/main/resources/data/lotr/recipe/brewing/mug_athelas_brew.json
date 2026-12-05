@@ -1,0 +1,15 @@
+{
+  "type": "lotr:brewing",
+  "ingredients": [
+    "lotr:athelas",
+    "lotr:athelas",
+    "lotr:athelas",
+    "lotr:athelas",
+    "lotr:athelas",
+    "lotr:athelas"
+  ],
+  "result": {
+    "id": "lotr:mug_athelas_brew",
+    "count": 16
+  }
+}

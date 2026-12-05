@@ -1,6 +1,90 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "lotr:item/mug_pomegranate_wine"
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "lotr:vessel",
+    "cases": [
+      {
+        "when": "clay",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_clay"
+        }
+      },
+      {
+        "when": "goblet_gold",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_goblet_gold"
+        }
+      },
+      {
+        "when": "goblet_silver",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_goblet_silver"
+        }
+      },
+      {
+        "when": "goblet_copper",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_goblet_copper"
+        }
+      },
+      {
+        "when": "goblet_wood",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_goblet_wood"
+        }
+      },
+      {
+        "when": "skull",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_skull"
+        }
+      },
+      {
+        "when": "glass",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_glass"
+        }
+      },
+      {
+        "when": "bottle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_bottle"
+        }
+      },
+      {
+        "when": "skin",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_skin"
+        }
+      },
+      {
+        "when": "horn",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_horn"
+        }
+      },
+      {
+        "when": "horn_gold",
+        "model": {
+          "type": "minecraft:model",
+          "model": "lotr:item/mug_pomegranate_wine_horn_gold"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "lotr:item/mug_pomegranate_wine"
+    }
   }
 }

@@ -39,7 +39,7 @@ chestAncientHarad	-	lotr:ancient_haradric_chest	placeholder	vanilla ChestBlock/c
 spawnerChest	-	lotr:spawner_chest	placeholder	worldgen-only chest (no item, like old creative tab null), drops minecraft:chest; spawning a mob on first open (LOTRTileEntitySpawnerChest) missing; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
 spawnerChestStone	-	lotr:stone_spawner_chest	placeholder	worldgen-only chest (no item, like old creative tab null), drops lotr:stone_chest; spawning a mob on first open (LOTRTileEntitySpawnerChest) missing; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
 spawnerChestAncientHarad	-	lotr:ancient_haradric_spawner_chest	placeholder	worldgen-only chest (no item, like old creative tab null), drops lotr:ancient_haradric_chest; spawning a mob on first open (LOTRTileEntitySpawnerChest) missing; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
-barrel	-	lotr:barrel	placeholder	vanilla BarrelBlock + barrel block entity (27-slot storage, faces sideways only); drink brewing missing
+barrel	-	lotr:barrel	ported	LOTRBrewingMachines: brewing GUI (3x3 grid, water buckets in the bottom row, start/stop button), lotr:brewing recipes, 12000 ticks per strength step, 16 drinks out, tap side fills vessels and takes drinks back, poison bottle poisons the brew, hopper faces, the item keeps the brew (lotr:barrel_brew); achievements missing (no achievement system)
 elvenBed	-	lotr:galadhrim_bed	ported	vanilla BedBlock, old textures on 26.3 block-model beds
 elvenBedItem	-	lotr:galadhrim_bed	ported	bed BlockItem (stack 1)
 woodElvenBed	-	lotr:wood_elven_bed	ported	vanilla BedBlock, old textures on 26.3 block-model beds
@@ -106,7 +106,7 @@ shishKebab	-	lotr:shish_kebab	ported	food 8 / 0.8, handheld model
 flowerPot	-	minecraft:flower_pot	ported	vanilla flower pot + one FlowerPotBlock per LOTR flower (lotr:potted_<flower>) for the 15 flowers registered so far; flowers from other buckets still need their potted_ block
 beacon	-	lotr:beacon_of_gondor	placeholder	decorative block with the old bounds and planks texture; lighting and chain-lighting of nearby beacons (LOTRTileEntityBeacon) missing
 weaponRack	-	lotr:weapon_rack	placeholder	decorative block with the old floor bounds; holding/displaying a weapon (TE + renderer) and wall placement missing
-entJar	-	lotr:ent_jar	placeholder	decorative jar with the old bounds; storing and filling Ent-draughts (LOTRTileEntityEntJar) missing
+entJar	-	lotr:ent_jar	ported	LOTRBrewingMachines: stores up to 6 water (buckets, vessels, rain) or one Ent-draught kind (bowls in/out); turning water into a draught with a Fangorn plant needs the Fangorn biome (lotr:fangorn, not ported yet); liquid renderer missing
 butterflyJar	-	lotr:butterfly_jar	placeholder	decorative jar; catching/holding a butterfly (LOTRItemAnimalJar + TE) missing
 trollTotem	0	lotr:troll_totem_head	placeholder	stone placeholder cube; totem model renderer and the troll-summoning ritual (LOTRTileEntityTrollTotem) missing
 trollTotem	1	lotr:troll_totem_body	placeholder	stone placeholder cube; totem model renderer and the troll-summoning ritual (LOTRTileEntityTrollTotem) missing
@@ -118,14 +118,14 @@ birdCage	3	lotr:golden_bird_cage	placeholder	decorative cage; catching/holding a
 birdCageWood	0	lotr:wooden_bird_cage	placeholder	decorative cage; catching/holding a bird (LOTRItemAnimalJar + TE) and stacked-cage connection missing
 signCarved	-	lotr:carved_sign	placeholder	thin stone plate on a wall, no item (made with the chisel); sign text, chisel placement and copying the carved block texture missing
 signCarvedIthildin	-	lotr:carved_ithildin_sign	placeholder	thin stone plate on a wall, no item (made with the chisel); sign text, chisel placement and copying the carved block texture missing
-kebabStand	-	lotr:kebab_stand	placeholder	stand model (base + posts); roasting meat on the spit (LOTRTileEntityKebabStand + renderer) missing
-kebabStandSand	-	lotr:sandstone_kebab_stand	placeholder	stand model (base + posts); roasting meat on the spit (LOTRTileEntityKebabStand + renderer) missing
+kebabStand	-	lotr:kebab_stand	ported	LOTRBrewingMachines: up to 8 meats on the spit, cooks one per 200 ticks into lotr:kebab using fuel from the container below, take meat off by hand, meat drawn as a blockstate model; spinning spit renderer and the old stand model missing
+kebabStandSand	-	lotr:sandstone_kebab_stand	ported	LOTRBrewingMachines: up to 8 meats on the spit, cooks one per 200 ticks into lotr:kebab using fuel from the container below, take meat off by hand, meat drawn as a blockstate model; spinning spit renderer and the old stand model missing
 tauredainDartTrap	-	lotr:taurethrim_dart_trap	placeholder	orientable brick block with the dart-trap face; firing darts at nearby players (LOTRTileEntityDartTrap) missing
 tauredainDartTrapGold	-	lotr:golden_taurethrim_dart_trap	placeholder	orientable brick block with the dart-trap face; firing darts at nearby players (LOTRTileEntityDartTrap) missing
 tauredainDartTrapObsidian	-	lotr:obsidian_taurethrim_dart_trap	placeholder	orientable brick block with the dart-trap face; firing darts at nearby players (LOTRTileEntityDartTrap) missing
 commandTable	-	lotr:table_of_command	placeholder	plain cube with the old top/side textures; map renderer and conquest/command menu missing
 unsmeltery	-	lotr:unsmeltery	ported	LOTRForges: input/fuel/result, 400 ticks, material count derived from crafting + faction recipes (old uncraftable list as lotr:faction_shaped JSONs with table lotr:unsmeltery), random 80% x durability x 70-100% yield; static model without the rocking animation; unsmelt achievement missing; most faction gear unsmelts only once its faction recipes are ported
-millstone	-	lotr:millstone	placeholder	plain cube with the old (inactive) textures; grinding (TE, menu) missing
+millstone	-	lotr:millstone	ported	LOTRBrewingMachines: redstone-powered milling, one item per 200 ticks, lotr:millstone recipes with chance, GUI, hopper faces, comparator output, active textures and smoke
 rhunFireJar	-	lotr:khamuls_fire	placeholder	falling jar model from the old renderer bounds; bursting into Rhûnic fire when it lands or breaks missing
 orcTorchItem	-	lotr:orc_torch	merged	the double torch block item registered by the utility bucket (LOTRItemDoubleTorch -> its block item)
 tauredainDoubleTorchItem	-	lotr:taurethrim_torch	merged	the double torch block item registered by the utility bucket (LOTRItemDoubleTorch -> its block item)

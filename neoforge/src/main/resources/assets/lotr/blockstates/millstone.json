@@ -1,7 +1,10 @@
 {
   "variants": {
-    "": {
+    "active=false": {
       "model": "lotr:block/millstone"
+    },
+    "active=true": {
+      "model": "lotr:block/millstone_active"
     }
   }
 }
