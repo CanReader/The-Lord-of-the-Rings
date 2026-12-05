@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "lotr:item/animal_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -400452
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -5004415
+      }
+    ]
+  }
+}

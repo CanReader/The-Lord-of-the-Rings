@@ -66,7 +66,7 @@ pouch	0	pouch_small	placeholder	pouch inventory/GUI missing; dyeing ported (vani
 pouch	1	pouch_medium	placeholder	pouch inventory/GUI missing; dyeing ported (vanilla crafting_dye, dye tint, cauldron un-dye); faction pouch recipes missing
 pouch	2	pouch_large	placeholder	pouch inventory/GUI missing; dyeing ported (vanilla crafting_dye, dye tint, cauldron un-dye); faction pouch recipes missing
 hobbitPipe	SmokeColour 0-16	hobbit_pipe	placeholder	smoke mechanic missing (use action, smoke particles, magic smoke); smoke-colour dye recipe missing; durability 300 kept
-spawnEgg	entity ids	spawn_egg	placeholder	no LOTR NPCs/entities yet; all per-entity metas collapse here; uses vanilla villager_spawn_egg texture (old used vanilla egg + colour)
+spawnEgg	entity ids	spawn_egg	placeholder	the ported small animals have their own eggs (lotr:<mob>_spawn_egg, LOTRAnimals2, old egg colours as item tints); this generic item stays for LOTR NPCs and the other animals until they exist
 structureSpawner	structure ids	structure_spawner	placeholder	no LOTR structures yet; all per-structure metas collapse here; overlay untinted
 dye	0	dye_elanor	ported	vanilla DyeItem, DyeColor.YELLOW (old ore-dict dyeYellow); in c:dyes/yellow + minecraft:dyes
 dye	1	dye_niphredil	ported	vanilla DyeItem, DyeColor.WHITE (old ore-dict dyeWhite); in c:dyes/white + minecraft:dyes
@@ -150,7 +150,7 @@ banner	40	banner_harad_gulf	placeholder	banner entity missing (placement, factio
 banner	41	banner_bree	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
 sulfurMatch	-	sulfur_match	ported	FlintAndSteelItem subclass: lights fire/candles/campfires, used up (1 per use) instead of damaged
 redBook	-	red_book	placeholder	mini-quest journal GUI missing
-termite	-	termite	placeholder	thrown exploding-termite entity + dispenser behaviour missing; stack 16; gunpowder recipe ported
+termite	-	termite	ported	thrown like a snowball (and by dispensers), explodes on impact (power 2, breaks blocks) via LOTRAnimals2Entities.ThrownTermite; stack 16; gunpowder recipe ported
 utumnoKey	0	utumno_key_ice	placeholder	opening the next Utumno level missing (no Utumno dimension yet)
 utumnoKey	1	utumno_key_obsidian	placeholder	opening the next Utumno level missing (no Utumno dimension yet)
 utumnoKey	2	utumno_key_ice0	ported	plain key part (vanilla shapeless recipe to the key ported)
