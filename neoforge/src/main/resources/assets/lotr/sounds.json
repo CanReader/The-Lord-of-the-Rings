@@ -91,5 +91,133 @@
     "sounds": [
       "lotr:swan/hiss"
     ]
+  },
+  "aurochs.say": {
+    "sounds": [
+      "lotr:aurochs/say1",
+      "lotr:aurochs/say2",
+      "lotr:aurochs/say3"
+    ]
+  },
+  "aurochs.hurt": {
+    "sounds": [
+      "lotr:aurochs/hurt1"
+    ]
+  },
+  "bear.say": {
+    "sounds": [
+      "lotr:bear/say1",
+      "lotr:bear/say2"
+    ]
+  },
+  "bear.hurt": {
+    "sounds": [
+      "lotr:bear/hurt1",
+      "lotr:bear/hurt2"
+    ]
+  },
+  "bear.death": {
+    "sounds": [
+      "lotr:bear/death"
+    ]
+  },
+  "deer.say": {
+    "sounds": [
+      "lotr:deer/say1",
+      "lotr:deer/say2"
+    ]
+  },
+  "deer.hurt": {
+    "sounds": [
+      "lotr:deer/hurt"
+    ]
+  },
+  "deer.death": {
+    "sounds": [
+      "lotr:deer/death"
+    ]
+  },
+  "elk.say": {
+    "sounds": [
+      "lotr:elk/say1",
+      "lotr:elk/say2"
+    ]
+  },
+  "elk.hurt": {
+    "sounds": [
+      "lotr:elk/hurt"
+    ]
+  },
+  "elk.death": {
+    "sounds": [
+      "lotr:elk/death"
+    ]
+  },
+  "lion.say": {
+    "sounds": [
+      "lotr:lion/say"
+    ]
+  },
+  "lion.hurt": {
+    "sounds": [
+      "lotr:lion/hurt"
+    ]
+  },
+  "lion.death": {
+    "sounds": [
+      "lotr:lion/death"
+    ]
+  },
+  "rabbit.hurt": {
+    "sounds": [
+      "lotr:rabbit/hurt1",
+      "lotr:rabbit/hurt2"
+    ]
+  },
+  "rabbit.death": {
+    "sounds": [
+      "lotr:rabbit/death1"
+    ]
+  },
+  "rabbit.flee": {
+    "sounds": [
+      "lotr:rabbit/flee1",
+      "lotr:rabbit/flee2"
+    ]
+  },
+  "rhino.say": {
+    "sounds": [
+      "lotr:rhino/say"
+    ]
+  },
+  "rhino.hurt": {
+    "sounds": [
+      "lotr:rhino/hurt"
+    ]
+  },
+  "rhino.death": {
+    "sounds": [
+      "lotr:rhino/death"
+    ]
+  },
+  "zebra.say": {
+    "sounds": [
+      "lotr:zebra/say"
+    ]
+  },
+  "zebra.hurt": {
+    "sounds": [
+      "lotr:zebra/hurt"
+    ]
+  },
+  "zebra.death": {
+    "sounds": [
+      "lotr:zebra/death"
+    ]
+  },
+  "troll.olog_hai_hammer": {
+    "sounds": [
+      "lotr:troll/olog_hai_hammer"
+    ]
   }
 }
