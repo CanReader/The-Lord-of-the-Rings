@@ -1,6 +1,14 @@
 {
   "values": [
     "lotr:thatch",
-    "lotr:reed_thatch"
+    "lotr:reed_thatch",
+    "lotr:shire_pine_leaves",
+    "lotr:mallorn_leaves",
+    "lotr:mirk_oak_leaves",
+    "lotr:lebethron_leaves",
+    "lotr:beech_leaves",
+    "lotr:holly_leaves",
+    "lotr:banana_leaves",
+    "lotr:mirk_oak_red_leaves"
   ]
 }

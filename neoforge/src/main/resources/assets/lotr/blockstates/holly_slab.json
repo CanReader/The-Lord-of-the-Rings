@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/holly_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/holly_planks"
+    },
+    "type=top": {
+      "model": "lotr:block/holly_slab_top"
+    }
+  }
+}

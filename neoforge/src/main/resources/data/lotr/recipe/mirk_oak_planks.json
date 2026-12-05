@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "lotr:mirk_oak_log"
+  ],
+  "result": {
+    "count": 4,
+    "id": "lotr:mirk_oak_planks"
+  }
+}

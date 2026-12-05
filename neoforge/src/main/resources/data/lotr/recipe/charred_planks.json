@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "lotr:charred_log"
+  ],
+  "result": {
+    "count": 4,
+    "id": "lotr:charred_planks"
+  }
+}
