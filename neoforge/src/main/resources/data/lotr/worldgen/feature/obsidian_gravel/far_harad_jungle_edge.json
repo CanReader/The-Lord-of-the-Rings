@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:ore",
+  "size": 11,
+  "discard_chance_on_air_exposure": 0.0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "lotr:short_grass"
+      },
+      "state": "lotr:obsidian_gravel"
+    },
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:dirt"
+      },
+      "state": "lotr:obsidian_gravel"
+    },
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:grass_block"
+      },
+      "state": "lotr:obsidian_gravel"
+    },
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:short_grass"
+      },
+      "state": "lotr:obsidian_gravel"
+    },
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:stone"
+      },
+      "state": "lotr:obsidian_gravel"
+    }
+  ]
+}

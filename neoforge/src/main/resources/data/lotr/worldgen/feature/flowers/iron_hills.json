@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/dandelion",
+      "weight": 20
+    },
+    {
+      "data": "lotr:patch/poppy",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/blue_orchid",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/bluebell",
+      "weight": 5
+    },
+    {
+      "data": "lotr:patch/dwarfwort",
+      "weight": 1
+    }
+  ]
+}

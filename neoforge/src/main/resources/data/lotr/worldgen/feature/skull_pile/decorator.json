@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:randomized_int",
+    "property": "rotation",
+    "values": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0,
+      "max_inclusive": 15
+    },
+    "source": {
+      "id": "minecraft:skeleton_skull"
+    }
+  }
+}

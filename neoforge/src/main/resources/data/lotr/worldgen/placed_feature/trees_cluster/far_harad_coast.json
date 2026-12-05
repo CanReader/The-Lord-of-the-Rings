@@ -1,0 +1,20 @@
+{
+  "feature": "lotr:trees/far_harad_coast",
+  "placement": [
+    {
+      "type": "lotr:tree_cluster",
+      "size": 3,
+      "chance": 60
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

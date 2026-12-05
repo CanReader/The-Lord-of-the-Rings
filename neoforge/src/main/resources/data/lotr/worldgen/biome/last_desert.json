@@ -12,8 +12,16 @@
   },
   "features": [
     [],
-    [],
-    [],
+    [
+      "lotr:lake_water",
+      "lotr:lake_lava"
+    ],
+    [
+      "lotr:patch_water/sand_in_sand_4",
+      "lotr:patch_water/clay_in_sand_3",
+      "lotr:surface_gravel",
+      "lotr:local/far_harad_boulders"
+    ],
     [],
     [],
     [],
@@ -33,10 +41,27 @@
       "lotr:ore_tin",
       "lotr:ore_topaz"
     ],
-    [],
-    [],
-    [],
-    []
+    [
+      "lotr:cave_cobwebs",
+      "lotr:stalactites"
+    ],
+    [
+      "lotr:spring_water",
+      "lotr:spring_lava"
+    ],
+    [
+      "lotr:trees_extra/last_desert",
+      "lotr:mushrooms/brown_mushroom_random_y",
+      "lotr:mushrooms/red_mushroom_random_y",
+      "lotr:cane/10",
+      "lotr:reeds/dry_10_1",
+      "lotr:plants/last_desert_grass",
+      "lotr:plants/cactus_1_100",
+      "lotr:plants/dead_bush_1_20"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
   ],
   "has_precipitation": false,
   "temperature": 0.7

@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/dandelion",
+      "weight": 20
+    },
+    {
+      "data": "lotr:patch/poppy",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/bluebell",
+      "weight": 5
+    },
+    {
+      "data": "lotr:patch/marigold",
+      "weight": 20
+    },
+    {
+      "data": "lotr:patch/blue_chrysanthemum",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/orange_chrysanthemum",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/pink_chrysanthemum",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/yellow_chrysanthemum",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/white_chrysanthemum",
+      "weight": 10
+    }
+  ]
+}

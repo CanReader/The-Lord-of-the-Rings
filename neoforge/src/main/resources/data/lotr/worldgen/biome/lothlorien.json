@@ -11,8 +11,15 @@
   },
   "features": [
     [],
-    [],
-    [],
+    [
+      "lotr:lake_water",
+      "lotr:lake_lava"
+    ],
+    [
+      "lotr:patch_water/clay_in_dirt_grass_block_3",
+      "lotr:patch_water/white_sand_in_dirt_grass_block_4",
+      "lotr:surface_gravel"
+    ],
     [],
     [],
     [],
@@ -32,10 +39,31 @@
       "lotr:ore_tin",
       "lotr:ore_topaz"
     ],
-    [],
-    [],
-    [],
-    []
+    [
+      "lotr:stalactites"
+    ],
+    [
+      "lotr:spring_water"
+    ],
+    [
+      "lotr:trees/lothlorien",
+      "lotr:willows/2",
+      "lotr:fallen_leaves/2",
+      "lotr:leaf_bushes/1_or_2_1in10",
+      "lotr:flowers/lothlorien_6",
+      "lotr:grass/default_8",
+      "lotr:double_grass/tall_grass_2",
+      "lotr:mushrooms/brown_mushroom_random_y",
+      "lotr:mushrooms/red_mushroom_random_y",
+      "lotr:cane/10",
+      "lotr:reeds/dry_10_1",
+      "lotr:pumpkins",
+      "lotr:berry_bushes",
+      "lotr:plants/lothlorien_torches"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
   ],
   "has_precipitation": true,
   "temperature": 0.9

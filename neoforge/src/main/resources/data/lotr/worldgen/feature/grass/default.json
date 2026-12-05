@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/wild_flax_128",
+      "weight": 200
+    },
+    {
+      "data": "lotr:patch/thistle_128",
+      "weight": 374
+    },
+    {
+      "data": "lotr:patch/flowery_grass_128",
+      "weight": 4655
+    },
+    {
+      "data": "lotr:patch/wheatgrass_128",
+      "weight": 6982
+    },
+    {
+      "data": "lotr:patch/nettles_128",
+      "weight": 785
+    },
+    {
+      "data": "lotr:patch/short_grass_128",
+      "weight": 62053
+    },
+    {
+      "data": "lotr:patch/clover_128",
+      "weight": 8317
+    },
+    {
+      "data": "lotr:patch/vanilla_short_grass_128",
+      "weight": 16633
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:block_column",
+  "direction": "up",
+  "allowed_placement": {
+    "type": "minecraft:not",
+    "predicate": {
+      "type": "minecraft:solid"
+    }
+  },
+  "prioritize_tip": false,
+  "layers": [
+    {
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 0,
+        "max_inclusive": 3
+      },
+      "provider": {
+        "id": "minecraft:stone"
+      }
+    }
+  ]
+}

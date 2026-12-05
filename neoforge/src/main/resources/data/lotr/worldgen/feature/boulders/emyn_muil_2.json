@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": {
+        "feature": "lotr:boulder/emyn_muil_3",
+        "placement": []
+      },
+      "weight": 4
+    },
+    {
+      "data": {
+        "feature": "lotr:boulder/emyn_muil_4",
+        "placement": []
+      },
+      "weight": 1
+    }
+  ]
+}

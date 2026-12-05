@@ -1,0 +1,23 @@
+{
+  "type": "lotr:boulder",
+  "state": "lotr:waste_block",
+  "min_width": 1,
+  "max_width": 3,
+  "surface": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "lotr:dirt_path",
+      "lotr:jungle_grass",
+      "lotr:jungle_mud",
+      "lotr:mordor_dirt",
+      "lotr:mordor_gravel",
+      "lotr:white_sand",
+      "minecraft:coarse_dirt",
+      "minecraft:dirt",
+      "minecraft:grass_block",
+      "minecraft:gravel",
+      "minecraft:podzol",
+      "minecraft:sand"
+    ]
+  }
+}

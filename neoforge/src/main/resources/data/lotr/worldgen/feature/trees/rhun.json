@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/oak",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/spruce",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/pine",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/pine_shrub",
+      "weight": 4000
+    },
+    {
+      "data": "lotr:tree/chestnut",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/chestnut_large",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/aspen",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/aspen_large",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/maple",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/maple_large",
+      "weight": 20
+    }
+  ]
+}

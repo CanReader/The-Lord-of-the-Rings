@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/spruce",
+      "weight": 400
+    },
+    {
+      "data": "lotr:tree/spruce_thin",
+      "weight": 400
+    },
+    {
+      "data": "lotr:tree/spruce_mega",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/spruce_mega_thin",
+      "weight": 10
+    },
+    {
+      "data": "lotr:tree/larch",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/fir",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/pine",
+      "weight": 500
+    }
+  ]
+}

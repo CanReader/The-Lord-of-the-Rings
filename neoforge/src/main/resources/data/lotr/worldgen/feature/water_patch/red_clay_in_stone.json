@@ -1,0 +1,10 @@
+{
+  "type": "lotr:water_patch",
+  "state": "lotr:red_clay",
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": "minecraft:stone"
+  },
+  "radius": 5,
+  "half_height": 1
+}

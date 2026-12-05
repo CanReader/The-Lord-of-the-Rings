@@ -13,16 +13,43 @@
   },
   "features": [
     [],
+    [
+      "lotr:lake_water",
+      "lotr:lake_lava"
+    ],
+    [
+      "lotr:patch_water/sand_in_dirt_grass_block_4",
+      "lotr:patch_water/clay_in_dirt_grass_block_3",
+      "lotr:surface_gravel"
+    ],
     [],
     [],
     [],
     [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+      "lotr:cave_cobwebs",
+      "lotr:stalactites"
+    ],
+    [
+      "lotr:spring_lava_mordor"
+    ],
+    [
+      "lotr:trees/morgul_vale",
+      "lotr:fallen_leaves/0_or_1_1in5",
+      "lotr:leaf_bushes/0_or_1_1in5",
+      "lotr:flowers/morgul_vale_1",
+      "lotr:grass/default_3",
+      "lotr:mushrooms/brown_mushroom_random_y",
+      "lotr:mushrooms/red_mushroom_random_y",
+      "lotr:cane/10",
+      "lotr:reeds/dry_100_1",
+      "lotr:pumpkins",
+      "lotr:berry_bushes",
+      "lotr:plants/morgul_vale_flowers"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
   ],
   "has_precipitation": true,
   "temperature": 1.0

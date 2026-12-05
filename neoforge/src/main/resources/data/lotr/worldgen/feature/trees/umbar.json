@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/oak_desert",
+      "weight": 1000
+    },
+    {
+      "data": "lotr:tree/cedar",
+      "weight": 300
+    },
+    {
+      "data": "lotr:tree/cypress",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/cypress_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/palm",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/date_palm",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/lemon",
+      "weight": 2
+    },
+    {
+      "data": "lotr:tree/orange",
+      "weight": 2
+    },
+    {
+      "data": "lotr:tree/lime",
+      "weight": 2
+    },
+    {
+      "data": "lotr:tree/olive",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/olive_large",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/plum",
+      "weight": 2
+    }
+  ]
+}
