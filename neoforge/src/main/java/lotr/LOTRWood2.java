@@ -96,6 +96,6 @@ public class LOTRWood2 {
     /** LOTRBlockFallenLeaves: hardness 0.2, no collision, drops only when sheared (loot table). */
     private static DeferredBlock<CarpetBlock> fallen(String leaves) {
         return block("fallen_" + leaves + "_leaves", CarpetBlock::new, p -> p.strength(0.2f).sound(SoundType.GRASS)
-                .noCollision().noOcclusion().ignitedByLava().pushReaction(PushReaction.DESTROY));
+                .noCollision().noOcclusion().ignitedByLava().pushReaction(PushReaction.POPPED));
     }
 }
