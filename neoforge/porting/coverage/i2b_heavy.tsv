@@ -1,0 +1,81 @@
+old_field	meta	new_id	status	note
+battleaxeOrc	-	lotr:battleaxe_orc	ported	Item.Properties#axe, old +2 damage, speed x0.75
+sauronMace	-	lotr:sauron_mace	placeholder	hammer stats, damage 8 (old), 1500 uses; MISSING: hold right-click 40t AoE shockwave (12-block radius, 6*strength damage + knockback, spares Mordor allies, maceSauron sound/FX)
+gandalfStaffWhite	-	lotr:gandalf_staff_white	placeholder	damage 8 (old), 1500 uses; MISSING: hold right-click 40t to shoot LOTREntityGandalfFireball (+ ghast sound/FX)
+blacksmithHammer	-	lotr:blacksmith_hammer	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+battleaxeDwarven	-	lotr:battleaxe_dwarven	ported	Item.Properties#axe, old +2 damage, speed x0.75
+hammerDwarven	-	lotr:hammer_dwarven	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+hammerOrc	-	lotr:hammer_orc	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+battleaxeMithril	-	lotr:battleaxe_mithril	ported	Item.Properties#axe, old +2 damage, speed x0.75; crafting-grid recipe ported
+hammerMithril	-	lotr:hammer_mithril	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback; crafting-grid recipe ported
+hammerGondor	-	lotr:hammer_gondor	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+battleaxeUruk	-	lotr:battleaxe_uruk	ported	Item.Properties#axe, old +2 damage, speed x0.75
+hammerUruk	-	lotr:hammer_uruk	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+dunlendingClub	-	lotr:dunlending_club	ported	vanilla WOOD material hammer (old Item.ToolMaterial ctor: no +2); sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+dunlendingTrident	-	lotr:dunlending_trident	placeholder	polearm stats (reach x1.5, speed x0.667); MISSING: hold right-click at water to fish (LOTRFishing loot, splash particles, useDunlendingTrident achievement)
+mattockDwarven	-	lotr:mattock_dwarven	ported	Item.Properties#tool on lotr:mineable/mattock (= mineable/pickaxe + mineable/axe), pickaxe stats
+battleaxeAngmar	-	lotr:battleaxe_angmar	ported	Item.Properties#axe, old +2 damage, speed x0.75
+hammerAngmar	-	lotr:hammer_angmar	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+battleaxeRohan	-	lotr:battleaxe_rohan	ported	Item.Properties#axe, old +2 damage, speed x0.75
+battleaxeBlueDwarven	-	lotr:battleaxe_blue_dwarven	ported	Item.Properties#axe, old +2 damage, speed x0.75
+hammerBlueDwarven	-	lotr:hammer_blue_dwarven	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+mattockBlueDwarven	-	lotr:mattock_blue_dwarven	ported	Item.Properties#tool on lotr:mineable/mattock (= mineable/pickaxe + mineable/axe), pickaxe stats
+orcSkullStaff	-	lotr:orc_skull_staff	ported	Mordor sword-like, repaired with #minecraft:skulls
+battleaxeDolGuldur	-	lotr:battleaxe_dol_guldur	ported	Item.Properties#axe, old +2 damage, speed x0.75
+hammerDolGuldur	-	lotr:hammer_dol_guldur	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+battleaxeBlackUruk	-	lotr:battleaxe_black_uruk	ported	Item.Properties#axe, old +2 damage, speed x0.75
+hammerBlackUruk	-	lotr:hammer_black_uruk	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+battleaxeUtumno	-	lotr:battleaxe_utumno	ported	Item.Properties#axe, old +2 damage, speed x0.75
+hammerUtumno	-	lotr:hammer_utumno	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+balrogWhip	-	lotr:balrog_whip	placeholder	damage 7 (old), reach x1.5, 1000 uses, repaired with balrog_fire, not in enchantable tags (old enchantability 0); MISSING: whip lash on hit / hold right-click (16-block line sets targets on fire and places fire, respects banner protection), strips fire/chill LOTR enchants
+battleaxeIron	-	lotr:battleaxe_iron	ported	Item.Properties#axe, old +2 damage, speed x0.75; crafting-grid recipe ported
+battleaxeBronze	-	lotr:battleaxe_bronze	ported	Item.Properties#axe, old +2 damage, speed x0.75; crafting-grid recipe ported
+battleaxeHalfTroll	-	lotr:battleaxe_half_troll	ported	Item.Properties#axe, old +2 damage, speed x0.75
+hammerHalfTroll	-	lotr:hammer_half_troll	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+maceHalfTroll	-	lotr:mace_half_troll	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+battleaxeMoredain	-	lotr:battleaxe_moredain	ported	Item.Properties#axe, old +2 damage, speed x0.75
+maceMallornCharred	-	lotr:mace_mallorn_charred	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+poleaxeNearHarad	-	lotr:poleaxe_near_harad	ported	sword-like, reach x1.5 (+1.5 entity_interaction_range), speed x0.667
+pikeUruk	-	lotr:pike_uruk	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+polearmOrc	-	lotr:polearm_orc	ported	sword-like, reach x1.5 (+1.5 entity_interaction_range), speed x0.667
+lanceDolAmroth	-	lotr:lance_dol_amroth	placeholder	reach x2, speed x0.5, +1 attack_knockback; MISSING: -20% movement speed while held on foot (LOTREventHandler lanceSpeedBoost)
+polearmHighElven	-	lotr:polearm_high_elven	ported	sword-like, reach x1.5 (+1.5 entity_interaction_range), speed x0.667
+polearmElven	-	lotr:polearm_elven	ported	sword-like, reach x1.5 (+1.5 entity_interaction_range), speed x0.667
+polearmWoodElven	-	lotr:polearm_wood_elven	ported	sword-like, reach x1.5 (+1.5 entity_interaction_range), speed x0.667
+maceNearHarad	-	lotr:mace_near_harad	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+pikeHalfTroll	-	lotr:pike_half_troll	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+pikeIron	-	lotr:pike_iron	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5; crafting-grid recipe ported
+pikeDwarven	-	lotr:pike_dwarven	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+pikeBlueDwarven	-	lotr:pike_blue_dwarven	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+lanceGondor	-	lotr:lance_gondor	placeholder	reach x2, speed x0.5, +1 attack_knockback; MISSING: -20% movement speed while held on foot (LOTREventHandler lanceSpeedBoost)
+battleaxeGundabadUruk	-	lotr:battleaxe_gundabad_uruk	ported	Item.Properties#axe, old +2 damage, speed x0.75
+hammerGundabadUruk	-	lotr:hammer_gundabad_uruk	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+lanceRohan	-	lotr:lance_rohan	placeholder	reach x2, speed x0.5, +1 attack_knockback; MISSING: -20% movement speed while held on foot (LOTREventHandler lanceSpeedBoost)
+longspearElven	-	lotr:longspear_elven	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+longspearHighElven	-	lotr:longspear_high_elven	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+longspearWoodElven	-	lotr:longspear_wood_elven	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+halberdMithril	-	lotr:halberd_mithril	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5; crafting-grid recipe ported
+battleaxeDale	-	lotr:battleaxe_dale	ported	Item.Properties#axe, old +2 damage, speed x0.75
+pikeGundabadUruk	-	lotr:pike_gundabad_uruk	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+hammerTauredain	-	lotr:hammer_tauredain	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+battleaxeTauredain	-	lotr:battleaxe_tauredain	ported	Item.Properties#axe, old +2 damage, speed x0.75
+pikeTauredain	-	lotr:pike_tauredain	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+clubMoredain	-	lotr:club_moredain	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+pikeDale	-	lotr:pike_dale	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+polearmAngmar	-	lotr:polearm_angmar	ported	sword-like, reach x1.5 (+1.5 entity_interaction_range), speed x0.667
+pikeDolGuldur	-	lotr:pike_dol_guldur	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+pikeNearHarad	-	lotr:pike_near_harad	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+battleaxeLossarnach	-	lotr:battleaxe_lossarnach	ported	Item.Properties#axe, old +2 damage, speed x0.75
+tridentPelargir	-	lotr:trident_pelargir	placeholder	polearm stats (reach x1.5, speed x0.667); MISSING: hold right-click at water to fish (LOTRFishing loot, splash particles, useDunlendingTrident achievement)
+pikeGondor	-	lotr:pike_gondor	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+longspearDolAmroth	-	lotr:longspear_dol_amroth	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+polearmRhun	-	lotr:polearm_rhun	ported	sword-like, reach x1.5 (+1.5 entity_interaction_range), speed x0.667
+pikeRhun	-	lotr:pike_rhun	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+mattockMithril	-	lotr:mattock_mithril	ported	Item.Properties#tool on lotr:mineable/mattock (= mineable/pickaxe + mineable/axe), pickaxe stats; crafting-grid recipe ported
+battleaxeRhun	-	lotr:battleaxe_rhun	ported	Item.Properties#axe, old +2 damage, speed x0.75
+polearmRivendell	-	lotr:polearm_rivendell	ported	sword-like, reach x1.5 (+1.5 entity_interaction_range), speed x0.667
+longspearRivendell	-	lotr:longspear_rivendell	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+battleaxeCorsair	-	lotr:battleaxe_corsair	ported	Item.Properties#axe, old +2 damage, speed x0.75
+pikeHarad	-	lotr:pike_harad	ported	sword-like, reach x2 (+3 entity_interaction_range), speed x0.5
+maceBlackNumenorean	-	lotr:mace_black_numenorean	ported	sword-like, old +2 damage, speed x0.667, +1 attack_knockback
+gandalfStaffGrey	-	lotr:gandalf_staff_grey	ported	wooden sword-like, damage 4 (old), 1000 uses
