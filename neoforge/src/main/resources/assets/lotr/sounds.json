@@ -1,0 +1,95 @@
+{
+  "bird.hurt": {
+    "sounds": [
+      "lotr:bird/hurt1"
+    ]
+  },
+  "bird.say": {
+    "sounds": [
+      "lotr:bird/say1",
+      "lotr:bird/say2",
+      "lotr:bird/say3",
+      "lotr:bird/say4",
+      "lotr:bird/say5",
+      "lotr:bird/say6",
+      "lotr:bird/say7",
+      "lotr:bird/say8",
+      "lotr:bird/say9",
+      "lotr:bird/say10",
+      "lotr:bird/say11",
+      "lotr:bird/say12",
+      "lotr:bird/say13",
+      "lotr:bird/say14",
+      "lotr:bird/say15"
+    ]
+  },
+  "bird.crow.hurt": {
+    "sounds": [
+      "lotr:bird/crow/hurt1",
+      "lotr:bird/crow/hurt2"
+    ]
+  },
+  "bird.crow.say": {
+    "sounds": [
+      "lotr:bird/crow/say1",
+      "lotr:bird/crow/say2",
+      "lotr:bird/crow/say3"
+    ]
+  },
+  "bird.seagull.hurt": {
+    "sounds": [
+      "lotr:bird/seagull/hurt1"
+    ]
+  },
+  "bird.seagull.say": {
+    "sounds": [
+      "lotr:bird/seagull/say1",
+      "lotr:bird/seagull/say2",
+      "lotr:bird/seagull/say3"
+    ]
+  },
+  "crocodile.death": {
+    "sounds": [
+      "lotr:crocodile/death"
+    ]
+  },
+  "crocodile.say": {
+    "sounds": [
+      "lotr:crocodile/say"
+    ]
+  },
+  "crocodile.snap": {
+    "sounds": [
+      "lotr:crocodile/snap"
+    ]
+  },
+  "flamingo.death": {
+    "sounds": [
+      "lotr:flamingo/death"
+    ]
+  },
+  "flamingo.hurt": {
+    "sounds": [
+      "lotr:flamingo/hurt1",
+      "lotr:flamingo/hurt2"
+    ]
+  },
+  "flamingo.say": {
+    "sounds": [
+      "lotr:flamingo/say1",
+      "lotr:flamingo/say2"
+    ]
+  },
+  "midges.swarm": {
+    "sounds": [
+      "lotr:midges/swarm1",
+      "lotr:midges/swarm2",
+      "lotr:midges/swarm3"
+    ]
+  },
+  "swan.hiss": {
+    "sounds": [
+      "lotr:swan/hiss"
+    ]
+  }
+}
