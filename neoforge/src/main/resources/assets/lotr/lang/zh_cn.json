@@ -2468,7 +2468,7 @@
   "container.lotr.barrel": "木桶",
   "container.lotr.barrel.empty": "空",
   "container.lotr.barrel.brewing": "%s酿造中",
-  "container.lotr.barrel.full": "%s(%s)×%d",
+  "container.lotr.barrel.full": "%s(%s)×%s",
   "container.lotr.barrel.startBrewing": "开始酿造",
   "container.lotr.barrel.stopBrewing": "结束酿造",
   "container.lotr.armorStand": "铠甲架",
