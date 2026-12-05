@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:angmar_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    " Y ",
+    " Y "
+  ],
+  "key": {
+    "X": "lotr:orc_steel_ingot",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:pickaxe_angmar",
+    "count": 1
+  }
+}

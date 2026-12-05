@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:blue_mountains_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X  ",
+    "XYX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:blue_dwarf_steel_ingot",
+    "Y": "minecraft:leather"
+  },
+  "result": {
+    "id": "lotr:boar_armor_blue_dwarven",
+    "count": 1
+  }
+}

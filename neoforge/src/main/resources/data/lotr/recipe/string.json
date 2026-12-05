@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "lotr:flax"
+  ],
+  "result": {
+    "id": "minecraft:string",
+    "count": 1
+  }
+}

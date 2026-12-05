@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_amroth_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "YXY",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "lotr:swan_feather"
+  },
+  "result": {
+    "id": "lotr:body_dol_amroth",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_guldur_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "YY"
+  ],
+  "key": {
+    "X": "#minecraft:planks",
+    "Y": "lotr:dol_guldur_brick"
+  },
+  "result": {
+    "id": "lotr:dol_guldur_crafting_table",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:utumno_brick_obsidian"
+  },
+  "result": {
+    "id": "lotr:utumno_brick_obsidian_wall",
+    "count": 6
+  }
+}

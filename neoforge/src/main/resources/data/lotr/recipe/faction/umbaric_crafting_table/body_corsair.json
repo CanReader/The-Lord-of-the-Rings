@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "YYY",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:bronze_ingot",
+    "Y": "minecraft:leather"
+  },
+  "result": {
+    "id": "lotr:body_corsair",
+    "count": 1
+  }
+}

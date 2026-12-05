@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rivendell_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:elf_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:high_elven_steel_bars",
+    "count": 16
+  }
+}

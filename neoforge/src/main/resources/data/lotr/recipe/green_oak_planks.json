@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:green_oak_log"
+  ],
+  "result": {
+    "id": "lotr:green_oak_planks",
+    "count": 4
+  }
+}

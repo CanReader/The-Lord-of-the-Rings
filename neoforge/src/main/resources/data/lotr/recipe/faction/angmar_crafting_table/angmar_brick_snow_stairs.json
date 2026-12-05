@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:angmar_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:angmar_brick_snow"
+  },
+  "result": {
+    "id": "lotr:angmar_brick_snow_stairs",
+    "count": 4
+  }
+}

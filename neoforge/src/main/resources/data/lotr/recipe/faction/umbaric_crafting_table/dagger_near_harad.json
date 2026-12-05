@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "Y"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:dagger_near_harad",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:dol_guldur_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:dol_guldur_brick",
+    [
+      "minecraft:vine",
+      "lotr:willow_vines",
+      "lotr:mirkwood_vines"
+    ]
+  ],
+  "result": {
+    "id": "lotr:dol_guldur_brick_mossy",
+    "count": 1
+  }
+}

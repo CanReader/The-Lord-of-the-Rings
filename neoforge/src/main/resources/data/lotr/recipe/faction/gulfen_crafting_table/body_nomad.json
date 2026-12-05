@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gulfen_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:dried_reeds"
+  },
+  "result": {
+    "id": "lotr:body_nomad",
+    "count": 1
+  }
+}

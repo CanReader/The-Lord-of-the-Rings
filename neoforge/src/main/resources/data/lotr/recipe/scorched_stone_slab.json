@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:scorched_stone"
+  },
+  "result": {
+    "id": "lotr:scorched_stone_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XYX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:leather",
+    "Y": "#c:dyes/blue"
+  },
+  "result": {
+    "id": "lotr:body_lamedon_jacket",
+    "count": 1
+  }
+}

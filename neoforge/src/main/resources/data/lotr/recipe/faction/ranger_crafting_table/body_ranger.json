@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:ranger_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "YYY",
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:leather",
+    "Y": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "lotr:body_ranger",
+    "count": 1
+  }
+}

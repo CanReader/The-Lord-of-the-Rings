@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:cedar_leaves"
+  },
+  "result": {
+    "id": "lotr:fallen_cedar_leaves",
+    "count": 6
+  }
+}

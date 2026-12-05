@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "lotr:galvorn_ingot"
+  },
+  "result": {
+    "id": "lotr:boots_galvorn",
+    "count": 1
+  }
+}

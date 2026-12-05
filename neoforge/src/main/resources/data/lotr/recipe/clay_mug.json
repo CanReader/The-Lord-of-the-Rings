@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "X",
+    "Y",
+    "X"
+  ],
+  "key": {
+    "X": "lotr:tin_ingot",
+    "Y": [
+      "minecraft:clay_ball",
+      "lotr:red_clay_ball"
+    ]
+  },
+  "result": {
+    "id": "lotr:clay_mug",
+    "count": 2
+  }
+}

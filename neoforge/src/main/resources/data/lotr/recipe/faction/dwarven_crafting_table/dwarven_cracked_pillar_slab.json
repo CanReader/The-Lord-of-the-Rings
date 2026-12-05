@@ -1,0 +1,15 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dwarven_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:dwarven_cracked_pillar"
+  },
+  "result": {
+    "id": "lotr:dwarven_cracked_pillar_slab",
+    "count": 6
+  }
+}

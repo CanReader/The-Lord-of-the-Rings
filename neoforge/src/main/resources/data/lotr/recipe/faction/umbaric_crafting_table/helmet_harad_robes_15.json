@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "key": {
+    "X": "minecraft:red_wool"
+  },
+  "result": {
+    "id": "lotr:helmet_harad_robes",
+    "count": 1,
+    "components": {
+      "minecraft:dyed_color": 10040115
+    }
+  }
+}

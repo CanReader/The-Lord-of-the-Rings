@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rhunic_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:rhun_brick_red"
+  },
+  "result": {
+    "id": "lotr:rhun_brick_red_carved",
+    "count": 1
+  }
+}

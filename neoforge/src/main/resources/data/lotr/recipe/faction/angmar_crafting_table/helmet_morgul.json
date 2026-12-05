@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:angmar_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "key": {
+    "X": "lotr:morgul_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:helmet_morgul",
+    "count": 1
+  }
+}

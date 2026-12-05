@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:uruk_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXY",
+    "ZYX",
+    "YZX"
+  ],
+  "key": {
+    "X": "lotr:uruk_steel_ingot",
+    "Y": "#c:rods/wooden",
+    "Z": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:uruk_crossbow",
+    "count": 1
+  }
+}

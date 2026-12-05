@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dalish_crafting_table",
+  "category": "misc",
+  "pattern": [
+    " Z ",
+    "XYX"
+  ],
+  "key": {
+    "X": "minecraft:paper",
+    "Y": "minecraft:gunpowder",
+    "Z": "#c:dyes/red"
+  },
+  "result": {
+    "id": "lotr:dale_cracker_red",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rhunic_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": [
+      "minecraft:stone",
+      "minecraft:sandstone"
+    ]
+  },
+  "result": {
+    "id": "lotr:rhun_brick",
+    "count": 4
+  }
+}

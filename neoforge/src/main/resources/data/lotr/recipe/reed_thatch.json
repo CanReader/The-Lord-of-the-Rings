@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:dried_reeds"
+  },
+  "result": {
+    "id": "lotr:reed_thatch",
+    "count": 4
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:clay_tile_dyed_light_blue"
+  },
+  "result": {
+    "id": "lotr:light_blue_clay_tile_slab",
+    "count": 6
+  }
+}

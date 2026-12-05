@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "building",
+  "pattern": [
+    "Z",
+    "X",
+    "Y"
+  ],
+  "key": {
+    "X": "#minecraft:coals",
+    "Y": "lotr:mallorn_stick",
+    "Z": "lotr:niphredil"
+  },
+  "result": {
+    "id": "lotr:silver_mallorn_torch",
+    "count": 4
+  }
+}

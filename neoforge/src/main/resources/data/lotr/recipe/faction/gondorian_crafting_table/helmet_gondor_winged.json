@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XYX"
+  ],
+  "key": {
+    "X": "#c:feathers",
+    "Y": "lotr:helmet_gondor"
+  },
+  "result": {
+    "id": "lotr:helmet_gondor_winged",
+    "count": 1
+  }
+}

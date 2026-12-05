@@ -1,0 +1,12 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:mallorn_log"
+  ],
+  "result": {
+    "id": "lotr:mallorn_planks",
+    "count": 4
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:utumno_pillar_obsidian"
+  },
+  "result": {
+    "id": "lotr:utumno_pillar_obsidian_slab",
+    "count": 6
+  }
+}

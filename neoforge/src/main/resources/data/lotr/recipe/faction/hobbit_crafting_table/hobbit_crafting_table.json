@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:hobbit_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "YY"
+  ],
+  "key": {
+    "X": "#minecraft:wool",
+    "Y": "#minecraft:planks"
+  },
+  "result": {
+    "id": "lotr:hobbit_crafting_table",
+    "count": 1
+  }
+}

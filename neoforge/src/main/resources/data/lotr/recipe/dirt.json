@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:coarse_dirt",
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "minecraft:dirt",
+    "count": 1
+  }
+}

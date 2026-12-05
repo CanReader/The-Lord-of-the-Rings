@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:numenorean_brick"
+  },
+  "result": {
+    "id": "lotr:black_umbar_brick_carved",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " X ",
+    " X ",
+    "YYY"
+  ],
+  "key": {
+    "X": "#c:rods/wooden",
+    "Y": "minecraft:stone"
+  },
+  "result": {
+    "id": "minecraft:armor_stand",
+    "count": 1
+  }
+}

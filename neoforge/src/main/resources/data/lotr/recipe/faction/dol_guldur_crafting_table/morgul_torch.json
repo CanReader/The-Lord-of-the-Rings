@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_guldur_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X",
+    "Y"
+  ],
+  "key": {
+    "X": "lotr:gulduril_crystal",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:morgul_torch",
+    "count": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    "Y Y"
+  ],
+  "key": {
+    "X": "lotr:warg_fur",
+    "Y": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "minecraft:saddle",
+    "count": 1
+  }
+}

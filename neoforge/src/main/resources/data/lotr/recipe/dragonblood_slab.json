@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:dragonblood_planks"
+  },
+  "result": {
+    "id": "lotr:dragonblood_slab",
+    "count": 6
+  }
+}

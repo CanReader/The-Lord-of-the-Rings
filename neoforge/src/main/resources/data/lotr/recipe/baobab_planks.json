@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:baobab_log"
+  ],
+  "result": {
+    "id": "lotr:baobab_planks",
+    "count": 4
+  }
+}

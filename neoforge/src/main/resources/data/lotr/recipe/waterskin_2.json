@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " Y ",
+    "X X",
+    " X "
+  ],
+  "key": {
+    "X": "lotr:warg_fur",
+    "Y": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:waterskin",
+    "count": 2
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:uruk_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:orc_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:orc_plating",
+    "count": 8
+  }
+}

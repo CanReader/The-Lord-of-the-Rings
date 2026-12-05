@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:gondor_brick_rustic_cracked"
+  },
+  "result": {
+    "id": "lotr:gondor_cobblebrick_cracked_wall",
+    "count": 6
+  }
+}

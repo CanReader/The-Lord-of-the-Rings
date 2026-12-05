@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morgul_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XYX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:orc_plating",
+    "Y": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "lotr:rusted_orc_plating",
+    "count": 8
+  }
+}

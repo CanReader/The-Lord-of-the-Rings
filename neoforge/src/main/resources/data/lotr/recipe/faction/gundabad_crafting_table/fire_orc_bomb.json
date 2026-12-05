@@ -1,0 +1,13 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:gundabad_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:orc_bomb",
+    "minecraft:lava_bucket"
+  ],
+  "result": {
+    "id": "lotr:fire_orc_bomb",
+    "count": 1
+  }
+}

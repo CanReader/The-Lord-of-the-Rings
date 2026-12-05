@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rhunic_crafting_table",
+  "category": "building",
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "key": {
+    "X": "#c:nuggets/gold",
+    "Y": "lotr:rhun_brick"
+  },
+  "result": {
+    "id": "lotr:rhun_brick_gold",
+    "count": 1
+  }
+}

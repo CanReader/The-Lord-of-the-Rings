@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:clay_tile"
+  },
+  "result": {
+    "id": "lotr:clay_tile_slab",
+    "count": 6
+  }
+}

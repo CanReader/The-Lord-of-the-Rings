@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rhunic_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "Z",
+    "Y",
+    "X"
+  ],
+  "key": {
+    "X": "lotr:gilded_iron",
+    "Y": "minecraft:gunpowder",
+    "Z": "lotr:naurite"
+  },
+  "result": {
+    "id": "lotr:rhun_fire_pot",
+    "count": 4
+  }
+}

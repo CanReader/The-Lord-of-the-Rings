@@ -1,0 +1,20 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morgul_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "XA",
+    "Y ",
+    "Z "
+  ],
+  "key": {
+    "X": "#minecraft:wool",
+    "Y": "#c:rods/wooden",
+    "Z": "#minecraft:planks",
+    "A": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:banner_nan_ungol",
+    "count": 1
+  }
+}

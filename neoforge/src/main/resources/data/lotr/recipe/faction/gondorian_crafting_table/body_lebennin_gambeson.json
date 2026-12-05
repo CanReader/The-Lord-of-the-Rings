@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XYX",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "#minecraft:wool",
+    "Y": "#c:dyes/light_blue"
+  },
+  "result": {
+    "id": "lotr:body_lebennin_gambeson",
+    "count": 1
+  }
+}

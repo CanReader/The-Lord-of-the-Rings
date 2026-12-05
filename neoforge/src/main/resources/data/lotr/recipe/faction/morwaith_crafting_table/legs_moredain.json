@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morwaith_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "lotr:gemsbok_hide"
+  },
+  "result": {
+    "id": "lotr:legs_moredain",
+    "count": 1
+  }
+}

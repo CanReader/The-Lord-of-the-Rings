@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "#minecraft:planks"
+  },
+  "result": {
+    "id": "lotr:gate_gear",
+    "count": 4
+  }
+}

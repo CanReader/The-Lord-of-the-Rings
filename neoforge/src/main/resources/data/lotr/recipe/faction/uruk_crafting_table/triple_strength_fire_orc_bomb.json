@@ -1,0 +1,13 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:uruk_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:triple_strength_orc_bomb",
+    "minecraft:lava_bucket"
+  ],
+  "result": {
+    "id": "lotr:triple_strength_fire_orc_bomb",
+    "count": 1
+  }
+}

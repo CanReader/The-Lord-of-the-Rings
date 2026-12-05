@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X ",
+    "YA"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "#c:rods/wooden",
+    "A": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:dagger_corsair",
+    "count": 1
+  }
+}

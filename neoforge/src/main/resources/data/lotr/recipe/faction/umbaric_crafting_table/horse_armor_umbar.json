@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X  ",
+    "XYX",
+    "XXX"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "minecraft:leather"
+  },
+  "result": {
+    "id": "lotr:horse_armor_umbar",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morgul_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "lotr:black_uruk_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:boots_black_uruk",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "XA",
+    "Y ",
+    "Z "
+  ],
+  "key": {
+    "X": "#minecraft:wool",
+    "Y": "#c:rods/wooden",
+    "Z": "#minecraft:planks",
+    "A": "#c:dyes/light_blue"
+  },
+  "result": {
+    "id": "lotr:banner_lebennin",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:pine_log"
+  ],
+  "result": {
+    "id": "lotr:pine_planks",
+    "count": 4
+  }
+}

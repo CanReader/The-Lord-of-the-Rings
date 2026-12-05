@@ -1,0 +1,20 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morgul_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "XA",
+    "Y ",
+    "Z "
+  ],
+  "key": {
+    "X": "#minecraft:wool",
+    "Y": "#c:rods/wooden",
+    "Z": "#minecraft:planks",
+    "A": "lotr:black_uruk_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:banner_black_uruk",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gundabad_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "YY"
+  ],
+  "key": {
+    "X": "#minecraft:planks",
+    "Y": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "lotr:gundabad_crafting_table",
+    "count": 1
+  }
+}

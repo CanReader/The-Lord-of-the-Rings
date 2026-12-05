@@ -1,0 +1,15 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dorwinion_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:dorwinion_brick_cracked"
+  },
+  "result": {
+    "id": "lotr:dorwinion_brick_cracked_slab",
+    "count": 6
+  }
+}

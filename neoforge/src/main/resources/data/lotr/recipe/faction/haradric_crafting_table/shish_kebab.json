@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:haradric_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "  X",
+    " X ",
+    "Y  "
+  ],
+  "key": {
+    "X": "lotr:kebab",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:shish_kebab",
+    "count": 2
+  }
+}

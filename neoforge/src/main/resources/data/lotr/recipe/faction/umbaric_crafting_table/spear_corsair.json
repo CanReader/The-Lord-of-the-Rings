@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "  X",
+    " Y ",
+    "YA "
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "#c:rods/wooden",
+    "A": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:spear_corsair",
+    "count": 1
+  }
+}

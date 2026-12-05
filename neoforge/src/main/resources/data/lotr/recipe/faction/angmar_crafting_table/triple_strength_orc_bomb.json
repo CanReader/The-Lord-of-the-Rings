@@ -1,0 +1,14 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:angmar_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:double_strength_orc_bomb",
+    "minecraft:gunpowder",
+    "lotr:orc_steel_ingot"
+  ],
+  "result": {
+    "id": "lotr:triple_strength_orc_bomb",
+    "count": 1
+  }
+}

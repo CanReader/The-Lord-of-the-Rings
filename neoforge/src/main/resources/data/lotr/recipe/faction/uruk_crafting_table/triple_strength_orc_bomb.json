@@ -1,0 +1,14 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:uruk_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:double_strength_orc_bomb",
+    "minecraft:gunpowder",
+    "lotr:uruk_steel_ingot"
+  ],
+  "result": {
+    "id": "lotr:triple_strength_orc_bomb",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:hobbit_crafting_table",
+  "category": "building",
+  "pattern": [
+    "YYY",
+    "ZXZ",
+    "YYY"
+  ],
+  "key": {
+    "X": "lotr:gate_gear",
+    "Y": "#minecraft:planks",
+    "Z": "#c:dyes/green"
+  },
+  "result": {
+    "id": "lotr:green_hobbit_gate",
+    "count": 4
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:pomegranate_log"
+  ],
+  "result": {
+    "id": "lotr:pomegranate_planks",
+    "count": 4
+  }
+}

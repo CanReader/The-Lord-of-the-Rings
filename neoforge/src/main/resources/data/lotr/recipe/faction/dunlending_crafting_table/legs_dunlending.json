@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dunlending_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "Y Y",
+    "X X"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "minecraft:leather"
+  },
+  "result": {
+    "id": "lotr:legs_dunlending",
+    "count": 1
+  }
+}

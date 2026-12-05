@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:angmar_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:angmar_brick"
+  },
+  "result": {
+    "id": "lotr:angmar_brick_wall",
+    "count": 6
+  }
+}

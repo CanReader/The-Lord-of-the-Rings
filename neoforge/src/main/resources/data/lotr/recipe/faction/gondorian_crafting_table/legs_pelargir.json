@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "XYX",
+    "X X"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "#c:dyes/cyan"
+  },
+  "result": {
+    "id": "lotr:legs_pelargir",
+    "count": 1
+  }
+}

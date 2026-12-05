@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_guldur_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "YYY"
+  ],
+  "key": {
+    "X": "#minecraft:wool",
+    "Y": "#minecraft:planks"
+  },
+  "result": {
+    "id": "lotr:orc_bed",
+    "count": 1
+  }
+}

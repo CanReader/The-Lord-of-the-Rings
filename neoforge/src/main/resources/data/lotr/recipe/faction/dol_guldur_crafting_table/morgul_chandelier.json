@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_guldur_crafting_table",
+  "category": "building",
+  "pattern": [
+    " X ",
+    "YZY"
+  ],
+  "key": {
+    "X": "#c:rods/wooden",
+    "Y": "lotr:morgul_torch",
+    "Z": "lotr:morgul_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:morgul_chandelier",
+    "count": 2
+  }
+}

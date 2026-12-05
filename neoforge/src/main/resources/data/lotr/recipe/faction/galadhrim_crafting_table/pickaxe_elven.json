@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    " Y ",
+    " Y "
+  ],
+  "key": {
+    "X": "lotr:elf_steel_ingot",
+    "Y": "lotr:mallorn_stick"
+  },
+  "result": {
+    "id": "lotr:pickaxe_elven",
+    "count": 1
+  }
+}

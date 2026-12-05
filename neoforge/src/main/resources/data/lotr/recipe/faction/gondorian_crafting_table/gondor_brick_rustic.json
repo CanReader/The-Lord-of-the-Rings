@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XY",
+    "YX"
+  ],
+  "key": {
+    "X": "lotr:gondor_rock",
+    "Y": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "lotr:gondor_brick_rustic",
+    "count": 4
+  }
+}

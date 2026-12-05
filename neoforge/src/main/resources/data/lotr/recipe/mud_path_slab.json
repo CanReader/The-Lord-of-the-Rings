@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:jungle_mud_path"
+  },
+  "result": {
+    "id": "lotr:mud_path_slab",
+    "count": 6
+  }
+}

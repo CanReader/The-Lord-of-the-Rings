@@ -1,0 +1,21 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dalish_crafting_table",
+  "category": "building",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EEE"
+  ],
+  "key": {
+    "A": "lotr:maple_syrup",
+    "B": "minecraft:milk_bucket",
+    "C": "lotr:raisins",
+    "D": "#minecraft:eggs",
+    "E": "minecraft:wheat"
+  },
+  "result": {
+    "id": "lotr:dalish_pastry",
+    "count": 1
+  }
+}

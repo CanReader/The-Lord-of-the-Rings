@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:taurethrim_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:tauredain_brick_gold"
+  },
+  "result": {
+    "id": "lotr:tauredain_brick_gold_wall",
+    "count": 6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dunlending_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": "#minecraft:planks"
+  },
+  "result": {
+    "id": "lotr:dunlending_club",
+    "count": 1
+  }
+}

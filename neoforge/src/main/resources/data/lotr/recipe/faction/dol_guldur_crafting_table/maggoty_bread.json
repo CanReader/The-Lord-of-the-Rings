@@ -1,0 +1,15 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_guldur_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:wheat"
+  },
+  "result": {
+    "id": "lotr:maggoty_bread",
+    "count": 1
+  }
+}

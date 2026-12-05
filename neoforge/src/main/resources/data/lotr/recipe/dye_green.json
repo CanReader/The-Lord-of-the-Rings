@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      "lotr:clover",
+      "lotr:four_leaf_clover"
+    ]
+  ],
+  "result": {
+    "id": "lotr:dye_green",
+    "count": 1
+  }
+}

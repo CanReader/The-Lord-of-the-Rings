@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:taurethrim_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:tauredain_brick",
+    [
+      "minecraft:vine",
+      "lotr:willow_vines",
+      "lotr:mirkwood_vines"
+    ]
+  ],
+  "result": {
+    "id": "lotr:tauredain_brick_mossy",
+    "count": 1
+  }
+}

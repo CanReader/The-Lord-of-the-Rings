@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "lotr:bluebell"
+  ],
+  "result": {
+    "id": "lotr:dye_bluebell",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:mordor_rock"
+  },
+  "result": {
+    "id": "lotr:numenorean_brick",
+    "count": 4
+  }
+}

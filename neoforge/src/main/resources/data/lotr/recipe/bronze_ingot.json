@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "lotr:copper_ingot",
+    "lotr:tin_ingot"
+  ],
+  "result": {
+    "id": "lotr:bronze_ingot",
+    "count": 1
+  }
+}
