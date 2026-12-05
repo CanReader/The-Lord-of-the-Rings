@@ -61,7 +61,6 @@ public class LOTRFunctionalBlocks {
 
     private static final List<DeferredBlock<?>> FURNACES = new ArrayList<>(), SMOKERS = new ArrayList<>(),
             CHESTS = new ArrayList<>(), BARRELS = new ArrayList<>(), SPAWNERS = new ArrayList<>();
-    private static final VoxelShape PORTAL_SHAPE = Block.box(0, 0, 0, 16, 1, 16);
 
     static {
         // LOTRBlockCraftingTable: hardness 2.5; Material.rock tables need a pickaxe
@@ -119,8 +118,6 @@ public class LOTRFunctionalBlocks {
         }
 
         // Portals: unbreakable, no item, no teleporting (see coverage)
-        portal("elven_portal", 13, PORTAL_SHAPE);
-        portal("morgul_portal", 13, PORTAL_SHAPE);
         portal("utumno_portal", 0, Block.box(0, 0, 0, 16, 16, 16));
         portal("utumno_return_portal", 15, Block.box(0, 0, 0, 16, 16, 16));
 

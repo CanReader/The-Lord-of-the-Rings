@@ -59,7 +59,7 @@ emerald	-	emerald	existing	registered by LOTROres
 mithrilMail	-	mithril_mail	existing	registered by LOTRMiscItems
 redClayBall	-	red_clay_ball	existing	registered by LOTRMiscItems
 ironNugget	-	iron_nugget	existing	registered by LOTRMiscItems
-goldRing	-	gold_ring	ported	plain item (old class only registered an unrelated icon)
+goldRing	-	gold_ring	ported	plain item (old class only registered an unrelated icon); burning one in the overworld opens the Ring Portal (lotr:portal entity, LOTRPortals)
 silverRing	-	silver_ring	ported	plain item
 mithrilRing	-	mithril_ring	ported	plain item
 pouch	0	pouch_small	placeholder	pouch inventory/GUI missing; dyeing ported (vanilla crafting_dye, dye tint, cauldron un-dye); faction pouch recipes missing

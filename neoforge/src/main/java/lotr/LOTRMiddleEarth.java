@@ -153,8 +153,7 @@ public class LOTRMiddleEarth {
         }
     }
 
-    // shortcut: op command instead of the old ring portal (LOTRBlockPortal frame + LOTREntityPortal from a burning gold
-    // ring) and the Elven/Morgul portals; upgrade when the portal blocks, portal entity and faction alignment are ported.
+    // Op travel command, kept next to the real ways in (the Ring Portal and the Elven / Morgul portals in LOTRPortals).
     private static void registerCommands(RegisterCommandsEvent event) {
         event.getDispatcher().register(Commands.literal(LOTR.MODID)
                 .requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
