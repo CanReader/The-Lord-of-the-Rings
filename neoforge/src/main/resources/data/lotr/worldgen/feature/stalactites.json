@@ -1,0 +1,108 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:rule_based",
+    "rules": [
+      {
+        "if_true": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:solid",
+              "offset": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:any_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_block_tag",
+                  "tag": "minecraft:base_stone_overworld",
+                  "offset": [
+                    0,
+                    1,
+                    0
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "lotr:mordor_rock",
+                    "lotr:gondor_rock",
+                    "lotr:rohan_rock",
+                    "lotr:blue_rock",
+                    "lotr:red_rock",
+                    "lotr:chalk",
+                    "minecraft:sandstone",
+                    "minecraft:cobblestone"
+                  ],
+                  "offset": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "then": {
+          "id": "lotr:stalactite"
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:solid",
+              "offset": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:any_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_block_tag",
+                  "tag": "minecraft:base_stone_overworld",
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "lotr:mordor_rock",
+                    "lotr:gondor_rock",
+                    "lotr:rohan_rock",
+                    "lotr:blue_rock",
+                    "lotr:red_rock",
+                    "lotr:chalk",
+                    "minecraft:sandstone",
+                    "minecraft:cobblestone"
+                  ],
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "then": {
+          "id": "lotr:stalagmite"
+        }
+      }
+    ]
+  }
+}

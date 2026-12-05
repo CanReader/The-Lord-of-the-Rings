@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/jungle",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/jungle_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/mahogany",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/jungle_shrub",
+      "weight": 1000
+    },
+    {
+      "data": "lotr:tree/mango",
+      "weight": 5
+    }
+  ]
+}

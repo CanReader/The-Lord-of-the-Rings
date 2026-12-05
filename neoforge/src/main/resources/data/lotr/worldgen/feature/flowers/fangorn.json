@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/dandelion",
+      "weight": 20
+    },
+    {
+      "data": "lotr:patch/poppy",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/bluebell",
+      "weight": 5
+    },
+    {
+      "data": "lotr:patch/marigold",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/tears_of_yavanna",
+      "weight": 1
+    },
+    {
+      "data": "lotr:patch/fangorns_beard",
+      "weight": 1
+    },
+    {
+      "data": "lotr:patch/huorn_leaf",
+      "weight": 1
+    },
+    {
+      "data": "lotr:patch/elfsong",
+      "weight": 1
+    },
+    {
+      "data": "lotr:patch/sunfruit",
+      "weight": 1
+    },
+    {
+      "data": "lotr:patch/moonflower",
+      "weight": 1
+    }
+  ]
+}

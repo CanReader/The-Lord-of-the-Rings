@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/acacia",
+      "weight": 1010
+    },
+    {
+      "data": "lotr:tree/oak_desert",
+      "weight": 305
+    },
+    {
+      "data": "lotr:tree/baobab",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/mango",
+      "weight": 1
+    },
+    {
+      "data": "lotr:tree/mangrove",
+      "weight": 1000
+    }
+  ]
+}

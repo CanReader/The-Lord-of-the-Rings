@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/oak_tall",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/oak_swamp",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 300
+    },
+    {
+      "data": "lotr:tree/birch",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/birch_large",
+      "weight": 100
+    }
+  ]
+}

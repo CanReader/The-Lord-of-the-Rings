@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/lilac",
+      "weight": 22222
+    },
+    {
+      "data": "lotr:patch/rose_bush",
+      "weight": 22222
+    },
+    {
+      "data": "lotr:patch/peony",
+      "weight": 22222
+    },
+    {
+      "data": "lotr:patch/black_iris",
+      "weight": 33333
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "lotr:water_patch",
+  "state": "lotr:quagmire",
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:dirt",
+      "minecraft:sand"
+    ]
+  },
+  "radius": 7,
+  "half_height": 2
+}

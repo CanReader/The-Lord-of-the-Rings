@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/oak",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/oak_tall",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/lebethron",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/lebethron_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/birch",
+      "weight": 150
+    },
+    {
+      "data": "lotr:tree/birch_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/cedar",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/chestnut",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/chestnut_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/pine",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/cypress",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/cypress_large",
+      "weight": 10
+    },
+    {
+      "data": "lotr:tree/apple",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/pear",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/olive",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/olive_large",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/almond",
+      "weight": 15
+    }
+  ]
+}

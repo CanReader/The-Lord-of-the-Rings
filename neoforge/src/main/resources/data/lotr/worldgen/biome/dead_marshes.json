@@ -27,8 +27,14 @@
   },
   "features": [
     [],
-    [],
-    [],
+    [
+      "lotr:lake_water",
+      "lotr:lake_lava"
+    ],
+    [
+      "lotr:patch_water/quagmire_in_dirt_grass_block_1",
+      "lotr:surface_gravel"
+    ],
     [],
     [],
     [],
@@ -48,10 +54,31 @@
       "lotr:ore_tin",
       "lotr:ore_topaz"
     ],
-    [],
-    [],
-    [],
-    []
+    [
+      "lotr:cave_cobwebs",
+      "lotr:stalactites"
+    ],
+    [
+      "lotr:spring_water",
+      "lotr:spring_lava"
+    ],
+    [
+      "lotr:trees/dead_marshes",
+      "lotr:fallen_leaves/0_or_1_1in4",
+      "lotr:leaf_bushes/0_or_1_1in4",
+      "lotr:logs/2",
+      "lotr:grass/default_fern_plain_8",
+      "lotr:double_grass/tall_grass_2_8",
+      "lotr:mushrooms/brown_mushroom_random_y",
+      "lotr:mushrooms/red_mushroom_random_y",
+      "lotr:cane/20",
+      "lotr:reeds/dry_100_2",
+      "lotr:plants/dead_marshes_dead_marsh_plant",
+      "lotr:plants/dead_marshes_lights"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
   ],
   "has_precipitation": true,
   "temperature": 0.4

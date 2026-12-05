@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:spring_feature",
+  "valid_blocks": [
+    "minecraft:stone",
+    "minecraft:sandstone",
+    "lotr:mordor_rock",
+    "lotr:gondor_rock",
+    "lotr:rohan_rock",
+    "lotr:blue_rock",
+    "lotr:red_rock",
+    "lotr:chalk"
+  ],
+  "state": {
+    "id": "minecraft:lava",
+    "properties": {
+      "falling": "true"
+    }
+  }
+}

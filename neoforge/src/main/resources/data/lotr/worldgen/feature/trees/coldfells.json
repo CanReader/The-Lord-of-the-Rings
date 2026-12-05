@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/fir",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/pine",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/spruce",
+      "weight": 400
+    },
+    {
+      "data": "lotr:tree/spruce_thin",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/oak",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 30
+    },
+    {
+      "data": "lotr:tree/larch",
+      "weight": 300
+    },
+    {
+      "data": "lotr:tree/maple",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/maple_large",
+      "weight": 10
+    }
+  ]
+}

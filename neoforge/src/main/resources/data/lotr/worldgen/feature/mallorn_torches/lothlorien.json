@@ -1,0 +1,308 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:rule_based",
+    "rules": [
+      {
+        "if_true": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "lotr:mallorn_log",
+              "offset": [
+                -1,
+                0,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:air",
+              "offset": [
+                -1,
+                0,
+                -1
+              ]
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:air",
+              "offset": [
+                -1,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "then": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "lotr:silver_mallorn_wall_torch",
+                "properties": {
+                  "facing": "east"
+                }
+              },
+              "weight": 3
+            },
+            {
+              "data": {
+                "id": "lotr:blue_mallorn_wall_torch",
+                "properties": {
+                  "facing": "east"
+                }
+              },
+              "weight": 1
+            },
+            {
+              "data": {
+                "id": "lotr:golden_mallorn_wall_torch",
+                "properties": {
+                  "facing": "east"
+                }
+              },
+              "weight": 1
+            },
+            {
+              "data": {
+                "id": "lotr:green_mallorn_wall_torch",
+                "properties": {
+                  "facing": "east"
+                }
+              },
+              "weight": 1
+            }
+          ]
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "lotr:mallorn_log",
+              "offset": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:air",
+              "offset": [
+                1,
+                0,
+                -1
+              ]
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:air",
+              "offset": [
+                1,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "then": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "lotr:silver_mallorn_wall_torch",
+                "properties": {
+                  "facing": "west"
+                }
+              },
+              "weight": 3
+            },
+            {
+              "data": {
+                "id": "lotr:blue_mallorn_wall_torch",
+                "properties": {
+                  "facing": "west"
+                }
+              },
+              "weight": 1
+            },
+            {
+              "data": {
+                "id": "lotr:golden_mallorn_wall_torch",
+                "properties": {
+                  "facing": "west"
+                }
+              },
+              "weight": 1
+            },
+            {
+              "data": {
+                "id": "lotr:green_mallorn_wall_torch",
+                "properties": {
+                  "facing": "west"
+                }
+              },
+              "weight": 1
+            }
+          ]
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "lotr:mallorn_log",
+              "offset": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:air",
+              "offset": [
+                -1,
+                0,
+                -1
+              ]
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:air",
+              "offset": [
+                1,
+                0,
+                -1
+              ]
+            }
+          ]
+        },
+        "then": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "lotr:silver_mallorn_wall_torch",
+                "properties": {
+                  "facing": "south"
+                }
+              },
+              "weight": 3
+            },
+            {
+              "data": {
+                "id": "lotr:blue_mallorn_wall_torch",
+                "properties": {
+                  "facing": "south"
+                }
+              },
+              "weight": 1
+            },
+            {
+              "data": {
+                "id": "lotr:golden_mallorn_wall_torch",
+                "properties": {
+                  "facing": "south"
+                }
+              },
+              "weight": 1
+            },
+            {
+              "data": {
+                "id": "lotr:green_mallorn_wall_torch",
+                "properties": {
+                  "facing": "south"
+                }
+              },
+              "weight": 1
+            }
+          ]
+        }
+      },
+      {
+        "if_true": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "lotr:mallorn_log",
+              "offset": [
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:air",
+              "offset": [
+                -1,
+                0,
+                1
+              ]
+            },
+            {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:air",
+              "offset": [
+                1,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "then": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "lotr:silver_mallorn_wall_torch",
+                "properties": {
+                  "facing": "north"
+                }
+              },
+              "weight": 3
+            },
+            {
+              "data": {
+                "id": "lotr:blue_mallorn_wall_torch",
+                "properties": {
+                  "facing": "north"
+                }
+              },
+              "weight": 1
+            },
+            {
+              "data": {
+                "id": "lotr:golden_mallorn_wall_torch",
+                "properties": {
+                  "facing": "north"
+                }
+              },
+              "weight": 1
+            },
+            {
+              "data": {
+                "id": "lotr:green_mallorn_wall_torch",
+                "properties": {
+                  "facing": "north"
+                }
+              },
+              "weight": 1
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

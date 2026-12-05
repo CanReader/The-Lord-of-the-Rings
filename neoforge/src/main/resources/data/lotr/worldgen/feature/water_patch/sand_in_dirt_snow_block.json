@@ -1,0 +1,13 @@
+{
+  "type": "lotr:water_patch",
+  "state": "minecraft:sand",
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:dirt",
+      "minecraft:snow_block"
+    ]
+  },
+  "radius": 7,
+  "half_height": 2
+}

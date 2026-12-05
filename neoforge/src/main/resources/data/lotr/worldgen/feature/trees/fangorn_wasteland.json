@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/charred",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/oak_dead",
+      "weight": 300
+    },
+    {
+      "data": "lotr:tree/beech_dead",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/birch_dead",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/charred_fangorn",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/oak_fangorn_dead",
+      "weight": 30
+    },
+    {
+      "data": "lotr:tree/beech_fangorn_dead",
+      "weight": 10
+    }
+  ]
+}

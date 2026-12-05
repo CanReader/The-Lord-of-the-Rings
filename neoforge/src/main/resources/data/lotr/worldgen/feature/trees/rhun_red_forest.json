@@ -1,0 +1,105 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/oak",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/birch",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/birch_tall",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/birch_large",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/beech",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/beech_large",
+      "weight": 10
+    },
+    {
+      "data": "lotr:tree/maple",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/maple_large",
+      "weight": 10
+    },
+    {
+      "data": "lotr:tree/cypress",
+      "weight": 400
+    },
+    {
+      "data": "lotr:tree/cypress_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/oak_shrub",
+      "weight": 600
+    },
+    {
+      "data": "lotr:tree/apple",
+      "weight": 2
+    },
+    {
+      "data": "lotr:tree/pear",
+      "weight": 2
+    },
+    {
+      "data": "lotr:tree/almond",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/plum",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/olive",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/olive_large",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/date_palm",
+      "weight": 25
+    },
+    {
+      "data": "lotr:tree/pomegranate",
+      "weight": 25
+    },
+    {
+      "data": "lotr:tree/redwood",
+      "weight": 10000
+    },
+    {
+      "data": "lotr:tree/redwood_2",
+      "weight": 10000
+    },
+    {
+      "data": "lotr:tree/redwood_3",
+      "weight": 5000
+    },
+    {
+      "data": "lotr:tree/redwood_4",
+      "weight": 5000
+    },
+    {
+      "data": "lotr:tree/redwood_5",
+      "weight": 2000
+    }
+  ]
+}

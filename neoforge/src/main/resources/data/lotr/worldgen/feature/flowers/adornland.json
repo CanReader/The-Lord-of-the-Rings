@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/red_tulip",
+      "weight": 3
+    },
+    {
+      "data": "lotr:patch/orange_tulip",
+      "weight": 3
+    },
+    {
+      "data": "lotr:patch/white_tulip",
+      "weight": 3
+    },
+    {
+      "data": "lotr:patch/pink_tulip",
+      "weight": 3
+    },
+    {
+      "data": "lotr:patch/poppy",
+      "weight": 20
+    },
+    {
+      "data": "lotr:patch/azure_bluet",
+      "weight": 20
+    },
+    {
+      "data": "lotr:patch/oxeye_daisy",
+      "weight": 20
+    },
+    {
+      "data": "lotr:patch/dandelion",
+      "weight": 30
+    },
+    {
+      "data": "lotr:patch/bluebell",
+      "weight": 5
+    },
+    {
+      "data": "lotr:patch/marigold",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/lavender",
+      "weight": 5
+    },
+    {
+      "data": "lotr:patch/simbelmyne",
+      "weight": 1
+    }
+  ]
+}

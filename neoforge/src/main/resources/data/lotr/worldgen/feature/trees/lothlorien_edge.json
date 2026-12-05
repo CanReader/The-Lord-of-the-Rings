@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/oak",
+      "weight": 300
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/larch",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/beech",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/beech_large",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/mallorn",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/mallorn_boughs",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/mallorn_party",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/aspen",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/aspen_large",
+      "weight": 20
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": "lotr:clover",
+        "weight": 499
+      },
+      {
+        "data": "lotr:four_leaf_clover",
+        "weight": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/tall_grass",
+      "weight": 100000
+    }
+  ]
+}

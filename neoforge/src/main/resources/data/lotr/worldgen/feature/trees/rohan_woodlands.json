@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/oak",
+      "weight": 400
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 800
+    },
+    {
+      "data": "lotr:tree/birch",
+      "weight": 70
+    },
+    {
+      "data": "lotr:tree/birch_large",
+      "weight": 10
+    },
+    {
+      "data": "lotr:tree/beech",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/beech_large",
+      "weight": 10
+    },
+    {
+      "data": "lotr:tree/pine",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/apple",
+      "weight": 2
+    },
+    {
+      "data": "lotr:tree/pear",
+      "weight": 2
+    }
+  ]
+}

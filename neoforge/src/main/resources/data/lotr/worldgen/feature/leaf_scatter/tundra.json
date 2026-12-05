@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:spruce_leaves",
+          "properties": {
+            "persistent": "true"
+          }
+        },
+        "weight": 4
+      },
+      {
+        "data": {
+          "id": "lotr:maple_leaves",
+          "properties": {
+            "persistent": "true"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "lotr:beech_leaves",
+          "properties": {
+            "persistent": "true"
+          }
+        },
+        "weight": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/vanilla_short_grass_128",
+      "weight": 33333
+    },
+    {
+      "data": "lotr:patch/short_grass_128",
+      "weight": 66667
+    }
+  ]
+}

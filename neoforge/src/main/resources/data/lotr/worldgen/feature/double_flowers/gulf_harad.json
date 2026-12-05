@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/hibiscus",
+      "weight": 33333
+    },
+    {
+      "data": "lotr:patch/flame_of_harad",
+      "weight": 66667
+    }
+  ]
+}
