@@ -44,10 +44,11 @@ public class LOTRRangedTools {
     private static final PotionContents POISON = new PotionContents(Optional.empty(), Optional.empty(),
             List.of(new MobEffectInstance(MobEffects.POISON, 140)), Optional.empty());
 
-    // bolts fire the vanilla arrow entity (no own bolt entity/renderer yet)
-    public static final DeferredItem<ArrowItem> CROSSBOW_BOLT = ITEMS.registerItem("crossbow_bolt", ArrowItem::new);
-    public static final DeferredItem<ArrowItem> CROSSBOW_BOLT_POISONED = ITEMS.registerItem("crossbow_bolt_poisoned",
-            ArrowItem::new, p -> p.component(DataComponents.POTION_CONTENTS, POISON));
+    // bolts fire LOTRProjectiles.Thrown (old LOTREntityCrossbowBolt), which poisons for the poisoned bolt
+    public static final DeferredItem<LOTRProjectiles.Ammo> CROSSBOW_BOLT = ITEMS.registerItem("crossbow_bolt",
+            p -> new LOTRProjectiles.Ammo(p, LOTRProjectiles.CROSSBOW_BOLT, false));
+    public static final DeferredItem<LOTRProjectiles.Ammo> CROSSBOW_BOLT_POISONED = ITEMS.registerItem("crossbow_bolt_poisoned",
+            p -> new LOTRProjectiles.Ammo(p, LOTRProjectiles.CROSSBOW_BOLT, true));
     private static final Predicate<ItemStack> BOLTS = s -> s.is(CROSSBOW_BOLT) || s.is(CROSSBOW_BOLT_POISONED);
 
     static {
@@ -96,18 +97,19 @@ public class LOTRRangedTools {
 
         ITEMS.registerItem("arrow_poisoned", ArrowItem::new, p -> p.component(DataComponents.POTION_CONTENTS, POISON));
 
-        // placeholders: the throw/shoot/use mechanics need projectile entities or block mechanics not ported yet
-        ITEMS.registerSimpleItem("throwing_axe_dwarven", p -> p.durability(700));
-        ITEMS.registerSimpleItem("throwing_axe_blue_dwarven", p -> p.durability(650));
-        ITEMS.registerSimpleItem("throwing_axe_bronze", p -> p.durability(230));
-        ITEMS.registerSimpleItem("throwing_axe_iron", p -> p.durability(250));
-        ITEMS.registerSimpleItem("throwing_axe_lossarnach", p -> p.durability(300));
-        ITEMS.registerSimpleItem("tauredain_blowgun", p -> p.durability(300));
-        ITEMS.registerSimpleItem("tauredain_dart");
-        ITEMS.registerSimpleItem("tauredain_dart_poisoned");
-        ITEMS.registerSimpleItem("sling", p -> p.durability(250));
-        ITEMS.registerSimpleItem("pebble");
-        ITEMS.registerSimpleItem("rhun_fire_pot", p -> p.stacksTo(4));
+        // projectile throwers/ammo (LOTRProjectiles); throwing axe: old material uses, damage and repair item
+        throwingAxe("throwing_axe_dwarven", 700, 3f, repairs("dwarven"));
+        throwingAxe("throwing_axe_blue_dwarven", 650, 3f, repairs("blue_dwarven"));
+        throwingAxe("throwing_axe_bronze", 230, 1.5f, repairs("bronze"));
+        throwingAxe("throwing_axe_iron", 250, 2f, ToolMaterial.IRON.repairItems());
+        throwingAxe("throwing_axe_lossarnach", 300, 2.5f, repairs("lossarnach"));
+        ITEMS.registerItem("tauredain_blowgun", LOTRProjectiles.Blowgun::new, p -> p.durability(300));
+        ITEMS.registerItem("tauredain_dart", p -> new LOTRProjectiles.Ammo(p, LOTRProjectiles.DART, false));
+        ITEMS.registerItem("tauredain_dart_poisoned", p -> new LOTRProjectiles.Ammo(p, LOTRProjectiles.DART, true));
+        ITEMS.registerItem("sling", LOTRProjectiles.Sling::new, p -> p.durability(250).repairable(Items.LEATHER));
+        ITEMS.registerItem("pebble", p -> new LOTRProjectiles.ThrowItem(p, LOTRProjectiles.PEBBLE, 1.0F));
+        ITEMS.registerItem("rhun_fire_pot", p -> new LOTRProjectiles.ThrowItem(p, LOTRProjectiles.RHUN_FIRE_POT, 1.2F), p -> p.stacksTo(4));
+        // placeholders: the use mechanics need block mechanics not ported yet
         ITEMS.registerSimpleItem("chisel", p -> p.durability(100));
         ITEMS.registerSimpleItem("chisel_ithildin", p -> p.durability(100));
         ITEMS.registerSimpleItem("branding_iron", p -> p.durability(100));
@@ -138,6 +140,10 @@ public class LOTRRangedTools {
         ITEMS.registerSimpleItem("pickaxe_" + n, p -> p.pickaxe(m, 1f, -2.8f));
         ITEMS.registerSimpleItem("axe_" + n, p -> p.axe(m, 6f, -3.1f));
         ITEMS.registerSimpleItem("hoe_" + n, p -> p.hoe(m, -2f, -1f));
+    }
+
+    private static void throwingAxe(String id, int uses, float damage, TagKey<Item> repair) {
+        ITEMS.registerItem(id, p -> new LOTRProjectiles.ThrowingAxe(p, damage), p -> p.durability(uses).repairable(repair));
     }
 
     // shortcut: bows repair with string only (old also accepted the material ingot), add per-material tags if wanted
@@ -203,7 +209,8 @@ public class LOTRRangedTools {
         @Override
         protected void shootProjectile(LivingEntity shooter, Projectile projectile, int index, float power,
                 float uncertainty, float angle, @Nullable LivingEntity target) {
-            super.shootProjectile(shooter, projectile, index, power * speed, uncertainty, angle, target);
+            // old LOTRItemCrossbow launched at 3.0 * speed factor, vanilla crossbows at 3.15
+            super.shootProjectile(shooter, projectile, index, power * speed * 3.0f / 3.15f, uncertainty, angle, target);
         }
     }
 }

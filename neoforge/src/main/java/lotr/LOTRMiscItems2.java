@@ -36,10 +36,11 @@ public class LOTRMiscItems2 {
         for (String n : new String[] {
             "gold_ring", "silver_ring", "mithril_ring", "silver_coin", "silver_coin_10", "silver_coin_100", "pearl", "coral",
             "ancient_parts_sword_tip", "ancient_parts_sword_blade", "ancient_parts_sword_hilt", "ancient_parts_armor_plate",
-            "mystery_web", "spawn_egg", "structure_spawner", "balrog_fire", "chilling", "bounty_trophy", "mithril_book"
+            "spawn_egg", "structure_spawner", "balrog_fire", "chilling", "bounty_trophy", "mithril_book"
         }) {
             ITEMS.registerSimpleItem(n);
         }
+        ITEMS.registerItem("mystery_web", p -> new LOTRProjectiles.ThrowItem(p, LOTRProjectiles.MYSTERY_WEB, 0.5F));
         ITEMS.registerItem("termite", LOTRAnimals2Entities.TermiteItem::new, p -> p.stacksTo(16));
         for (String n : new String[] {
             "banner_gondor", "banner_rohan", "banner_mordor", "banner_lothlorien", "banner_mirkwood", "banner_dunland",

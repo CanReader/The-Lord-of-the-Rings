@@ -6,15 +6,15 @@ daggerOrcPoisoned	-	dagger_orc_poisoned	ported	dagger whose hits apply Poison (1
 sting	-	sting	placeholder	High Elven dagger +1 damage, 700 uses; missing: glows near orcs (40 blocks), fast-cuts Ungoliant webs, Bane of Spiders enchant affinity
 swordMithril	-	sword_mithril	existing	registered by LOTRTools
 swordGondor	-	sword_gondor	existing	registered by LOTRArmory
-spearGondor	-	spear_gondor	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
-spearOrc	-	spear_orc	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
-spearBronze	-	spear_bronze	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
+spearGondor	-	spear_gondor	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
+spearOrc	-	spear_orc	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
+spearBronze	-	spear_bronze	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 spearIron	-	minecraft:iron_spear	vanilla	vanilla 26.3 minecraft:iron_spear (same diagonal recipe); old throwable LOTR spear
-spearMithril	-	spear_mithril	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearMithril	-	spear_mithril	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 anduril	-	anduril	ported	iron-material sword, old damage 9, 1500 uses (story item, no special mechanic)
 swordMallorn	-	sword_mallorn	ported	sword(material, 3, -2.4)
 swordElven	-	sword_elven	existing	registered by LOTRArmory
-spearElven	-	spear_elven	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
+spearElven	-	spear_elven	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 daggerGondor	-	dagger_gondor	existing	registered by LOTRArmory
 daggerElven	-	dagger_elven	existing	registered by LOTRArmory
 swordDwarven	-	sword_dwarven	existing	registered by LOTRArmory
@@ -25,14 +25,14 @@ daggerMithril	-	dagger_mithril	ported	dagger = sword(material, 0, -2) (old sword
 scimitarUruk	-	scimitar_uruk	ported	sword(material, 3, -2.4)
 daggerUruk	-	dagger_uruk	existing	registered by LOTRArmory
 daggerUrukPoisoned	-	dagger_uruk_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearUruk	-	spear_uruk	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
+spearUruk	-	spear_uruk	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordRohan	-	sword_rohan	existing	registered by LOTRArmory
 daggerRohan	-	dagger_rohan	existing	registered by LOTRArmory
-spearRohan	-	spear_rohan	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
+spearRohan	-	spear_rohan	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 morgulBlade	-	morgul_blade	ported	sword(material, 3, -2.4)
 swordWoodElven	-	sword_wood_elven	existing	registered by LOTRArmory
 daggerWoodElven	-	dagger_wood_elven	existing	registered by LOTRArmory
-spearWoodElven	-	spear_wood_elven	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
+spearWoodElven	-	spear_wood_elven	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 commandSword	-	command_sword	placeholder	unbreakable iron sword, old damage 1; missing: right-click commands hired NPC squadron to attack the looked-at target
 daggerBronzePoisoned	-	dagger_bronze_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
 daggerIronPoisoned	-	dagger_iron_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
@@ -45,43 +45,43 @@ daggerWoodElvenPoisoned	-	dagger_wood_elven_poisoned	ported	dagger whose hits ap
 swordAngmar	-	sword_angmar	ported	sword(material, 3, -2.4)
 daggerAngmar	-	dagger_angmar	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerAngmarPoisoned	-	dagger_angmar_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearAngmar	-	spear_angmar	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearAngmar	-	spear_angmar	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 scimitarNearHarad	-	scimitar_near_harad	ported	sword(material, 3, -2.4)
 swordHighElven	-	sword_high_elven	existing	registered by LOTRArmory
 daggerHighElven	-	dagger_high_elven	existing	registered by LOTRArmory
 daggerHighElvenPoisoned	-	dagger_high_elven_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants); elven-blade glow near orcs (1.7.10 client renderer) not ported
-spearHighElven	-	spear_high_elven	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
+spearHighElven	-	spear_high_elven	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 daggerNearHarad	-	dagger_near_harad	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerNearHaradPoisoned	-	dagger_near_harad_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearNearHarad	-	spear_near_harad	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearNearHarad	-	spear_near_harad	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordBlueDwarven	-	sword_blue_dwarven	existing	registered by LOTRArmory
 daggerBlueDwarven	-	dagger_blue_dwarven	existing	registered by LOTRArmory
 daggerBlueDwarvenPoisoned	-	dagger_blue_dwarven_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearDwarven	-	spear_dwarven	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
-spearBlueDwarven	-	spear_blue_dwarven	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
+spearDwarven	-	spear_dwarven	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
+spearBlueDwarven	-	spear_blue_dwarven	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordDolGuldur	-	sword_dol_guldur	ported	sword(material, 3, -2.4)
 daggerDolGuldur	-	dagger_dol_guldur	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerDolGuldurPoisoned	-	dagger_dol_guldur_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearDolGuldur	-	spear_dol_guldur	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearDolGuldur	-	spear_dol_guldur	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 scimitarBlackUruk	-	scimitar_black_uruk	ported	sword(material, 3, -2.4)
 daggerBlackUruk	-	dagger_black_uruk	existing	registered by LOTRArmory
 daggerBlackUrukPoisoned	-	dagger_black_uruk_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearBlackUruk	-	spear_black_uruk	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
+spearBlackUruk	-	spear_black_uruk	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordUtumno	-	sword_utumno	ported	sword(material, 3, -2.4)
 daggerUtumno	-	dagger_utumno	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerUtumnoPoisoned	-	dagger_utumno_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearUtumno	-	spear_utumno	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearUtumno	-	spear_utumno	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 scimitarHalfTroll	-	scimitar_half_troll	ported	sword(material, 3, -2.4)
 daggerHalfTroll	-	dagger_half_troll	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerHalfTrollPoisoned	-	dagger_half_troll_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
 swordDolAmroth	-	sword_dol_amroth	existing	registered by LOTRArmory
 daggerMoredain	-	dagger_moredain	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerMoredainPoisoned	-	dagger_moredain_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearMoredain	-	spear_moredain	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearMoredain	-	spear_moredain	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordGondolin	-	sword_gondolin	ported	sword(material, 3, -2.4); elven-blade glow near orcs (1.7.10 client renderer) not ported
 daggerTauredain	-	dagger_tauredain	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerTauredainPoisoned	-	dagger_tauredain_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearTauredain	-	spear_tauredain	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearTauredain	-	spear_tauredain	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordTauredain	-	sword_tauredain	ported	sword(material, 3, -2.4)
 daggerBarrow	-	dagger_barrow	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerBarrowPoisoned	-	dagger_barrow_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
@@ -93,11 +93,11 @@ ringil	-	ringil	placeholder	High Elven sword, damage 9 (old), 1500 uses; missing
 swordDale	-	sword_dale	ported	sword(material, 3, -2.4)
 daggerDale	-	dagger_dale	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerDalePoisoned	-	dagger_dale_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearDale	-	spear_dale	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
-spearBladorthin	-	spear_bladorthin	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearDale	-	spear_dale	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
+spearBladorthin	-	spear_bladorthin	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 daggerGundabadUruk	-	dagger_gundabad_uruk	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerGundabadUrukPoisoned	-	dagger_gundabad_uruk_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearGundabadUruk	-	spear_gundabad_uruk	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearGundabadUruk	-	spear_gundabad_uruk	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordDorwinionElf	-	sword_dorwinion_elf	ported	sword(material, 3, -2.4); elven-blade glow near orcs (1.7.10 client renderer) not ported
 daggerDorwinionElf	-	dagger_dorwinion_elf	ported	dagger = sword(material, 0, -2) (old sword - 3); elven-blade glow near orcs (1.7.10 client renderer) not ported
 daggerDorwinionElfPoisoned	-	dagger_dorwinion_elf_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants); elven-blade glow near orcs (1.7.10 client renderer) not ported
@@ -107,28 +107,28 @@ spearStone	-	minecraft:stone_spear	vanilla	vanilla 26.3 minecraft:stone_spear (s
 swordRhun	-	sword_rhun	ported	sword(material, 3, -2.4)
 daggerRhun	-	dagger_rhun	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerRhunPoisoned	-	dagger_rhun_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearRhun	-	spear_rhun	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearRhun	-	spear_rhun	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordRivendell	-	sword_rivendell	existing	registered by LOTRArmory
 daggerRivendell	-	dagger_rivendell	existing	registered by LOTRArmory
 daggerRivendellPoisoned	-	dagger_rivendell_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants); elven-blade glow near orcs (1.7.10 client renderer) not ported
-spearRivendell	-	spear_rivendell	existing	registered by LOTRArmory; vanilla kinetic spear, old throw missing
+spearRivendell	-	spear_rivendell	existing	registered by LOTRArmory; vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordArnor	-	sword_arnor	ported	sword(material, 3, -2.4)
 daggerArnor	-	dagger_arnor	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerArnorPoisoned	-	dagger_arnor_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearArnor	-	spear_arnor	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearArnor	-	spear_arnor	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordMoredain	-	sword_moredain	ported	sword(material, 3, -2.4)
 swordCorsair	-	sword_corsair	ported	sword(material, 3, -2.4)
 daggerCorsair	-	dagger_corsair	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerCorsairPoisoned	-	dagger_corsair_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearCorsair	-	spear_corsair	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearCorsair	-	spear_corsair	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordHarad	-	sword_harad	ported	sword(material, 3, -2.4)
 daggerHarad	-	dagger_harad	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerHaradPoisoned	-	dagger_harad_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearHarad	-	spear_harad	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearHarad	-	spear_harad	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 swordGulfHarad	-	sword_gulf_harad	ported	sword(material, 3, -2.4)
 daggerAncientHarad	-	dagger_ancient_harad	ported	dagger = sword(material, 0, -2) (old sword - 3)
 swordBlackNumenorean	-	sword_black_numenorean	ported	sword(material, 3, -2.4)
 daggerBlackNumenorean	-	dagger_black_numenorean	ported	dagger = sword(material, 0, -2) (old sword - 3)
 daggerBlackNumenoreanPoisoned	-	dagger_black_numenorean_poisoned	ported	dagger whose hits apply Poison (1.7.10 applyStandardPoison durations); recipe dagger + bottle_poison (crafting_transmute keeps damage/enchants)
-spearBlackNumenorean	-	spear_black_numenorean	placeholder	vanilla 26.3 kinetic spear (Item.Properties#spear, iron timings); missing: right-click throw (LOTREntitySpear projectile)
+spearBlackNumenorean	-	spear_black_numenorean	ported	vanilla 26.3 spear stab (Item.Properties#spear, iron timings) without the kinetic lunge; right-click charges the old throw (LOTRProjectiles.Spear: 20-tick draw, speed up to 3, damage ceil(speed x (material dmg + 3 + Sharpness bonus) x 0.7), critical at full draw, picked up again at -1 durability, dispenser)
 glamdring	-	glamdring	placeholder	Gondolin-material sword; missing: elven-blade glow near orcs (24 blocks)

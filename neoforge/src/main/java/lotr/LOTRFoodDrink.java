@@ -137,8 +137,8 @@ public class LOTRFoodDrink {
             ITEMS.registerSimpleItem((String) s[0], p -> p.stacksTo(1).food(fp((int) s[1], (float) s[2], false)).usingConvertsTo(Items.BOWL));
         }
 
-        // plain items: conker throwing, salting soil and opening crackers are not ported
-        ITEMS.registerSimpleItem("chestnut", p -> p.stacksTo(16));
+        ITEMS.registerItem("chestnut", p -> new LOTRProjectiles.ThrowItem(p, LOTRProjectiles.CHESTNUT, 1.0F), p -> p.stacksTo(16));
+        // plain items: salting soil and opening crackers are not ported
         ITEMS.registerSimpleItem("salt");
         for (String c : new String[] {"red", "blue", "green", "silver", "gold"}) {
             ITEMS.registerSimpleItem("dale_cracker_" + c, p -> p.stacksTo(1));

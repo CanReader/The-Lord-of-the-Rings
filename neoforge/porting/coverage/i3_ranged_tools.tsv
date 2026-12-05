@@ -73,24 +73,24 @@ rangerBow	-	ranger_bow	ported	BowItem subclass, old draw time 20 ticks + launch-
 rhunBow	-	rhun_bow	ported	BowItem subclass, old draw time 16 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
 dorwinionElfBow	-	dorwinion_elf_bow	ported	BowItem subclass, old draw time 20 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
 rivendellBow	-	rivendell_bow	ported	BowItem subclass, old draw time 16 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
-urukCrossbow	-	uruk_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor; vanilla 1.25 s charge (old 2.5 s); recipe skipped: faction crafting table
-ironCrossbow	-	iron_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor; vanilla 1.25 s charge (old 2.5 s); recipe ported
-mithrilCrossbow	-	mithril_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor; vanilla 1.25 s charge (old 2.5 s); recipe ported
-bronzeCrossbow	-	bronze_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor; vanilla 1.25 s charge (old 2.5 s); recipe ported
-crossbowBolt	-	crossbow_bolt	ported	ArrowItem ammo for lotr crossbows; flies as the vanilla arrow entity (no own bolt entity/renderer, old bolt damage x2 formula missing); recipe ported
-crossbowBoltPoisoned	-	crossbow_bolt_poisoned	ported	bolt + potion_contents Poison I 7 s (vanilla tipped-arrow effect path); recipe skipped: orc/near harad crafting table
+urukCrossbow	-	uruk_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor (launch speed 3.0 x factor as before); vanilla 1.25 s charge (old 2.5 s); recipe skipped: faction crafting table
+ironCrossbow	-	iron_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor (launch speed 3.0 x factor as before); vanilla 1.25 s charge (old 2.5 s); recipe ported
+mithrilCrossbow	-	mithril_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor (launch speed 3.0 x factor as before); vanilla 1.25 s charge (old 2.5 s); recipe ported
+bronzeCrossbow	-	bronze_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor (launch speed 3.0 x factor as before); vanilla 1.25 s charge (old 2.5 s); recipe ported
+crossbowBolt	-	crossbow_bolt	ported	ammo for lotr crossbows, fires lotr:crossbow_bolt (old LOTREntityCrossbowBolt): damage ceil(speed x 4) + crit bonus, breaks on hit, arrow model with the old bolt texture; dispenser (vanilla sound, old lotr:item.crossbow sound not ported); recipe ported
+crossbowBoltPoisoned	-	crossbow_bolt_poisoned	ported	same bolt entity; on hit the old standard poison (Poison I for d + rand(d) s, d = 1 + 2 x difficulty) instead of a tipped-arrow effect, old poisoned bolt texture; recipe skipped: orc/near harad crafting table
 arrowPoisoned	-	arrow_poisoned	ported	ArrowItem + potion_contents Poison I 7 s (old: 5-9 s by difficulty), in #minecraft:arrows; recipe skipped: orc/near harad crafting table
-throwingAxeDwarven	-	throwing_axe_dwarven	placeholder	projectile entity missing (throwing); recipe skipped: dwarven crafting table
-throwingAxeBlueDwarven	-	throwing_axe_blue_dwarven	placeholder	projectile entity missing (throwing); recipe skipped: blue mountains crafting table
-throwingAxeBronze	-	throwing_axe_bronze	placeholder	projectile entity missing (throwing); recipe ported
-throwingAxeIron	-	throwing_axe_iron	placeholder	projectile entity missing (throwing); recipe ported
-throwingAxeLossarnach	-	throwing_axe_lossarnach	placeholder	projectile entity missing (throwing); recipe skipped: gondor crafting table
-tauredainBlowgun	-	tauredain_blowgun	placeholder	projectile entity missing (dart shooting); recipe skipped: tauredain crafting table
-tauredainDart	-	tauredain_dart	placeholder	projectile entity missing (dart, blowgun ammo); recipe skipped: tauredain crafting table
-tauredainDartPoisoned	-	tauredain_dart_poisoned	placeholder	projectile entity missing (poisoned dart); recipe skipped: tauredain crafting table
-sling	-	sling	placeholder	projectile entity missing (slinging pebbles); recipe ported
-pebble	-	pebble	placeholder	projectile entity missing (thrown pebble); recipe ported
-rhunFirePot	-	rhun_fire_pot	placeholder	projectile entity missing (thrown fire pot); recipe skipped: rhun crafting table
+throwingAxeDwarven	-	throwing_axe_dwarven	ported	LOTRProjectiles.ThrowingAxe: right-click throws at once (speed 3, always critical), damage ceil(speed x (material dmg + 4 + Sharpness bonus) x 0.5), Fire Aspect/Flame set it alight, picked up again at -1 durability, dispenser; enchanting tags not set up; recipe skipped: dwarven crafting table
+throwingAxeBlueDwarven	-	throwing_axe_blue_dwarven	ported	LOTRProjectiles.ThrowingAxe: right-click throws at once (speed 3, always critical), damage ceil(speed x (material dmg + 4 + Sharpness bonus) x 0.5), Fire Aspect/Flame set it alight, picked up again at -1 durability, dispenser; enchanting tags not set up; recipe skipped: blue mountains crafting table
+throwingAxeBronze	-	throwing_axe_bronze	ported	LOTRProjectiles.ThrowingAxe: right-click throws at once (speed 3, always critical), damage ceil(speed x (material dmg + 4 + Sharpness bonus) x 0.5), Fire Aspect/Flame set it alight, picked up again at -1 durability, dispenser; enchanting tags not set up; recipe ported
+throwingAxeIron	-	throwing_axe_iron	ported	LOTRProjectiles.ThrowingAxe: right-click throws at once (speed 3, always critical), damage ceil(speed x (material dmg + 4 + Sharpness bonus) x 0.5), Fire Aspect/Flame set it alight, picked up again at -1 durability, dispenser; enchanting tags not set up; recipe ported
+throwingAxeLossarnach	-	throwing_axe_lossarnach	ported	LOTRProjectiles.ThrowingAxe: right-click throws at once (speed 3, always critical), damage ceil(speed x (material dmg + 4 + Sharpness bonus) x 0.5), Fire Aspect/Flame set it alight, picked up again at -1 durability, dispenser; enchanting tags not set up; recipe skipped: gondor crafting table
+tauredainBlowgun	-	tauredain_blowgun	ported	LOTRProjectiles.Blowgun: shoots the first dart in the inventory (creative: a free dart), full draw 5 ticks, needs 65%, speed up to 3, lotr:item.dart sound; reed repair not ported; recipe skipped: tauredain crafting table
+tauredainDart	-	tauredain_dart	ported	blowgun ammo, lotr:dart entity: damage ceil(speed x 1), half knockback, breaks on hit; dispenser speed 1.5 (vanilla sound); recipe skipped: tauredain crafting table
+tauredainDartPoisoned	-	tauredain_dart_poisoned	ported	same dart entity + the old standard poison on hit; recipe skipped: tauredain crafting table
+sling	-	sling	ported	LOTRProjectiles.Sling: right-click uses a pebble from the inventory (none needed in creative) and 1 durability, the pebble deals 2; leather repair; recipe ported
+pebble	-	pebble	ported	thrown (speed 1, gravity 0.04, skims on water), 1 damage, drops itself again; dispenser; recipe ported
+rhunFirePot	-	rhun_fire_pot	ported	thrown (speed 1.2): 3 damage + 4-8 s fire to the mob hit, 1 damage + 2-4 s fire to mobs within 3 blocks, plate-break sound; dispenser; missing: bursting a hit Rhun fire jar (jar burst not ported), bird-hit achievement; recipe skipped: rhun crafting table
 chisel	-	chisel	placeholder	sign-carving mechanic missing (carved sign blocks); recipe ported
 chiselIthildin	-	chisel_ithildin	placeholder	ithildin sign-carving mechanic missing; recipe skipped: dwarf/elf crafting table (chisel + ithildin)
 brandingIron	-	branding_iron	placeholder	heating + NPC-branding mechanic missing (hot texture unused); recipes ported
