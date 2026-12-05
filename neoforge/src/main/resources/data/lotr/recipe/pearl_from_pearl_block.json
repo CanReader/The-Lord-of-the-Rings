@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "lotr:pearl"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:pearl_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "lotr:pearl"
+  }
+}

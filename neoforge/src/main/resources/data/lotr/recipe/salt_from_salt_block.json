@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "lotr:salt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:salt_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "lotr:salt"
+  }
+}

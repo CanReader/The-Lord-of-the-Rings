@@ -179,7 +179,7 @@ guldurilBrick	9	lotr:gulduril_numenorean_brick	placeholder	missing animated guld
 blockOreStorage	0	lotr:copper_block	existing	registered by LOTRStorageBlocks
 blockOreStorage	1	lotr:tin_block	existing	registered by LOTRStorageBlocks
 blockOreStorage	2	lotr:bronze_block	existing	registered by LOTRArmory
-blockOreStorage	3	lotr:silver_block	existing	registered by LOTRStorageBlocks
+blockOreStorage	3	lotr:silver_block	existing	registered by LOTRFoodDrink
 blockOreStorage	4	lotr:mithril_block	existing	registered by LOTRStorageBlocks
 blockOreStorage	5	lotr:orc_steel_block	existing	registered by LOTRStorageBlocks
 blockOreStorage	6	lotr:quendite_block	ported	light 11
@@ -195,16 +195,16 @@ blockOreStorage	15	lotr:blue_dwarf_steel_block	existing	registered by LOTRStorag
 blockOreStorage2	0	lotr:black_uruk_steel_block	existing	registered by LOTRStorageBlocks
 blockOreStorage2	1	lotr:elf_steel_block	existing	registered by LOTRStorageBlocks
 blockOreStorage2	2	lotr:gilded_iron_block	ported	-
-blockOreStorage2	3	lotr:salt_block	ported	recipe skipped: lotr:salt item not registered yet
+blockOreStorage2	3	lotr:salt_block	ported	recipes guarded by neoforge:registered lotr:salt (item comes with open PR #23)
 blockGem	0	lotr:topaz_block	ported	-
 blockGem	1	lotr:amethyst_block	ported	-
 blockGem	2	lotr:sapphire_block	ported	-
 blockGem	3	lotr:ruby_block	ported	-
 blockGem	4	lotr:amber_block	ported	-
 blockGem	5	lotr:diamond_block	ported	-
-blockGem	6	lotr:pearl_block	ported	recipe skipped: lotr:pearl item not registered yet
+blockGem	6	lotr:pearl_block	ported	recipes guarded by neoforge:registered lotr:pearl (item comes with open PR #23)
 blockGem	7	lotr:opal_block	ported	-
-blockGem	8	lotr:coral_block	ported	recipe skipped: lotr:coral item not registered yet
+blockGem	8	lotr:coral_block	ported	recipes guarded by neoforge:registered lotr:coral (item comes with open PR #23)
 blockGem	9	lotr:emerald_block	ported	-
 oreGem	0	lotr:ore_topaz	existing	registered by LOTROres
 oreGem	1	lotr:ore_amethyst	existing	registered by LOTROres
@@ -250,7 +250,7 @@ obsidianGravel	-	lotr:obsidian_gravel	ported	old LOTRBlockGravel extends plain B
 whiteSand	-	lotr:white_sand	ported	ColoredFallingBlock; smelts to glass via minecraft:smelts_to_glass
 redClay	-	lotr:red_clay	ported	drops 4 lotr:red_clay_ball (itself with silk touch) like vanilla clay
 daub	-	lotr:wattle_and_daub	ported	connected-texture border baked into one texture (isolated-block look)
-termiteMound	1	lotr:termite_mound	ported	recipe skipped: lotr:termite item not registered yet
+termiteMound	1	lotr:termite_mound	ported	recipe guarded by neoforge:registered lotr:termite (item comes with open PR #23)
 termiteMound	0	lotr:infested_termite_mound	placeholder	missing termite spawning on break/explosion (no termite entity yet); drops nothing, termite_mound with silk touch
 quagmire	-	lotr:quagmire	ported	WebBlock: no collision, entities get stuck (old setInWeb); old spider-specific quag state not ported
 wasteBlock	-	lotr:waste_block	ported	14px collision, speedFactor 0.4, fire burns forever on top (infiniburn tag), random texture variants
