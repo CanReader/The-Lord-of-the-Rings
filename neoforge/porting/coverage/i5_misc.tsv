@@ -104,7 +104,7 @@ ancientItem	2	ancient_helmet	placeholder	reveal into a random ancient weapon/arm
 ancientItem	3	ancient_body	placeholder	reveal into a random ancient weapon/armour piece (LOTR forge + loot pools) missing
 ancientItem	4	ancient_legs	placeholder	reveal into a random ancient weapon/armour piece (LOTR forge + loot pools) missing
 ancientItem	5	ancient_boots	placeholder	reveal into a random ancient weapon/armour piece (LOTR forge + loot pools) missing
-mysteryWeb	-	mystery_web	placeholder	thrown mystery-web entity + dispenser behaviour missing
+mysteryWeb	-	mystery_web	ported	thrown (speed 0.5, gravity 0.01): drops one item from lotr:gameplay/mystery_web (old MIRKWOOD_LOOT) or 1 in 500 64 melon slices; dispenser; missing: the 1-in-4 Mirkwood spider ambush (needs the Mirkwood spider NPC), the old 1/50 pouch and mod-template extras
 featherDyed	FeatherColor NBT	feather_dyed	ported	DYED_COLOR component + dye tint over vanilla feather texture; vanilla crafting_dye recipe (feather/dyed feather + dyes); cauldron un-dye via tag; stack 1
 banner	0	banner_gondor	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
 banner	1	banner_rohan	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables

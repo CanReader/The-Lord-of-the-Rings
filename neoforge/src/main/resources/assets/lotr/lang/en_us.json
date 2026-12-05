@@ -9189,5 +9189,14 @@
   "entity.lotr.dik_dik": "Dik-dik",
   "item.lotr.dik_dik_spawn_egg": "Dik-dik Spawn Egg",
   "entity.lotr.rabbit": "Rabbit",
-  "item.lotr.rabbit_spawn_egg": "Rabbit Spawn Egg"
+  "item.lotr.rabbit_spawn_egg": "Rabbit Spawn Egg",
+  "entity.lotr.throwing_axe": "Throwing Axe",
+  "entity.lotr.spear": "Spear",
+  "entity.lotr.dart": "Dart",
+  "entity.lotr.crossbow_bolt": "Crossbow Bolt",
+  "entity.lotr.pebble": "Pebble",
+  "entity.lotr.rhun_fire_pot": "Fire Pot",
+  "entity.lotr.mystery_web": "Mystery Web",
+  "entity.lotr.chestnut": "Conker",
+  "entity.lotr.plate": "Plate"
 }

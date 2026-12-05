@@ -21,7 +21,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 /**
  * 1.7.10 swords, scimitars, daggers (plain + poisoned), spears and named blades that LOTRArmory/LOTRTools do not
  * register. Same numbers formula as LOTRArmory: material = 1.7.10 LOTRMaterial, sword 3/-2.4, dagger 0/-2
- * (old sword - 3), spear = vanilla iron spear timings. See porting/coverage/i2a_blades.tsv for what each one misses.
+ * (old sword - 3), spear = LOTRProjectiles.spear (vanilla iron spear stab, old right-click throw). See porting/coverage/i2a_blades.tsv for what each one misses.
  */
 @Mod(LOTR.MODID)
 public class LOTRBlades {
@@ -170,8 +170,8 @@ public class LOTRBlades {
         ITEMS.registerSimpleItem(id, p -> p.sword(m, dmg, speed).durability(uses));
     }
 
-    private static void spear(String n, ToolMaterial m) { // vanilla iron spear timings, like LOTRArmory; no throwing
-        ITEMS.registerSimpleItem("spear_" + n, p -> p.spear(m, 0.95f, 0.95f, 0.6f, 2.5f, 11f, 6.75f, 5.1f, 11.25f, 4.6f));
+    private static void spear(String n, ToolMaterial m) {
+        LOTRProjectiles.spear(ITEMS, "spear_" + n, m);
     }
 
     /** 1.7.10 LOTRItemDagger.applyStandardPoison: Poison I for (d + rand(d)) seconds, d = 1 + 2 * difficulty id. */
@@ -182,8 +182,13 @@ public class LOTRBlades {
 
         @Override
         public void hurtEnemy(ItemStack stack, LivingEntity mob, LivingEntity attacker) {
+            applyStandardPoison(mob);
+        }
+
+        /** Also used by poisoned darts and crossbow bolts. */
+        public static void applyStandardPoison(LivingEntity mob) {
             int d = 1 + 2 * mob.level().getDifficulty().getId();
-            mob.addEffect(new MobEffectInstance(MobEffects.POISON, (d + attacker.getRandom().nextInt(d)) * 20));
+            mob.addEffect(new MobEffectInstance(MobEffects.POISON, (d + mob.getRandom().nextInt(d)) * 20));
         }
     }
 }

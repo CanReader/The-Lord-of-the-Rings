@@ -219,5 +219,17 @@
     "sounds": [
       "lotr:troll/olog_hai_hammer"
     ]
+  },
+  "item.dart": {
+    "sounds": [
+      "lotr:item/dart1",
+      "lotr:item/dart2",
+      "lotr:item/dart3"
+    ]
+  },
+  "block.plate.break": {
+    "sounds": [
+      "lotr:block/plate/break"
+    ]
   }
 }

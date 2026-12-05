@@ -79,8 +79,8 @@ public class LOTRArmory {
         if (weapons.contains("D")) {
             weapon("dagger_" + n, tool, (p, t) -> p.sword(t, 0f, -2f));
         }
-        if (weapons.contains("P")) { // vanilla iron spear timings
-            weapon("spear_" + n, tool, (p, t) -> p.spear(t, 0.95f, 0.95f, 0.6f, 2.5f, 11f, 6.75f, 5.1f, 11.25f, 4.6f));
+        if (weapons.contains("P")) {
+            LOTRProjectiles.spear(ITEMS, "spear_" + n, tool);
         }
     }
 

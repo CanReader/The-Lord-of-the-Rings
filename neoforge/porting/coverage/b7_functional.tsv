@@ -83,11 +83,11 @@ lemonCake	-	lotr:lemon_cake	ported	cake-like block with the old 6 slices, 2 / 0.
 lemonCakeItem	-	lotr:lemon_cake	ported	BlockItem of the placeable food (stack 1)
 marzipanBlock	-	lotr:marzipan_block	ported	cake-like block with the old 6 slices, 3 / 0.3 food per slice; drops itself only when uneaten
 plateBlock	-	lotr:fine_plate	placeholder	plate-shaped block; holding and serving food (LOTRTileEntityPlate) missing
-plate	-	lotr:fine_plate	ported	BlockItem placing the plate
+plate	-	lotr:fine_plate	ported	BlockItem placing the plate; right-click in the air throws it (1 damage, shatters, breaks glass/panes within 2 blocks, skims on water), dispenser; flies as the item sprite (old: the spinning plate block); banner protection not checked
 woodPlateBlock	-	lotr:wooden_plate	placeholder	plate-shaped block; holding and serving food (LOTRTileEntityPlate) missing
-woodPlate	-	lotr:wooden_plate	ported	BlockItem placing the plate
+woodPlate	-	lotr:wooden_plate	ported	BlockItem placing the plate; right-click in the air throws it (1 damage, shatters, breaks glass/panes within 2 blocks, skims on water), dispenser; flies as the item sprite (old: the spinning plate block); banner protection not checked
 ceramicPlateBlock	-	lotr:stoneware_plate	placeholder	plate-shaped block; holding and serving food (LOTRTileEntityPlate) missing
-ceramicPlate	-	lotr:stoneware_plate	ported	BlockItem placing the plate
+ceramicPlate	-	lotr:stoneware_plate	ported	BlockItem placing the plate; right-click in the air throws it (1 damage, shatters, breaks glass/panes within 2 blocks, skims on water), dispenser; flies as the item sprite (old: the spinning plate block); banner protection not checked
 mugBlock	-	lotr:mug	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:mug vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
 ceramicMugBlock	-	lotr:ceramic_mug	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:ceramic_mug vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
 gobletGoldBlock	-	lotr:goblet_gold	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:goblet_gold vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing

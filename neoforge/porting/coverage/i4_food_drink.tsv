@@ -202,6 +202,6 @@ daleCracker	4099	lotr:dale_cracker_silver	placeholder	unsealed (empty) state and
 daleCracker	4	lotr:dale_cracker_gold	placeholder	plain item; opening (40-tick use, gives DALE_CRACKER chest loot) not ported
 daleCracker	4100	lotr:dale_cracker_gold	placeholder	unsealed (empty) state and custom-fill sealing GUI not ported; same item as sealed
 bottlePoison	-	lotr:bottle_poison	placeholder	drinkable, returns glass bottle; poisons drinks in crafting (lotr:poison_drink, glass bottle stays) and barrels; LOTR killing poison replaced by vanilla poison (cannot kill); poisoning weapons not ported
-chestnut	-	lotr:chestnut	placeholder	plain item (stack 16), smelts to chestnut_roast; throwing as LOTREntityConker projectile + dispenser behaviour not ported
+chestnut	-	lotr:chestnut	ported	stack 16, smelts to chestnut_roast; thrown as a conker (speed 1, 1 damage, drops itself again), dispenser
 manFlesh	-	lotr:man_flesh	placeholder	edible: hunger 30s, no nutrition (unaligned behaviour); orc/troll-aligned 6/0.6 food needs faction alignment, not ported
 salt	-	lotr:salt	placeholder	plain item; right-click salting of grass/dirt/farmland/mud into coarse dirt not ported
