@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "minecraft:cobblestone",
+    "Y": "lotr:bronze_ingot",
+    "Z": "minecraft:stick"
+  },
+  "pattern": [
+    "XYX",
+    "XZX",
+    "XXX"
+  ],
+  "result": {
+    "id": "lotr:millstone"
+  }
+}

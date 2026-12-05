@@ -1,0 +1,43 @@
+{
+  "textures": {
+    "particle": "lotr:block/marzipan_block_side",
+    "marzipan_block_bottom": "lotr:block/marzipan_block_bottom",
+    "marzipan_block_top": "lotr:block/marzipan_block_top",
+    "marzipan_block_side": "lotr:block/marzipan_block_side",
+    "marzipan_block_inner": "lotr:block/marzipan_block_inner"
+  },
+  "elements": [
+    {
+      "from": [
+        12.6667,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        6,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#marzipan_block_bottom"
+        },
+        "up": {
+          "texture": "#marzipan_block_top"
+        },
+        "north": {
+          "texture": "#marzipan_block_side"
+        },
+        "south": {
+          "texture": "#marzipan_block_side"
+        },
+        "west": {
+          "texture": "#marzipan_block_inner"
+        },
+        "east": {
+          "texture": "#marzipan_block_side"
+        }
+      }
+    }
+  ]
+}

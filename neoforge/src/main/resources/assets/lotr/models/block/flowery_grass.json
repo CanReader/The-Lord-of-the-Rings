@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cross",
+  "parent": "lotr:block/tinted_cross_overlay",
   "textures": {
-    "cross": "lotr:block/tall_grass_flower"
+    "cross": "lotr:block/tall_grass_flower",
+    "overlay": "lotr:block/tall_grass_flower_overlay"
   }
 }

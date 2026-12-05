@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "lotr:block/stone_spawner_chest"
+    }
+  }
+}

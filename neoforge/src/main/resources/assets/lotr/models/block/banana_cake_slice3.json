@@ -1,0 +1,43 @@
+{
+  "textures": {
+    "particle": "lotr:block/banana_cake_side",
+    "banana_cake_bottom": "lotr:block/banana_cake_bottom",
+    "banana_cake_top": "lotr:block/banana_cake_top",
+    "banana_cake_side": "lotr:block/banana_cake_side",
+    "banana_cake_inner": "lotr:block/banana_cake_inner"
+  },
+  "elements": [
+    {
+      "from": [
+        8.0,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        8,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#banana_cake_bottom"
+        },
+        "up": {
+          "texture": "#banana_cake_top"
+        },
+        "north": {
+          "texture": "#banana_cake_side"
+        },
+        "south": {
+          "texture": "#banana_cake_side"
+        },
+        "west": {
+          "texture": "#banana_cake_inner"
+        },
+        "east": {
+          "texture": "#banana_cake_side"
+        }
+      }
+    }
+  ]
+}

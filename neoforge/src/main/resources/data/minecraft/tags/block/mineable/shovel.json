@@ -1,6 +1,13 @@
 {
   "values": [
     "lotr:mordor_dirt",
+    "lotr:elvengrass",
+    "lotr:jungle_mud",
+    "lotr:barren_jungle_mud",
+    "lotr:jungle_grass",
+    "lotr:jungle_mud_farmland",
+    "lotr:dirt_path",
+    "lotr:jungle_mud_path",
     "lotr:dirt_slab",
     "lotr:dirt_path_slab",
     "lotr:mud_slab",
@@ -11,6 +18,8 @@
     "lotr:white_sand_slab",
     "lotr:gravel_slab",
     "lotr:mordor_gravel_slab",
-    "lotr:obsidian_gravel_slab"
+    "lotr:obsidian_gravel_slab",
+    "lotr:kebab_block",
+    "lotr:ent_jar"
   ]
 }

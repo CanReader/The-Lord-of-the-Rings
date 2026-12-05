@@ -1,0 +1,41 @@
+{
+  "textures": {
+    "particle": "lotr:block/utumno_return_portal_base",
+    "utumno_return_portal_base": "lotr:block/utumno_return_portal_base",
+    "utumno_return_portal_base_top": "lotr:block/utumno_return_portal_base_top"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        1,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#utumno_return_portal_base"
+        },
+        "up": {
+          "texture": "#utumno_return_portal_base_top"
+        },
+        "north": {
+          "texture": "#utumno_return_portal_base"
+        },
+        "south": {
+          "texture": "#utumno_return_portal_base"
+        },
+        "west": {
+          "texture": "#utumno_return_portal_base"
+        },
+        "east": {
+          "texture": "#utumno_return_portal_base"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "lotr:jungle_mud",
+    "Y": "minecraft:gravel"
+  },
+  "pattern": [
+    "XY",
+    "YX"
+  ],
+  "result": {
+    "id": "lotr:barren_jungle_mud",
+    "count": 4
+  }
+}

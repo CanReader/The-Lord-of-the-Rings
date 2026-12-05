@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "minecraft:dirt"
+  },
+  "pattern": [
+    "XX"
+  ],
+  "result": {
+    "id": "lotr:dirt_path",
+    "count": 2
+  }
+}

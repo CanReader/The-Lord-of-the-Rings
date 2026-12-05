@@ -16,6 +16,7 @@
     "lotr:camel_raw",
     "lotr:camel_cooked",
     "lotr:man_flesh",
-    "lotr:salted_flesh"
+    "lotr:salted_flesh",
+    "lotr:kebab"
   ]
 }
