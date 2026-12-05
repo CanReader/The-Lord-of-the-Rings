@@ -251,7 +251,7 @@ whiteSand	-	lotr:white_sand	ported	ColoredFallingBlock; smelts to glass via mine
 redClay	-	lotr:red_clay	ported	drops 4 lotr:red_clay_ball (itself with silk touch) like vanilla clay
 daub	-	lotr:wattle_and_daub	ported	connected-texture border baked into one texture (isolated-block look)
 termiteMound	1	lotr:termite_mound	ported	recipe guarded by neoforge:registered lotr:termite (item comes with open PR #23)
-termiteMound	0	lotr:infested_termite_mound	placeholder	missing termite spawning on break/explosion (no termite entity yet); drops nothing, termite_mound with silk touch
+termiteMound	0	lotr:infested_termite_mound	ported	LOTRAnimals2 events: player break 50% -> 1-3 termites, explosion 50% -> 1 termite; drops nothing, termite_mound with silk touch
 quagmire	-	lotr:quagmire	ported	WebBlock: no collision, entities get stuck (old setInWeb); old spider-specific quag state not ported
 wasteBlock	-	lotr:waste_block	ported	14px collision, speedFactor 0.4, fire burns forever on top (infiniburn tag), random texture variants
 glass	-	lotr:fine_glass	ported	TransparentBlock; drops only with silk touch like the old BlockGlass

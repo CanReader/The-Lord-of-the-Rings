@@ -40,8 +40,8 @@ public class LOTRMiscItems2 {
         }) {
             ITEMS.registerSimpleItem(n);
         }
+        ITEMS.registerItem("termite", LOTRAnimals2Entities.TermiteItem::new, p -> p.stacksTo(16));
         for (String n : new String[] {
-            "termite",
             "banner_gondor", "banner_rohan", "banner_mordor", "banner_lothlorien", "banner_mirkwood", "banner_dunland",
             "banner_isengard", "banner_durin", "banner_angmar", "banner_near_harad", "banner_high_elf", "banner_blue_mountains",
             "banner_ranger", "banner_dol_guldur", "banner_gundabad", "banner_half_troll", "banner_dol_amroth", "banner_moredain",
