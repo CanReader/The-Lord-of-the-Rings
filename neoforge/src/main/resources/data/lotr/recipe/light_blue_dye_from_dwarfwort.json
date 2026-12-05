@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:dwarfwort"
+  ],
+  "result": {
+    "id": "minecraft:light_blue_dye"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "values": {
+    "lotr:jungle_mud": {
+      "transformer": "minecraft:hoe",
+      "transform_data": {
+        "block_state_provider": {
+          "type": "minecraft:rule_based",
+          "rules": [
+            {
+              "if_true": {
+                "type": "minecraft:matching_block_tag",
+                "offset": [
+                  0,
+                  1,
+                  0
+                ],
+                "tag": "minecraft:air"
+              },
+              "then": {
+                "id": "lotr:jungle_mud_farmland",
+                "properties": {
+                  "moisture": "0"
+                }
+              }
+            }
+          ]
+        },
+        "disallowed_faces": [
+          "down"
+        ],
+        "item_damage_per_use": 1,
+        "sound": "minecraft:item.hoe.till"
+      }
+    },
+    "lotr:barren_jungle_mud": {
+      "transformer": "minecraft:hoe",
+      "transform_data": {
+        "block_state_provider": {
+          "type": "minecraft:rule_based",
+          "rules": [
+            {
+              "if_true": {
+                "type": "minecraft:matching_block_tag",
+                "offset": [
+                  0,
+                  1,
+                  0
+                ],
+                "tag": "minecraft:air"
+              },
+              "then": {
+                "id": "lotr:jungle_mud_farmland",
+                "properties": {
+                  "moisture": "0"
+                }
+              }
+            }
+          ]
+        },
+        "disallowed_faces": [
+          "down"
+        ],
+        "item_damage_per_use": 1,
+        "sound": "minecraft:item.hoe.till"
+      }
+    },
+    "lotr:jungle_grass": {
+      "transformer": "minecraft:hoe",
+      "transform_data": {
+        "block_state_provider": {
+          "type": "minecraft:rule_based",
+          "rules": [
+            {
+              "if_true": {
+                "type": "minecraft:matching_block_tag",
+                "offset": [
+                  0,
+                  1,
+                  0
+                ],
+                "tag": "minecraft:air"
+              },
+              "then": {
+                "id": "lotr:jungle_mud_farmland",
+                "properties": {
+                  "moisture": "0"
+                }
+              }
+            }
+          ]
+        },
+        "disallowed_faces": [
+          "down"
+        ],
+        "item_damage_per_use": 1,
+        "sound": "minecraft:item.hoe.till"
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "textures": {
+    "particle": "lotr:block/grapevine_white_grapes",
+    "post": "lotr:block/grapevine",
+    "vine": "lotr:block/grapevine_white_grapes"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        16,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#post"
+        },
+        "down": {
+          "texture": "#post"
+        },
+        "north": {
+          "texture": "#post"
+        },
+        "south": {
+          "texture": "#post"
+        },
+        "west": {
+          "texture": "#post"
+        },
+        "east": {
+          "texture": "#post"
+        }
+      }
+    },
+    {
+      "from": [
+        2.0,
+        0,
+        2.0
+      ],
+      "to": [
+        14.0,
+        16,
+        14.0
+      ],
+      "faces": {
+        "up": {
+          "texture": "#vine"
+        },
+        "down": {
+          "texture": "#vine"
+        },
+        "north": {
+          "texture": "#vine"
+        },
+        "south": {
+          "texture": "#vine"
+        },
+        "west": {
+          "texture": "#vine"
+        },
+        "east": {
+          "texture": "#vine"
+        }
+      }
+    }
+  ]
+}

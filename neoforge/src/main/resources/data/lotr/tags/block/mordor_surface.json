@@ -1,0 +1,10 @@
+{
+  "values": [
+    "lotr:mordor_rock",
+    "lotr:mordor_dirt",
+    {
+      "id": "lotr:mordor_gravel",
+      "required": false
+    }
+  ]
+}
