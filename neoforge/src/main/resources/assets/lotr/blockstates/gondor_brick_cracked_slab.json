@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/gondor_brick_cracked_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/gondor_brick_cracked"
+    },
+    "type=top": {
+      "model": "lotr:block/gondor_brick_cracked_slab_top"
+    }
+  }
+}

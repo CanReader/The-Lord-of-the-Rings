@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/gondor_rock_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/gondor_rock"
+    },
+    "type=top": {
+      "model": "lotr:block/gondor_rock_slab_top"
+    }
+  }
+}
