@@ -1,0 +1,9 @@
+{
+  "type": "lotr:mirk_oak",
+  "min_height": 12,
+  "max_height": 16,
+  "trunk_width": 1,
+  "options": [
+    "mirky"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": {
+      "type": "lotr:desert",
+      "wood": "lotr:pomegranate_log",
+      "leaves": "lotr:pomegranate_leaves"
+    },
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.33333334,
+      "feature": {
+        "feature": {
+          "type": "lotr:olive",
+          "wood": "lotr:pomegranate_log",
+          "leaves": "lotr:pomegranate_leaves"
+        },
+        "placement": []
+      }
+    }
+  ]
+}
