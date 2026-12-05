@@ -29,6 +29,8 @@
     "lotr:termite_mound",
     "lotr:infested_termite_mound",
     "lotr:quagmire",
-    "lotr:waste_block"
+    "lotr:waste_block",
+    "lotr:kebab_block",
+    "lotr:ent_jar"
   ]
 }

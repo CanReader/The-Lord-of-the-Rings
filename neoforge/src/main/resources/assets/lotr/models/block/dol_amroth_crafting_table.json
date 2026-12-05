@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/dol_amroth_crafting_table_side",
+    "down": "lotr:block/rock_gondor",
+    "up": "lotr:block/dol_amroth_crafting_table_top",
+    "north": "lotr:block/dol_amroth_crafting_table_side",
+    "south": "lotr:block/dol_amroth_crafting_table_side",
+    "east": "lotr:block/dol_amroth_crafting_table_side",
+    "west": "lotr:block/dol_amroth_crafting_table_side"
+  }
+}

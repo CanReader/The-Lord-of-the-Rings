@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/bree_crafting_table_side1",
+    "down": "lotr:block/planks_beech",
+    "up": "lotr:block/bree_crafting_table_top",
+    "north": "lotr:block/bree_crafting_table_side1",
+    "south": "lotr:block/bree_crafting_table_side1",
+    "east": "lotr:block/bree_crafting_table_side0",
+    "west": "lotr:block/bree_crafting_table_side0"
+  }
+}

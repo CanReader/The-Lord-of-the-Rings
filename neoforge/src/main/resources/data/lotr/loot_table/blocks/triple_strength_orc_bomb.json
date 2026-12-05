@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lotr:triple_strength_orc_bomb",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "lotr:triple_strength_orc_bomb",
+            "state": {
+              "unstable": "false"
+            }
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "lotr:blocks/triple_strength_orc_bomb"
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lotr:orc_bed",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "lotr:orc_bed",
+            "state": {
+              "part": "head"
+            }
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "lotr:blocks/orc_bed"
+}

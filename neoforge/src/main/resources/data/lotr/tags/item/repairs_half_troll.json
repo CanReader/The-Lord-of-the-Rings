@@ -1,1 +1,6 @@
-{"values":["lotr:gemsbok_hide"]}
+{
+  "values": [
+    "minecraft:flint",
+    "lotr:gemsbok_hide"
+  ]
+}

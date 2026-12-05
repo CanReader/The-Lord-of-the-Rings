@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "#minecraft:planks",
+    "Y": "minecraft:iron_ingot",
+    "Z": "minecraft:bucket"
+  },
+  "pattern": [
+    "XXX",
+    "YZY",
+    "XXX"
+  ],
+  "result": {
+    "id": "lotr:barrel"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "minecraft:paper",
+    "Y": "#minecraft:planks",
+    "Z": "lotr:bronze_ingot"
+  },
+  "pattern": [
+    "XXX",
+    "YYY",
+    "ZZZ"
+  ],
+  "result": {
+    "id": "lotr:table_of_command"
+  }
+}

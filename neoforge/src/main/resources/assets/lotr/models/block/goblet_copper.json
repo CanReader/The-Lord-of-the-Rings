@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "particle": "lotr:block/ore_storage_copper",
+    "ore_storage_copper": "lotr:block/ore_storage_copper"
+  },
+  "elements": [
+    {
+      "from": [
+        6.125,
+        0,
+        6.125
+      ],
+      "to": [
+        9.875,
+        6.75,
+        9.875
+      ],
+      "faces": {
+        "down": {
+          "texture": "#ore_storage_copper"
+        },
+        "up": {
+          "texture": "#ore_storage_copper"
+        },
+        "north": {
+          "texture": "#ore_storage_copper"
+        },
+        "south": {
+          "texture": "#ore_storage_copper"
+        },
+        "west": {
+          "texture": "#ore_storage_copper"
+        },
+        "east": {
+          "texture": "#ore_storage_copper"
+        }
+      }
+    }
+  ]
+}

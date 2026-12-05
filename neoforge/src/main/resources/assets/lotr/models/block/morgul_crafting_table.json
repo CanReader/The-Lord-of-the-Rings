@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/morgul_crafting_table_side",
+    "down": "lotr:block/rock_mordor",
+    "up": "lotr:block/morgul_crafting_table_top",
+    "north": "lotr:block/morgul_crafting_table_side",
+    "south": "lotr:block/morgul_crafting_table_side",
+    "east": "lotr:block/morgul_crafting_table_side",
+    "west": "lotr:block/morgul_crafting_table_side"
+  }
+}

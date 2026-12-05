@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lotr:fire_orc_bomb",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "lotr:fire_orc_bomb",
+            "state": {
+              "unstable": "false"
+            }
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "lotr:blocks/fire_orc_bomb"
+}
