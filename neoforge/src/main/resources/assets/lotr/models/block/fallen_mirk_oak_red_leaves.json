@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "lotr:block/leaves_mirk_oak_red_fancy"
+  }
+}

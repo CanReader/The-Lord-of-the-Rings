@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/tauredain_brick_mossy_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/tauredain_brick_mossy_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/tauredain_brick_mossy_slab_top"
+    }
+  }
+}

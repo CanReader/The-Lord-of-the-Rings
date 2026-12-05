@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/palm_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/palm_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/palm_slab_top"
+    }
+  }
+}

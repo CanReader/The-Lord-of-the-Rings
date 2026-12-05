@@ -1,0 +1,6 @@
+{
+  "parent": "lotr:block/tinted_carpet",
+  "textures": {
+    "wool": "minecraft:block/acacia_leaves"
+  }
+}

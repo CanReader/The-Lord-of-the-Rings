@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "lotr:block/leaves6_cypress_fancy"
+  }
+}

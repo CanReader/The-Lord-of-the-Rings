@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "lotr:block/planks3_redwood",
+    "side": "lotr:block/planks3_redwood",
+    "top": "lotr:block/planks3_redwood"
+  }
+}

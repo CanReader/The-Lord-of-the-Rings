@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/galadhrim_brick_mossy_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/galadhrim_brick_mossy_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/galadhrim_brick_mossy_slab_top"
+    }
+  }
+}
