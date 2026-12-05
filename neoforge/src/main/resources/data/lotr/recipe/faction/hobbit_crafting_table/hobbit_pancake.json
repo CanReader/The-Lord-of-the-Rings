@@ -1,0 +1,7 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:hobbit_crafting_table",
+  "category": "misc",
+  "ingredients": ["minecraft:wheat", "#minecraft:eggs", "minecraft:milk_bucket"],
+  "result": { "id": "lotr:hobbit_pancake", "count": 1 }
+}

@@ -11,9 +11,7 @@ import net.minecraft.world.MenuProvider;
 import net.minecraft.world.SimpleMenuProvider;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.item.PrimedTnt;
-import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ContainerLevelAccess;
-import net.minecraft.world.inventory.CraftingMenu;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -50,8 +48,8 @@ import org.jspecify.annotations.Nullable;
 
 /**
  * Machines, storage and beds (b7_functional) on vanilla behaviour, without custom block entities, menus or renderers:
- * faction tables open the vanilla 3x3 grid, forges/oven reuse the vanilla furnace/smoker block entity, chests/barrel the
- * vanilla chest/barrel one (registered as extra valid blocks below). What is missing per block: porting/coverage/b7_functional.tsv.
+ * faction tables open a vanilla 3x3 grid limited to their faction recipes (LOTRFactionCrafting), forges/oven reuse the
+ * vanilla furnace/smoker block entity, chests/barrel the vanilla chest/barrel one (registered as extra valid blocks below). What is missing per block: porting/coverage/b7_functional.tsv.
  */
 @Mod(LOTR.MODID)
 public class LOTRFunctionalBlocks {
@@ -191,7 +189,7 @@ public class LOTRFunctionalBlocks {
                 .sound(SoundType.GLASS).pushReaction(PushReaction.IMMOVEABLE));
     }
 
-    /** Faction table stand-in: vanilla 3x3 crafting; vanilla CraftingMenu.stillValid only accepts minecraft:crafting_table. */
+    /** Faction table: 3x3 grid that crafts only the lotr:faction_crafting recipes naming this block (LOTRFactionCrafting). */
     static class FactionTable extends CraftingTableBlock {
         FactionTable(Properties p) {
             super(p);
@@ -199,13 +197,8 @@ public class LOTRFunctionalBlocks {
 
         @Override
         protected MenuProvider getMenuProvider(BlockState state, Level level, BlockPos pos) {
-            ContainerLevelAccess access = ContainerLevelAccess.create(level, pos);
-            return new SimpleMenuProvider((id, inventory, player) -> new CraftingMenu(id, inventory, access) {
-                @Override
-                public boolean stillValid(Player p) {
-                    return stillValid(access, p, FactionTable.this);
-                }
-            }, getName());
+            return new SimpleMenuProvider((id, inventory, player) ->
+                    new LOTRFactionCrafting.Menu(id, inventory, ContainerLevelAccess.create(level, pos), this), getName());
         }
     }
 
