@@ -1,0 +1,43 @@
+{
+  "textures": {
+    "particle": "lotr:block/berry_pie_side",
+    "berry_pie_bottom": "lotr:block/berry_pie_bottom",
+    "berry_pie_top": "lotr:block/berry_pie_top",
+    "berry_pie_side": "lotr:block/berry_pie_side",
+    "berry_pie_inner": "lotr:block/berry_pie_inner"
+  },
+  "elements": [
+    {
+      "from": [
+        12.6667,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        8,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#berry_pie_bottom"
+        },
+        "up": {
+          "texture": "#berry_pie_top"
+        },
+        "north": {
+          "texture": "#berry_pie_side"
+        },
+        "south": {
+          "texture": "#berry_pie_side"
+        },
+        "west": {
+          "texture": "#berry_pie_inner"
+        },
+        "east": {
+          "texture": "#berry_pie_side"
+        }
+      }
+    }
+  ]
+}

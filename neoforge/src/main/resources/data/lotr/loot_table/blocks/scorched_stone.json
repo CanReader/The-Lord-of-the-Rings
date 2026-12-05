@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lotr:scorched_stone"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "lotr:blocks/scorched_stone"
+}

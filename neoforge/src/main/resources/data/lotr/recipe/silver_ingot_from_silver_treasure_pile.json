@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:silver_treasure_pile",
+    "lotr:silver_treasure_pile",
+    "lotr:silver_treasure_pile",
+    "lotr:silver_treasure_pile",
+    "lotr:silver_treasure_pile",
+    "lotr:silver_treasure_pile",
+    "lotr:silver_treasure_pile",
+    "lotr:silver_treasure_pile"
+  ],
+  "result": {
+    "count": 4,
+    "id": "lotr:silver_ingot"
+  }
+}

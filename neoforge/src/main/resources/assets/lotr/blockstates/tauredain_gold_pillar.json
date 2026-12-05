@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "lotr:block/tauredain_gold_pillar"
+    },
+    "axis=x": {
+      "model": "lotr:block/tauredain_gold_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "lotr:block/tauredain_gold_pillar",
+      "x": 90
+    }
+  }
+}

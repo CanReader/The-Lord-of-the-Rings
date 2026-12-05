@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": "lotr:ore_quendite",
+  "result": {
+    "id": "lotr:quendite_crystal"
+  }
+}

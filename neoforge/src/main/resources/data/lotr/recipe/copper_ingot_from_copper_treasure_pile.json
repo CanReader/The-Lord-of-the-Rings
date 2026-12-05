@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:copper_treasure_pile",
+    "lotr:copper_treasure_pile",
+    "lotr:copper_treasure_pile",
+    "lotr:copper_treasure_pile",
+    "lotr:copper_treasure_pile",
+    "lotr:copper_treasure_pile",
+    "lotr:copper_treasure_pile",
+    "lotr:copper_treasure_pile"
+  ],
+  "result": {
+    "count": 4,
+    "id": "lotr:copper_ingot"
+  }
+}

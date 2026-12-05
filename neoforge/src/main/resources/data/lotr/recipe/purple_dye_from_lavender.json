@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:lavender"
+  ],
+  "result": {
+    "id": "minecraft:purple_dye"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "lotr:block/golden_taurethrim_dart_trap"
+    },
+    "facing=east": {
+      "model": "lotr:block/golden_taurethrim_dart_trap",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "lotr:block/golden_taurethrim_dart_trap",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lotr:block/golden_taurethrim_dart_trap",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "textures": {
+    "particle": "lotr:block/wood_plate_top",
+    "wood_plate_base": "lotr:block/wood_plate_base",
+    "wood_plate_top": "lotr:block/wood_plate_top"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        1,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wood_plate_base"
+        },
+        "up": {
+          "texture": "#wood_plate_base"
+        },
+        "north": {
+          "texture": "#wood_plate_base"
+        },
+        "south": {
+          "texture": "#wood_plate_base"
+        },
+        "west": {
+          "texture": "#wood_plate_base"
+        },
+        "east": {
+          "texture": "#wood_plate_base"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        1,
+        2
+      ],
+      "to": [
+        14,
+        2,
+        14
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wood_plate_base"
+        },
+        "up": {
+          "texture": "#wood_plate_top"
+        },
+        "north": {
+          "texture": "#wood_plate_top"
+        },
+        "south": {
+          "texture": "#wood_plate_top"
+        },
+        "west": {
+          "texture": "#wood_plate_top"
+        },
+        "east": {
+          "texture": "#wood_plate_top"
+        }
+      }
+    }
+  ]
+}

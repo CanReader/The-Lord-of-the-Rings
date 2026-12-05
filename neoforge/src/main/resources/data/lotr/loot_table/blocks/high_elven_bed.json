@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lotr:high_elven_bed",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "lotr:high_elven_bed",
+            "state": {
+              "part": "head"
+            }
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "lotr:blocks/high_elven_bed"
+}

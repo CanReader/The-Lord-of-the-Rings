@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "lotr:block/dwarven_cracked_pillar"
+    },
+    "axis=x": {
+      "model": "lotr:block/dwarven_cracked_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "lotr:block/dwarven_cracked_pillar",
+      "x": 90
+    }
+  }
+}

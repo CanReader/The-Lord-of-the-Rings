@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "lotr:coral"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "lotr:coral"
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "lotr:coral_block"
+  }
+}

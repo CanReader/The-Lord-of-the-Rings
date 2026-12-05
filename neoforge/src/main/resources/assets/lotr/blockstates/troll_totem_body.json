@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "lotr:block/troll_totem_body"
+    },
+    "facing=east": {
+      "model": "lotr:block/troll_totem_body",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "lotr:block/troll_totem_body",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lotr:block/troll_totem_body",
+      "y": 270
+    }
+  }
+}
