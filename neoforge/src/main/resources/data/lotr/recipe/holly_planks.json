@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "lotr:holly_log"
+  ],
+  "result": {
+    "count": 4,
+    "id": "lotr:holly_planks"
+  }
+}
