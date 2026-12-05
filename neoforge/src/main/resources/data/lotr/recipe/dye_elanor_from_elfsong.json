@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:elfsong"
+  ],
+  "result": {
+    "id": "lotr:dye_elanor"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "lotr:item/pouch_small",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -5935540
+      }
+    ]
+  }
+}
