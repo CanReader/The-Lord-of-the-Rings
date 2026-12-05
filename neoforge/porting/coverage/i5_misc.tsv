@@ -1,0 +1,179 @@
+old_field	meta	new_id	status	note
+copper	-	copper_ingot	existing	registered by LOTR
+tin	-	tin_ingot	existing	registered by LOTR
+bronze	-	bronze_ingot	existing	registered by LOTRStorageBlocks
+silver	-	silver_ingot	existing	registered by LOTR
+mithril	-	mithril_ingot	existing	registered by LOTR
+silverNugget	-	silver_nugget	existing	registered by LOTR
+mithrilNugget	-	mithril_nugget	existing	registered by LOTR
+pipeweed	-	pipeweed	existing	registered by LOTRMiscItems
+clayMug	-	clay_mug	existing	registered by LOTRMiscItems
+orcSteel	-	orc_steel_ingot	existing	registered by LOTRStorageBlocks
+nauriteGem	-	naurite	existing	registered by LOTROres; old coloured anvil rename text not ported
+pipeweedLeaf	-	pipeweed_leaf	existing	registered by LOTRPlants
+mallornStick	-	mallorn_stick	existing	registered by LOTRMiscItems
+clayPlate	-	clay_plate	existing	registered by LOTRMiscItems
+fur	-	warg_fur	existing	registered by LOTRMiscItems
+quenditeCrystal	-	quendite_crystal	existing	registered by LOTROres; old right-click-on-block crystal effect not ported there
+hobbitRing	-	hobbit_ring	existing	registered by LOTRMiscItems
+wargBone	-	warg_bone	existing	registered by LOTRMiscItems
+dwarfSteel	-	dwarf_steel_ingot	existing	registered by LOTRStorageBlocks
+galvorn	-	galvorn_ingot	existing	registered by LOTRStorageBlocks
+orcBone	-	orc_bone	existing	registered by LOTRMiscItems
+elfBone	-	elf_bone	existing	registered by LOTRMiscItems
+dwarfBone	-	dwarf_bone	existing	registered by LOTRMiscItems
+hobbitBone	-	hobbit_bone	existing	registered by LOTRMiscItems
+urukSteel	-	uruk_steel_ingot	existing	registered by LOTRStorageBlocks
+trollBone	-	troll_bone	existing	registered by LOTRMiscItems
+guldurilCrystal	-	gulduril_crystal	existing	registered by LOTROres; old right-click-on-block crystal effect not ported there
+morgulSteel	-	morgul_steel_ingot	existing	registered by LOTRStorageBlocks
+sulfur	-	sulfur	existing	registered by LOTROres
+saltpeter	-	saltpeter	existing	registered by LOTROres
+lionFur	-	lion_fur	existing	registered by LOTRMiscItems
+rhinoHorn	-	rhino_horn	existing	registered by LOTRMiscItems
+gemsbokHide	-	gemsbok_hide	existing	registered by LOTRMiscItems
+gemsbokHorn	-	gemsbok_horn	existing	registered by LOTRMiscItems
+blueDwarfSteel	-	blue_dwarf_steel_ingot	existing	registered by LOTRStorageBlocks
+dwarvenRing	-	dwarven_ring	existing	registered by LOTRMiscItems
+flax	-	flax	existing	registered by LOTRPlants
+blackUrukSteel	-	black_uruk_steel_ingot	existing	registered by LOTRStorageBlocks
+elfSteel	-	elf_steel_ingot	existing	registered by LOTRStorageBlocks
+swanFeather	-	swan_feather	existing	registered by LOTRMiscItems
+obsidianShard	-	obsidian_shard	existing	registered by LOTRMiscItems
+hithlain	-	hithlain	existing	registered by LOTRMiscItems
+tauredainAmulet	-	tauredain_amulet	existing	registered by LOTRMiscItems
+gateGear	-	gate_gear	existing	registered by LOTRMiscItems
+kineArawHorn	-	kine_araw_horn	existing	registered by LOTRMiscItems
+blackrootStick	-	blackroot_stick	existing	registered by LOTRMiscItems
+horn	-	horn	existing	registered by LOTRMiscItems
+ithildin	-	ithildin	existing	registered by LOTRMiscItems
+gildedIron	-	gilded_iron	existing	registered by LOTRMiscItems
+topaz	-	topaz	existing	registered by LOTROres; old coloured anvil rename text not ported
+amethyst	-	amethyst	existing	registered by LOTROres; old coloured anvil rename text not ported
+sapphire	-	sapphire	existing	registered by LOTROres; old coloured anvil rename text not ported
+ruby	-	ruby	existing	registered by LOTROres; old coloured anvil rename text not ported
+amber	-	amber	existing	registered by LOTROres; old coloured anvil rename text not ported
+diamond	-	diamond	existing	registered by LOTROres; old coloured anvil rename text not ported
+opal	-	opal	existing	registered by LOTROres; old coloured anvil rename text not ported
+emerald	-	emerald	existing	registered by LOTROres
+mithrilMail	-	mithril_mail	existing	registered by LOTRMiscItems
+redClayBall	-	red_clay_ball	existing	registered by LOTRMiscItems
+ironNugget	-	iron_nugget	existing	registered by LOTRMiscItems
+goldRing	-	gold_ring	ported	plain item (old class only registered an unrelated icon)
+silverRing	-	silver_ring	ported	plain item
+mithrilRing	-	mithril_ring	ported	plain item
+pouch	0	pouch_small	placeholder	pouch inventory/GUI missing; dyeing ported (vanilla crafting_dye, dye tint, cauldron un-dye); faction pouch recipes missing
+pouch	1	pouch_medium	placeholder	pouch inventory/GUI missing; dyeing ported (vanilla crafting_dye, dye tint, cauldron un-dye); faction pouch recipes missing
+pouch	2	pouch_large	placeholder	pouch inventory/GUI missing; dyeing ported (vanilla crafting_dye, dye tint, cauldron un-dye); faction pouch recipes missing
+hobbitPipe	SmokeColour 0-16	hobbit_pipe	placeholder	smoke mechanic missing (use action, smoke particles, magic smoke); smoke-colour dye recipe missing; durability 300 kept
+spawnEgg	entity ids	spawn_egg	placeholder	no LOTR NPCs/entities yet; all per-entity metas collapse here; uses vanilla villager_spawn_egg texture (old used vanilla egg + colour)
+structureSpawner	structure ids	structure_spawner	placeholder	no LOTR structures yet; all per-structure metas collapse here; overlay untinted
+dye	0	dye_elanor	ported	vanilla DyeItem, DyeColor.YELLOW (old ore-dict dyeYellow); in c:dyes/yellow + minecraft:dyes
+dye	1	dye_niphredil	ported	vanilla DyeItem, DyeColor.WHITE (old ore-dict dyeWhite); in c:dyes/white + minecraft:dyes
+dye	2	dye_bluebell	ported	vanilla DyeItem, DyeColor.BLUE (old ore-dict dyeBlue); in c:dyes/blue + minecraft:dyes
+dye	3	dye_green	ported	vanilla DyeItem, DyeColor.GREEN (old ore-dict dyeGreen); in c:dyes/green + minecraft:dyes
+dye	4	dye_charcoal	ported	vanilla DyeItem, DyeColor.BLACK (old ore-dict dyeBlack); in c:dyes/black + minecraft:dyes
+dye	5	dye_brown	ported	vanilla DyeItem, DyeColor.BROWN (old ore-dict dyeBrown); in c:dyes/brown + minecraft:dyes
+silverCoin	0	silver_coin	ported	plain item, one id per old denomination (value 1); coin value/trading comes with NPC traders
+silverCoin	1	silver_coin_10	ported	plain item, one id per old denomination (value 10); coin value/trading comes with NPC traders
+silverCoin	2	silver_coin_100	ported	plain item, one id per old denomination (value 100); coin value/trading comes with NPC traders
+wargskinRug	0	wargskin_rug_brown	placeholder	rug entity missing (placement/variants)
+wargskinRug	1	wargskin_rug_grey	placeholder	rug entity missing (placement/variants)
+wargskinRug	2	wargskin_rug_black	placeholder	rug entity missing (placement/variants)
+wargskinRug	3	wargskin_rug_white	placeholder	rug entity missing (placement/variants)
+wargskinRug	4	wargskin_rug_ice	placeholder	rug entity missing (placement/variants)
+wargskinRug	5	wargskin_rug_obsidian	placeholder	rug entity missing (placement/variants)
+wargskinRug	6	wargskin_rug_fire	placeholder	rug entity missing (placement/variants)
+commandHorn	0	command_horn	placeholder	squadron command (halt/ready/summon hired units) missing: no NPC units yet
+commandHorn	1	command_horn_halt	placeholder	squadron command (halt/ready/summon hired units) missing: no NPC units yet
+commandHorn	2	command_horn_ready	placeholder	squadron command (halt/ready/summon hired units) missing: no NPC units yet
+commandHorn	3	command_horn_summon	placeholder	squadron command (halt/ready/summon hired units) missing: no NPC units yet
+trollStatue	0	troll_statue_1	placeholder	stone-troll statue entity missing
+trollStatue	0+TwoHeads	troll_statue_1	placeholder	stone-troll statue entity missing; TwoHeads NBT variant collapses here
+trollStatue	1	troll_statue_2	placeholder	stone-troll statue entity missing
+trollStatue	1+TwoHeads	troll_statue_2	placeholder	stone-troll statue entity missing; TwoHeads NBT variant collapses here
+trollStatue	2	troll_statue_3	placeholder	stone-troll statue entity missing
+trollStatue	2+TwoHeads	troll_statue_3	placeholder	stone-troll statue entity missing; TwoHeads NBT variant collapses here
+ancientItemParts	0	ancient_parts_sword_tip	ported	plain crafting part (vanilla recipes to ancient items ported)
+ancientItemParts	1	ancient_parts_sword_blade	ported	plain crafting part (vanilla recipes to ancient items ported)
+ancientItemParts	2	ancient_parts_sword_hilt	ported	plain crafting part (vanilla recipes to ancient items ported)
+ancientItemParts	3	ancient_parts_armor_plate	ported	plain crafting part (vanilla recipes to ancient items ported)
+ancientItem	0	ancient_sword	placeholder	reveal into a random ancient weapon/armour piece (LOTR forge + loot pools) missing
+ancientItem	1	ancient_dagger	placeholder	reveal into a random ancient weapon/armour piece (LOTR forge + loot pools) missing
+ancientItem	2	ancient_helmet	placeholder	reveal into a random ancient weapon/armour piece (LOTR forge + loot pools) missing
+ancientItem	3	ancient_body	placeholder	reveal into a random ancient weapon/armour piece (LOTR forge + loot pools) missing
+ancientItem	4	ancient_legs	placeholder	reveal into a random ancient weapon/armour piece (LOTR forge + loot pools) missing
+ancientItem	5	ancient_boots	placeholder	reveal into a random ancient weapon/armour piece (LOTR forge + loot pools) missing
+mysteryWeb	-	mystery_web	placeholder	thrown mystery-web entity + dispenser behaviour missing
+featherDyed	FeatherColor NBT	feather_dyed	ported	DYED_COLOR component + dye tint over vanilla feather texture; vanilla crafting_dye recipe (feather/dyed feather + dyes); cauldron un-dye via tag; stack 1
+banner	0	banner_gondor	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	1	banner_rohan	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	2	banner_mordor	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	3	banner_lothlorien	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	4	banner_mirkwood	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	5	banner_dunland	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	6	banner_isengard	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	7	banner_durin	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	8	banner_angmar	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	9	banner_near_harad	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	10	banner_high_elf	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	11	banner_blue_mountains	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	12	banner_ranger	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	13	banner_dol_guldur	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	14	banner_gundabad	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	15	banner_half_troll	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	16	banner_dol_amroth	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	17	banner_moredain	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	18	banner_tauredain	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	19	banner_dale	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	20	banner_dorwinion	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	21	banner_hobbit	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	22	banner_anorien	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	23	banner_ithilien	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	24	banner_lossarnach	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	25	banner_lebennin	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	26	banner_pelargir	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	27	banner_blackroot_vale	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	28	banner_pinnath_gelin	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	29	banner_minas_morgul	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	30	banner_black_uruk	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	31	banner_gondor_steward	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	32	banner_nan_ungol	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	33	banner_rhudaur	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	34	banner_lamedon	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	35	banner_rhun	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	36	banner_rivendell	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	37	banner_esgaroth	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	38	banner_umbar	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	39	banner_harad_nomad	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	40	banner_harad_gulf	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+banner	41	banner_bree	placeholder	banner entity missing (placement, faction land protection); recipes need faction crafting tables
+sulfurMatch	-	sulfur_match	ported	FlintAndSteelItem subclass: lights fire/candles/campfires, used up (1 per use) instead of damaged
+redBook	-	red_book	placeholder	mini-quest journal GUI missing
+termite	-	termite	placeholder	thrown exploding-termite entity + dispenser behaviour missing; stack 16; gunpowder recipe ported
+utumnoKey	0	utumno_key_ice	placeholder	opening the next Utumno level missing (no Utumno dimension yet)
+utumnoKey	1	utumno_key_obsidian	placeholder	opening the next Utumno level missing (no Utumno dimension yet)
+utumnoKey	2	utumno_key_ice0	ported	plain key part (vanilla shapeless recipe to the key ported)
+utumnoKey	3	utumno_key_ice1	ported	plain key part (vanilla shapeless recipe to the key ported)
+utumnoKey	4	utumno_key_ice2	ported	plain key part (vanilla shapeless recipe to the key ported)
+utumnoKey	5	utumno_key_obsidian0	ported	plain key part (vanilla shapeless recipe to the key ported)
+utumnoKey	6	utumno_key_obsidian1	ported	plain key part (vanilla shapeless recipe to the key ported)
+utumnoKey	7	utumno_key_obsidian2	ported	plain key part (vanilla shapeless recipe to the key ported)
+conquestHorn	invasion NBT	conquest_horn	placeholder	invasion summoning missing (no NPCs/factions yet); per-invasion NBT variants collapse here; overlay untinted
+bossTrophy	0	boss_trophy_mtc	placeholder	boss trophy entity missing
+bossTrophy	1	boss_trophy_mallorn_ent	placeholder	boss trophy entity missing
+npcRespawner	-	npc_respawner	placeholder	NPC respawner entity missing (no NPCs yet)
+balrogFire	-	balrog_fire	placeholder	LOTR modifier system missing (applying its enchantment in the anvil)
+chilling	-	chilling	placeholder	LOTR modifier system missing (applying its enchantment in the anvil)
+bountyTrophy	-	bounty_trophy	placeholder	LOTR modifier system missing (applying its enchantment in the anvil)
+mithrilBook	-	mithril_book	placeholder	LOTR modifier system missing (applying its enchantment in the anvil)
+pearl	-	pearl	ported	plain gem item; pearl block recipes wait for blockGem (b5_terrain)
+coral	-	coral	ported	plain gem item; coral block recipes wait for blockGem (b5_terrain)
+modTemplate	modifier NBT	mod_template	placeholder	LOTR modifier system missing; per-modifier NBT variants collapse here
+lionRug	0	lion_rug_lion	placeholder	rug entity missing (placement/variants)
+lionRug	1	lion_rug_lioness	placeholder	rug entity missing (placement/variants)
+bearRug	0	bear_rug_light	placeholder	rug entity missing (placement/variants)
+bearRug	1	bear_rug_dark	placeholder	rug entity missing (placement/variants)
+bearRug	2	bear_rug_black	placeholder	rug entity missing (placement/variants)
+giraffeRug	-	giraffe_rug	placeholder	rug entity missing (placement/variants)
+mechanism	-	mechanism	ported	right-click a straight vanilla rail -> lotr:mechanised_rail_on (looked up by id, no-op until b3b_utility is merged); recipes need faction tables

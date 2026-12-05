@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:yellow_chrysanthemum"
+  ],
+  "result": {
+    "id": "lotr:dye_elanor"
+  }
+}

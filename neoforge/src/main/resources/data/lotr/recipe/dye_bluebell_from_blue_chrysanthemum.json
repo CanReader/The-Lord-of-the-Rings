@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:blue_chrysanthemum"
+  ],
+  "result": {
+    "id": "lotr:dye_bluebell"
+  }
+}

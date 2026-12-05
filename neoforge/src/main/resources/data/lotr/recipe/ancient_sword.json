@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "lotr:ancient_parts_sword_tip",
+    "Y": "lotr:ancient_parts_sword_blade",
+    "Z": "lotr:ancient_parts_sword_hilt"
+  },
+  "pattern": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "result": {
+    "id": "lotr:ancient_sword"
+  }
+}

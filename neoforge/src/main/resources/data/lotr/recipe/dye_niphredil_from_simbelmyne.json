@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:simbelmyne"
+  ],
+  "result": {
+    "id": "lotr:dye_niphredil"
+  }
+}
