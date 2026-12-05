@@ -71,6 +71,25 @@
     "lotr:date_palm_stairs",
     "lotr:date_palm_slab",
     "lotr:mangrove_stairs",
-    "lotr:mangrove_slab"
+    "lotr:mangrove_slab",
+    "lotr:high_elven_wood_bars",
+    "lotr:galadhrim_wood_bars",
+    "lotr:wood_elven_wood_bars",
+    "lotr:mallorn_ladder",
+    "lotr:wooden_gate",
+    "lotr:wooden_portcullis",
+    "lotr:galadhrim_gate",
+    "lotr:gondorian_gate",
+    "lotr:high_elven_gate",
+    "lotr:wood_elven_gate",
+    "lotr:haradric_gate",
+    "lotr:taurethrim_gate",
+    "lotr:dol_amroth_gate",
+    "lotr:green_hobbit_gate",
+    "lotr:blue_hobbit_gate",
+    "lotr:red_hobbit_gate",
+    "lotr:yellow_hobbit_gate",
+    "lotr:rohirric_gate",
+    "lotr:rhunic_gate"
   ]
 }
