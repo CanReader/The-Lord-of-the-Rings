@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "lotr:block/rope"
+    },
+    "facing=east": {
+      "model": "lotr:block/rope",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "lotr:block/rope",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lotr:block/rope",
+      "y": 270
+    }
+  }
+}

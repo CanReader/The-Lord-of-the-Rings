@@ -1,0 +1,6 @@
+{
+  "parent": "lotr:block/template_gate",
+  "textures": {
+    "texture": "lotr:block/gate_tauredain"
+  }
+}

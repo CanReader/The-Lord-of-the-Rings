@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_bars_post_ends",
+  "textures": {
+    "bars": "lotr:block/blue_dwarf_bars",
+    "edge": "lotr:block/blue_dwarf_bars"
+  }
+}

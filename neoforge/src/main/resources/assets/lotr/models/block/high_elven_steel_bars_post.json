@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_bars_post",
+  "textures": {
+    "bars": "lotr:block/high_elf_bars",
+    "edge": "lotr:block/high_elf_bars"
+  }
+}

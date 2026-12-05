@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "lotr:block/taurethrim_torch_bottom"
+    },
+    "half=upper": {
+      "model": "lotr:block/taurethrim_torch_top"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "lotr:gate_gear",
+    "Y": "lotr:silver_ingot"
+  },
+  "pattern": [
+    "YYY",
+    "YXY",
+    "YYY"
+  ],
+  "result": {
+    "count": 4,
+    "id": "lotr:silver_gate"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_torch",
+  "textures": {
+    "torch": "lotr:block/mallorn_torch_blue"
+  }
+}
