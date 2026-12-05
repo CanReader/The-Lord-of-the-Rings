@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "lotr:block/rock_mordor",
+    "side": "lotr:block/rock_mordor_side",
+    "top": "lotr:block/rock_mordor"
+  }
+}

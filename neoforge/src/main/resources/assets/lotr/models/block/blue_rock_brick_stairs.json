@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "lotr:block/brick_blue_rock",
+    "side": "lotr:block/brick_blue_rock",
+    "top": "lotr:block/brick_blue_rock"
+  }
+}
