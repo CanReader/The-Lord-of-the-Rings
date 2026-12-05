@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "lotr:block/pillar_tauredain_face",
+    "side": "lotr:block/pillar_tauredain_side",
+    "top": "lotr:block/pillar_tauredain_face"
+  }
+}

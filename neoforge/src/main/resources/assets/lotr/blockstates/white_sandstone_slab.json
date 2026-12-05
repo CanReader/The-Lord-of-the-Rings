@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/white_sandstone_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/white_sandstone_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/white_sandstone_slab_top"
+    }
+  }
+}
