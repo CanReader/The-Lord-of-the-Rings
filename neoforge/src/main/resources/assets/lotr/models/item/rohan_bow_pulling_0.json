@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "lotr:item/large/rohan_bow_pull_0"
+  }
+}

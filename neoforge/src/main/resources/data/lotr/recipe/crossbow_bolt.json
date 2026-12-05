@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": [
+      "minecraft:iron_ingot",
+      "lotr:bronze_ingot"
+    ],
+    "#": "minecraft:stick",
+    "F": "minecraft:feather"
+  },
+  "pattern": [
+    "X",
+    "#",
+    "F"
+  ],
+  "result": {
+    "id": "lotr:crossbow_bolt",
+    "count": 4
+  }
+}
