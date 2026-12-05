@@ -96,7 +96,7 @@ horseArmorDiamond	-	minecraft:diamond_horse_armor	vanilla	old item wrapped vanil
 wargArmorUruk	-	lotr:warg_armor_uruk	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
 wargArmorMordor	-	lotr:warg_armor_mordor	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
 wargArmorAngmar	-	lotr:warg_armor_angmar	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
-elkArmorWoodElven	-	lotr:elk_armor_wood_elven	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
-rhinoArmorHalfTroll	-	lotr:rhino_armor_half_troll	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
-boarArmorDwarven	-	lotr:boar_armor_dwarven	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
-boarArmorBlueDwarven	-	lotr:boar_armor_blue_dwarven	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
+elkArmorWoodElven	-	lotr:elk_armor_wood_elven	ported	body armor only its LOTRAnimals1 mount can wear (own equipment asset, horse_body layer); undamageable like the old item
+rhinoArmorHalfTroll	-	lotr:rhino_armor_half_troll	ported	body armor only its LOTRAnimals1 mount can wear (own equipment asset, horse_body layer); undamageable like the old item
+boarArmorDwarven	-	lotr:boar_armor_dwarven	ported	body armor only its LOTRAnimals1 mount can wear (own equipment asset, horse_body layer); undamageable like the old item
+boarArmorBlueDwarven	-	lotr:boar_armor_blue_dwarven	ported	body armor only its LOTRAnimals1 mount can wear (own equipment asset, horse_body layer); undamageable like the old item
