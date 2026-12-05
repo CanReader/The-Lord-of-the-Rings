@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "lotr:block/fruit_wood_pear_top",
+    "side": "lotr:block/fruit_wood_pear_side"
+  }
+}

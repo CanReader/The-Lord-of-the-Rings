@@ -1,0 +1,247 @@
+old_field	meta	new_id	status	note
+fruitWood	0	apple_log	ported	RotatedPillarBlock; log->planks recipe
+fruitLeaves	0	apple_leaves	ported	LeavesBlock; sapling chance 1/20; drops minecraft:apple/lotr:apple_green 1/16
+fruitSapling	0	apple_sapling	ported	SaplingBlock growing oak-shaped lotr:apple_tree (old custom tree shape not ported)
+fruitWood	1	pear_log	ported	RotatedPillarBlock; log->planks recipe
+fruitLeaves	1	pear_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:pear 1/16
+fruitSapling	1	pear_sapling	ported	SaplingBlock growing oak-shaped lotr:pear_tree (old custom tree shape not ported)
+fruitWood	2	cherry_log	ported	RotatedPillarBlock; log->planks recipe
+fruitLeaves	2	cherry_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:cherry 1/8
+fruitSapling	2	cherry_sapling	ported	SaplingBlock growing oak-shaped lotr:cherry_tree (old custom tree shape not ported)
+fruitWood	3	mango_log	ported	RotatedPillarBlock; log->planks recipe
+fruitLeaves	3	mango_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:mango 1/16
+fruitSapling	3	mango_sapling	ported	SaplingBlock growing oak-shaped lotr:mango_tree (old custom tree shape not ported)
+wood3	0	maple_log	ported	RotatedPillarBlock; log->planks recipe
+leaves3	0	maple_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling3	0	maple_sapling	ported	SaplingBlock growing oak-shaped lotr:maple_tree (old custom tree shape not ported)
+wood3	1	larch_log	ported	RotatedPillarBlock; log->planks recipe
+leaves3	1	larch_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling3	1	larch_sapling	ported	SaplingBlock growing oak-shaped lotr:larch_tree (old custom tree shape not ported)
+wood3	2	date_palm_log	ported	RotatedPillarBlock; log->planks recipe
+leaves3	2	date_palm_leaves	ported	LeavesBlock; sapling chance 1/15
+sapling3	2	date_palm_sapling	ported	SaplingBlock growing oak-shaped lotr:date_palm_tree (old custom tree shape not ported)
+wood3	3	mangrove_log	ported	RotatedPillarBlock; log->planks recipe
+leaves3	3	mangrove_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling3	3	mangrove_sapling	ported	SaplingBlock growing oak-shaped lotr:mangrove_tree (old custom tree shape not ported)
+wood4	0	chestnut_log	ported	RotatedPillarBlock; log->planks recipe
+leaves4	0	chestnut_leaves	ported	LeavesBlock; sapling chance 1/20; old lotr:chestnut drop left out (item not registered yet)
+sapling4	0	chestnut_sapling	ported	SaplingBlock growing oak-shaped lotr:chestnut_tree (old custom tree shape not ported)
+wood4	1	baobab_log	ported	RotatedPillarBlock; log->planks recipe
+leaves4	1	baobab_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling4	1	baobab_sapling	ported	SaplingBlock growing oak-shaped lotr:baobab_tree (old custom tree shape not ported)
+wood4	2	cedar_log	ported	RotatedPillarBlock; log->planks recipe
+leaves4	2	cedar_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling4	2	cedar_sapling	ported	SaplingBlock growing oak-shaped lotr:cedar_tree (old custom tree shape not ported)
+wood4	3	fir_log	ported	RotatedPillarBlock; log->planks recipe
+leaves4	3	fir_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling4	3	fir_sapling	ported	SaplingBlock growing oak-shaped lotr:fir_tree (old custom tree shape not ported)
+wood5	0	pine_log	ported	RotatedPillarBlock; log->planks recipe
+leaves5	0	pine_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling5	0	pine_sapling	ported	SaplingBlock growing oak-shaped lotr:pine_tree (old custom tree shape not ported)
+wood5	1	lemon_log	ported	RotatedPillarBlock; log->planks recipe
+leaves5	1	lemon_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:lemon 1/16
+sapling5	1	lemon_sapling	ported	SaplingBlock growing oak-shaped lotr:lemon_tree (old custom tree shape not ported)
+wood5	2	orange_log	ported	RotatedPillarBlock; log->planks recipe
+leaves5	2	orange_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:orange 1/16
+sapling5	2	orange_sapling	ported	SaplingBlock growing oak-shaped lotr:orange_tree (old custom tree shape not ported)
+wood5	3	lime_log	ported	RotatedPillarBlock; log->planks recipe
+leaves5	3	lime_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:lime 1/16
+sapling5	3	lime_sapling	ported	SaplingBlock growing oak-shaped lotr:lime_tree (old custom tree shape not ported)
+wood6	0	mahogany_log	ported	RotatedPillarBlock; log->planks recipe
+leaves6	0	mahogany_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling6	0	mahogany_sapling	ported	SaplingBlock growing oak-shaped lotr:mahogany_tree (old custom tree shape not ported)
+wood6	1	willow_log	ported	RotatedPillarBlock; log->planks recipe
+leaves6	1	willow_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling6	1	willow_sapling	ported	SaplingBlock growing oak-shaped lotr:willow_tree (old custom tree shape not ported)
+wood6	2	cypress_log	ported	RotatedPillarBlock; log->planks recipe
+leaves6	2	cypress_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling6	2	cypress_sapling	ported	SaplingBlock growing oak-shaped lotr:cypress_tree (old custom tree shape not ported)
+wood6	3	olive_log	ported	RotatedPillarBlock; log->planks recipe
+leaves6	3	olive_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:olive 1/10
+sapling6	3	olive_sapling	ported	SaplingBlock growing oak-shaped lotr:olive_tree (old custom tree shape not ported)
+wood7	0	aspen_log	ported	RotatedPillarBlock; log->planks recipe
+leaves7	0	aspen_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling7	0	aspen_sapling	ported	SaplingBlock growing oak-shaped lotr:aspen_tree (old custom tree shape not ported)
+wood7	1	green_oak_log	ported	RotatedPillarBlock; log->planks recipe
+leaves7	1	green_oak_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling7	1	green_oak_sapling	ported	SaplingBlock growing oak-shaped lotr:green_oak_tree (old custom tree shape not ported)
+wood7	2	lairelosse_log	ported	RotatedPillarBlock; log->planks recipe
+leaves7	2	lairelosse_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling7	2	lairelosse_sapling	ported	SaplingBlock growing oak-shaped lotr:lairelosse_tree (old custom tree shape not ported)
+wood7	3	almond_log	ported	RotatedPillarBlock; log->planks recipe
+leaves7	3	almond_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:almond 1/12
+sapling7	3	almond_sapling	ported	SaplingBlock growing oak-shaped lotr:almond_tree (old custom tree shape not ported)
+wood8	0	plum_log	ported	RotatedPillarBlock; log->planks recipe
+leaves8	0	plum_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:plum 1/16
+sapling8	0	plum_sapling	ported	SaplingBlock growing oak-shaped lotr:plum_tree (old custom tree shape not ported)
+wood8	1	redwood_log	ported	RotatedPillarBlock; log->planks recipe
+leaves8	1	redwood_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling8	1	redwood_sapling	ported	SaplingBlock growing oak-shaped lotr:redwood_tree (old custom tree shape not ported)
+wood8	2	pomegranate_log	ported	RotatedPillarBlock; log->planks recipe
+leaves8	2	pomegranate_leaves	ported	LeavesBlock; sapling chance 1/20; old lotr:pomegranate drop left out (item not registered yet)
+sapling8	2	pomegranate_sapling	ported	SaplingBlock growing oak-shaped lotr:pomegranate_tree (old custom tree shape not ported)
+wood8	3	palm_log	ported	RotatedPillarBlock; log->planks recipe
+leaves8	3	palm_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling8	3	palm_sapling	ported	SaplingBlock growing oak-shaped lotr:palm_tree (old custom tree shape not ported)
+wood9	0	dragonblood_log	ported	RotatedPillarBlock; log->planks recipe
+leaves9	0	dragonblood_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling9	0	dragonblood_sapling	ported	SaplingBlock growing oak-shaped lotr:dragonblood_tree (old custom tree shape not ported)
+wood9	1	kanuka_log	ported	RotatedPillarBlock; log->planks recipe
+leaves9	1	kanuka_leaves	ported	LeavesBlock; sapling chance 1/20
+sapling9	1	kanuka_sapling	ported	SaplingBlock growing oak-shaped lotr:kanuka_tree (old custom tree shape not ported)
+rottenLog	0	rotten_log	ported	RotatedPillarBlock; log->planks recipe
+planks3	0	plum_planks	ported	plain block, hardness 2 / resistance 5
+planks3	1	redwood_planks	ported	plain block, hardness 2 / resistance 5
+planks3	2	pomegranate_planks	ported	plain block, hardness 2 / resistance 5
+planks3	3	palm_planks	ported	plain block, hardness 2 / resistance 5
+planks3	4	dragonblood_planks	ported	plain block, hardness 2 / resistance 5
+planks3	5	kanuka_planks	ported	plain block, hardness 2 / resistance 5
+planksRotten	0	rotten_planks	ported	plain block, hardness 2 / resistance 5
+wood	0	shire_pine_log	existing	LOTRWood
+wood	1	mallorn_log	existing	LOTRWood
+wood	2	mirk_oak_log	existing	LOTRWood
+wood	3	charred_log	existing	LOTRWood
+wood2	0	lebethron_log	existing	LOTRWood
+wood2	1	beech_log	existing	LOTRWood
+wood2	2	holly_log	existing	LOTRWood
+wood2	3	banana_log	existing	LOTRWood
+leaves	0	shire_pine_leaves	existing	LOTRWood
+sapling	0	shire_pine_sapling	existing	LOTRWood
+leaves	1	mallorn_leaves	existing	LOTRWood
+sapling	1	mallorn_sapling	existing	LOTRWood
+leaves	2	mirk_oak_leaves	existing	LOTRWood
+sapling	2	mirk_oak_sapling	existing	LOTRWood
+leaves	3	mirk_oak_red_leaves	existing	LOTRWood
+sapling	3	mirk_oak_red_sapling	existing	LOTRWood
+leaves2	0	lebethron_leaves	existing	LOTRWood
+sapling2	0	lebethron_sapling	existing	LOTRWood
+leaves2	1	beech_leaves	existing	LOTRWood
+sapling2	1	beech_sapling	existing	LOTRWood
+leaves2	2	holly_leaves	existing	LOTRWood
+sapling2	2	holly_sapling	existing	LOTRWood
+leaves2	3	banana_leaves	existing	LOTRWood
+sapling2	3	banana_sapling	existing	LOTRWood
+planks	0	shire_pine_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	1	mallorn_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	2	mirk_oak_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	3	charred_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	4	apple_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	5	pear_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	6	cherry_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	7	mango_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	8	lebethron_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	9	beech_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	10	holly_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	11	banana_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	12	maple_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	13	larch_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	14	date_palm_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks	15	mangrove_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
+planks2	0	chestnut_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	1	baobab_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	2	cedar_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	3	fir_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	4	pine_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	5	lemon_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	6	orange_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	7	lime_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	8	mahogany_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	9	willow_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	10	cypress_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	11	olive_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	12	aspen_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	13	green_oak_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	14	lairelosse_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+planks2	15	almond_planks	existing	LOTRDecorBlocks; added to minecraft:planks tag
+woodBeamV1	0	oak_wood_beam	ported	RotatedPillarBlock; recipe 3x minecraft:oak_log -> 3
+woodBeamV1	1	spruce_wood_beam	ported	RotatedPillarBlock; recipe 3x minecraft:spruce_log -> 3
+woodBeamV1	2	birch_wood_beam	ported	RotatedPillarBlock; recipe 3x minecraft:birch_log -> 3
+woodBeamV1	3	jungle_wood_beam	ported	RotatedPillarBlock; recipe 3x minecraft:jungle_log -> 3
+woodBeamV2	0	acacia_wood_beam	ported	RotatedPillarBlock; recipe 3x minecraft:acacia_log -> 3
+woodBeamV2	1	dark_oak_wood_beam	ported	RotatedPillarBlock; recipe 3x minecraft:dark_oak_log -> 3
+woodBeam1	0	shire_pine_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:shire_pine_log -> 3
+woodBeam1	1	mallorn_wood_beam	ported	RotatedPillarBlock; recipe skipped (needs Elven crafting table)
+woodBeam1	2	mirk_oak_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:mirk_oak_log -> 3
+woodBeam1	3	charred_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:charred_log -> 3
+woodBeam2	0	lebethron_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:lebethron_log -> 3
+woodBeam2	1	beech_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:beech_log -> 3
+woodBeam2	2	holly_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:holly_log -> 3
+woodBeam2	3	banana_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:banana_log -> 3
+woodBeamFruit	0	apple_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:apple_log -> 3
+woodBeamFruit	1	pear_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:pear_log -> 3
+woodBeamFruit	2	cherry_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:cherry_log -> 3
+woodBeamFruit	3	mango_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:mango_log -> 3
+woodBeam3	0	maple_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:maple_log -> 3
+woodBeam3	1	larch_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:larch_log -> 3
+woodBeam3	2	date_palm_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:date_palm_log -> 3
+woodBeam3	3	mangrove_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:mangrove_log -> 3
+woodBeam4	0	chestnut_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:chestnut_log -> 3
+woodBeam4	1	baobab_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:baobab_log -> 3
+woodBeam4	2	cedar_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:cedar_log -> 3
+woodBeam4	3	fir_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:fir_log -> 3
+woodBeam5	0	pine_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:pine_log -> 3
+woodBeam5	1	lemon_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:lemon_log -> 3
+woodBeam5	2	orange_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:orange_log -> 3
+woodBeam5	3	lime_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:lime_log -> 3
+woodBeam6	0	mahogany_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:mahogany_log -> 3
+woodBeam6	1	willow_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:willow_log -> 3
+woodBeam6	2	cypress_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:cypress_log -> 3
+woodBeam6	3	olive_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:olive_log -> 3
+woodBeam7	0	aspen_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:aspen_log -> 3
+woodBeam7	1	green_oak_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:green_oak_log -> 3
+woodBeam7	2	lairelosse_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:lairelosse_log -> 3
+woodBeam7	3	almond_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:almond_log -> 3
+woodBeam8	0	plum_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:plum_log -> 3
+woodBeam8	1	redwood_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:redwood_log -> 3
+woodBeam8	2	pomegranate_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:pomegranate_log -> 3
+woodBeam8	3	palm_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:palm_log -> 3
+woodBeam9	0	dragonblood_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:dragonblood_log -> 3
+woodBeam9	1	kanuka_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:kanuka_log -> 3
+woodBeamRotten	0	rotten_wood_beam	ported	RotatedPillarBlock; recipe 3x lotr:rotten_log -> 3
+woodBeamS	0	rohan_wood_beam	ported	RotatedPillarBlock; recipe skipped (needs Rohirric crafting table)
+woodBeamS	1	gold_trimmed_rohan_wood_beam	ported	RotatedPillarBlock; recipe skipped (needs Rohirric crafting table)
+fallenLeaves	0	fallen_oak_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; vanilla leaf texture, tinted in LOTRWood2Client; old placement on still water not ported
+fallenLeaves	1	fallen_spruce_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; vanilla leaf texture, tinted in LOTRWood2Client; old placement on still water not ported
+fallenLeaves	2	fallen_birch_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; vanilla leaf texture, tinted in LOTRWood2Client; old placement on still water not ported
+fallenLeaves	3	fallen_jungle_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; vanilla leaf texture, tinted in LOTRWood2Client; old placement on still water not ported
+fallenLeaves	4	fallen_acacia_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; vanilla leaf texture, tinted in LOTRWood2Client; old placement on still water not ported
+fallenLeaves	5	fallen_dark_oak_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; vanilla leaf texture, tinted in LOTRWood2Client; old placement on still water not ported
+fallenLeavesLOTR	0	fallen_shire_pine_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	1	fallen_mallorn_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	2	fallen_mirk_oak_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	3	fallen_mirk_oak_red_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	4	fallen_apple_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	5	fallen_pear_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	6	fallen_cherry_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	7	fallen_mango_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	8	fallen_lebethron_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	9	fallen_beech_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	10	fallen_holly_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	11	fallen_banana_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	12	fallen_maple_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	13	fallen_larch_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	14	fallen_date_palm_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR	15	fallen_mangrove_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	0	fallen_chestnut_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	1	fallen_baobab_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	2	fallen_cedar_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	3	fallen_fir_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	4	fallen_pine_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	5	fallen_lemon_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	6	fallen_orange_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	7	fallen_lime_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	8	fallen_mahogany_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	9	fallen_willow_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	10	fallen_cypress_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	11	fallen_olive_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	12	fallen_aspen_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	13	fallen_green_oak_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	14	fallen_lairelosse_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR2	15	fallen_almond_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR3	0	fallen_plum_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR3	1	fallen_redwood_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR3	2	fallen_pomegranate_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR3	3	fallen_palm_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR3	4	fallen_dragonblood_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+fallenLeavesLOTR3	5	fallen_kanuka_leaves	ported	thin non-solid CarpetBlock, drops itself only with shears; old placement on still water not ported
+corruptMallorn	-	corrupt_mallorn	placeholder	BushBlock, light 9, drops lotr:mallorn_sapling. Missing: LOTRTileEntityCorruptMallorn (counts nearby Ent kills, summons the Mallorn Ent boss) and morgulPortal particles

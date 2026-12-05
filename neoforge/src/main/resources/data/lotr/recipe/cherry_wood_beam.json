@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "lotr_wood_beam",
+  "key": {
+    "X": "lotr:cherry_log"
+  },
+  "pattern": [
+    "X",
+    "X",
+    "X"
+  ],
+  "result": {
+    "count": 3,
+    "id": "lotr:cherry_wood_beam"
+  }
+}
