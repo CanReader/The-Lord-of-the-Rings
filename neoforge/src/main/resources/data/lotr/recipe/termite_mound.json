@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "lotr:termite"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "lotr:termite",
+    "Y": "minecraft:stone"
+  },
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "result": {
+    "id": "lotr:termite_mound"
+  }
+}

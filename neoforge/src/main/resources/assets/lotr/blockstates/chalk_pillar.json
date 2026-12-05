@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "lotr:block/chalk_pillar"
+    },
+    "axis=x": {
+      "model": "lotr:block/chalk_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "lotr:block/chalk_pillar",
+      "x": 90
+    }
+  }
+}

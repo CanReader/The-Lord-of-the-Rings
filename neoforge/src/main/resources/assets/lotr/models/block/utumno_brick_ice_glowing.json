@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "lotr:block/utumno_brick_ice_glowing_top",
+    "bottom": "lotr:block/utumno_brick_ice_glowing",
+    "side": "lotr:block/utumno_brick_ice_glowing"
+  }
+}

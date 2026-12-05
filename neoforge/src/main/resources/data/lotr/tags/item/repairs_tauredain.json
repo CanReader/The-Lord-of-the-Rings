@@ -1,1 +1,6 @@
-{"values":["lotr:bronze_ingot"]}
+{
+  "values": [
+    "lotr:obsidian_shard",
+    "lotr:bronze_ingot"
+  ]
+}

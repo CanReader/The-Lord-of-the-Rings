@@ -127,34 +127,34 @@ fence2	15	lotr:almond_fence	ported	vanilla FenceBlock
 fenceGateAlmond	-	lotr:almond_fence_gate	ported	vanilla FenceGateBlock
 doorAlmond	-	lotr:almond_door	ported	vanilla DoorBlock
 trapdoorAlmond	-	lotr:almond_trapdoor	ported	vanilla TrapDoorBlock
-fenceRotten	0	lotr:rotten_fence	ported	vanilla FenceBlock; recipe uses lotr:rotten_planks (not yet registered, owned by b4_wood)
-fenceGateRotten	-	lotr:rotten_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:rotten_planks (not yet registered, owned by b4_wood)
-doorRotten	-	lotr:rotten_door	ported	vanilla DoorBlock; recipe uses lotr:rotten_planks (not yet registered, owned by b4_wood)
-trapdoorRotten	-	lotr:rotten_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:rotten_planks (not yet registered, owned by b4_wood)
-fence3	0	lotr:plum_fence	ported	vanilla FenceBlock; recipe uses lotr:plum_planks (not yet registered, owned by b4_wood)
-fenceGatePlum	-	lotr:plum_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:plum_planks (not yet registered, owned by b4_wood)
-doorPlum	-	lotr:plum_door	ported	vanilla DoorBlock; recipe uses lotr:plum_planks (not yet registered, owned by b4_wood)
-trapdoorPlum	-	lotr:plum_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:plum_planks (not yet registered, owned by b4_wood)
-fence3	1	lotr:redwood_fence	ported	vanilla FenceBlock; recipe uses lotr:redwood_planks (not yet registered, owned by b4_wood)
-fenceGateRedwood	-	lotr:redwood_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:redwood_planks (not yet registered, owned by b4_wood)
-doorRedwood	-	lotr:redwood_door	ported	vanilla DoorBlock; recipe uses lotr:redwood_planks (not yet registered, owned by b4_wood)
-trapdoorRedwood	-	lotr:redwood_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:redwood_planks (not yet registered, owned by b4_wood)
-fence3	2	lotr:pomegranate_fence	ported	vanilla FenceBlock; recipe uses lotr:pomegranate_planks (not yet registered, owned by b4_wood)
-fenceGatePomegranate	-	lotr:pomegranate_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:pomegranate_planks (not yet registered, owned by b4_wood)
-doorPomegranate	-	lotr:pomegranate_door	ported	vanilla DoorBlock; recipe uses lotr:pomegranate_planks (not yet registered, owned by b4_wood)
-trapdoorPomegranate	-	lotr:pomegranate_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:pomegranate_planks (not yet registered, owned by b4_wood)
-fence3	3	lotr:palm_fence	ported	vanilla FenceBlock; recipe uses lotr:palm_planks (not yet registered, owned by b4_wood)
-fenceGatePalm	-	lotr:palm_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:palm_planks (not yet registered, owned by b4_wood)
-doorPalm	-	lotr:palm_door	ported	vanilla DoorBlock; recipe uses lotr:palm_planks (not yet registered, owned by b4_wood)
-trapdoorPalm	-	lotr:palm_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:palm_planks (not yet registered, owned by b4_wood)
-fence3	4	lotr:dragonblood_fence	ported	vanilla FenceBlock; recipe uses lotr:dragonblood_planks (not yet registered, owned by b4_wood)
-fenceGateDragon	-	lotr:dragonblood_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:dragonblood_planks (not yet registered, owned by b4_wood)
-doorDragon	-	lotr:dragonblood_door	ported	vanilla DoorBlock; recipe uses lotr:dragonblood_planks (not yet registered, owned by b4_wood)
-trapdoorDragon	-	lotr:dragonblood_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:dragonblood_planks (not yet registered, owned by b4_wood)
-fence3	5	lotr:kanuka_fence	ported	vanilla FenceBlock; recipe uses lotr:kanuka_planks (not yet registered, owned by b4_wood)
-fenceGateKanuka	-	lotr:kanuka_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:kanuka_planks (not yet registered, owned by b4_wood)
-doorKanuka	-	lotr:kanuka_door	ported	vanilla DoorBlock; recipe uses lotr:kanuka_planks (not yet registered, owned by b4_wood)
-trapdoorKanuka	-	lotr:kanuka_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:kanuka_planks (not yet registered, owned by b4_wood)
+fenceRotten	0	lotr:rotten_fence	ported	vanilla FenceBlock; recipe uses lotr:rotten_planks
+fenceGateRotten	-	lotr:rotten_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:rotten_planks
+doorRotten	-	lotr:rotten_door	ported	vanilla DoorBlock; recipe uses lotr:rotten_planks
+trapdoorRotten	-	lotr:rotten_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:rotten_planks
+fence3	0	lotr:plum_fence	ported	vanilla FenceBlock; recipe uses lotr:plum_planks
+fenceGatePlum	-	lotr:plum_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:plum_planks
+doorPlum	-	lotr:plum_door	ported	vanilla DoorBlock; recipe uses lotr:plum_planks
+trapdoorPlum	-	lotr:plum_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:plum_planks
+fence3	1	lotr:redwood_fence	ported	vanilla FenceBlock; recipe uses lotr:redwood_planks
+fenceGateRedwood	-	lotr:redwood_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:redwood_planks
+doorRedwood	-	lotr:redwood_door	ported	vanilla DoorBlock; recipe uses lotr:redwood_planks
+trapdoorRedwood	-	lotr:redwood_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:redwood_planks
+fence3	2	lotr:pomegranate_fence	ported	vanilla FenceBlock; recipe uses lotr:pomegranate_planks
+fenceGatePomegranate	-	lotr:pomegranate_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:pomegranate_planks
+doorPomegranate	-	lotr:pomegranate_door	ported	vanilla DoorBlock; recipe uses lotr:pomegranate_planks
+trapdoorPomegranate	-	lotr:pomegranate_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:pomegranate_planks
+fence3	3	lotr:palm_fence	ported	vanilla FenceBlock; recipe uses lotr:palm_planks
+fenceGatePalm	-	lotr:palm_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:palm_planks
+doorPalm	-	lotr:palm_door	ported	vanilla DoorBlock; recipe uses lotr:palm_planks
+trapdoorPalm	-	lotr:palm_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:palm_planks
+fence3	4	lotr:dragonblood_fence	ported	vanilla FenceBlock; recipe uses lotr:dragonblood_planks
+fenceGateDragon	-	lotr:dragonblood_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:dragonblood_planks
+doorDragon	-	lotr:dragonblood_door	ported	vanilla DoorBlock; recipe uses lotr:dragonblood_planks
+trapdoorDragon	-	lotr:dragonblood_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:dragonblood_planks
+fence3	5	lotr:kanuka_fence	ported	vanilla FenceBlock; recipe uses lotr:kanuka_planks
+fenceGateKanuka	-	lotr:kanuka_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:kanuka_planks
+doorKanuka	-	lotr:kanuka_door	ported	vanilla DoorBlock; recipe uses lotr:kanuka_planks
+trapdoorKanuka	-	lotr:kanuka_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:kanuka_planks
 fenceGateSpruce	-	minecraft:spruce_fence_gate	vanilla	1.7.10 lacked spruce fence gates; modern vanilla has them
 doorSpruce	-	minecraft:spruce_door	vanilla	1.7.10 lacked spruce doors; modern vanilla has them
 trapdoorSpruce	-	minecraft:spruce_trapdoor	vanilla	1.7.10 lacked spruce trapdoors; modern vanilla has them

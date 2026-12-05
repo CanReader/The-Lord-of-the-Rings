@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "lotr:block/dorwinion_mossy_pillar"
+    },
+    "axis=x": {
+      "model": "lotr:block/dorwinion_mossy_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "lotr:block/dorwinion_mossy_pillar",
+      "x": 90
+    }
+  }
+}

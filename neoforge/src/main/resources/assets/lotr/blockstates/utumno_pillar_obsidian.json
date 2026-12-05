@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "lotr:block/utumno_pillar_obsidian"
+    },
+    "axis=x": {
+      "model": "lotr:block/utumno_pillar_obsidian",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "lotr:block/utumno_pillar_obsidian",
+      "x": 90
+    }
+  }
+}

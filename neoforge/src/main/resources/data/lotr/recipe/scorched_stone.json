@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": [
+    "minecraft:stone",
+    "lotr:mordor_rock",
+    "lotr:gondor_rock",
+    "lotr:rohan_rock",
+    "lotr:blue_rock",
+    "lotr:red_rock",
+    "lotr:chalk"
+  ],
+  "result": {
+    "id": "lotr:scorched_stone"
+  }
+}

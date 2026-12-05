@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "lotr:block/pillar2_dorwinion_mossy_face",
+    "side": "lotr:block/pillar2_dorwinion_mossy_side"
+  }
+}

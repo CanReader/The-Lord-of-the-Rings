@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "minecraft:iron_ingot",
+    "Y": [
+      "minecraft:leather",
+      "lotr:gemsbok_hide"
+    ]
+  },
+  "pattern": [
+    "  X",
+    " Y ",
+    "X  "
+  ],
+  "result": {
+    "id": "lotr:branding_iron"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:gold_treasure_pile",
+    "lotr:gold_treasure_pile",
+    "lotr:gold_treasure_pile",
+    "lotr:gold_treasure_pile",
+    "lotr:gold_treasure_pile",
+    "lotr:gold_treasure_pile",
+    "lotr:gold_treasure_pile",
+    "lotr:gold_treasure_pile"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:gold_ingot"
+  }
+}
