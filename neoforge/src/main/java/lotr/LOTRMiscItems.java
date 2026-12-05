@@ -14,7 +14,6 @@ public class LOTRMiscItems {
     static {
         for (String n : new String[] {
             "pipeweed",
-            "pipeweed_leaf",
             "clay_mug",
             "clay_plate",
             "warg_fur",
@@ -30,7 +29,6 @@ public class LOTRMiscItems {
             "rhino_horn",
             "gemsbok_hide",
             "gemsbok_horn",
-            "flax",
             "swan_feather",
             "obsidian_shard",
             "hithlain",
