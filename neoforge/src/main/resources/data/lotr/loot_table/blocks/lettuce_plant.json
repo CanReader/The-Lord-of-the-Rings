@@ -12,22 +12,20 @@
     },
     {
       "rolls": 1,
-      "conditions": [
-        {
-          "condition": "minecraft:block_state_property",
-          "block": "lotr:lettuce_plant",
-          "properties": {
-            "age": "7"
-          }
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "lotr:lettuce_plant",
+        "state": {
+          "age": "7"
         }
-      ],
+      },
       "entries": [
         {
           "type": "minecraft:item",
           "name": "lotr:lettuce",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 1,
