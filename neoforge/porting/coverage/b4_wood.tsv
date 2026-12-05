@@ -24,7 +24,7 @@ wood3	3	mangrove_log	ported	RotatedPillarBlock; log->planks recipe
 leaves3	3	mangrove_leaves	ported	LeavesBlock; sapling chance 1/20
 sapling3	3	mangrove_sapling	ported	SaplingBlock growing oak-shaped lotr:mangrove_tree (old custom tree shape not ported)
 wood4	0	chestnut_log	ported	RotatedPillarBlock; log->planks recipe
-leaves4	0	chestnut_leaves	ported	LeavesBlock; sapling chance 1/20; old lotr:chestnut drop left out (item not registered yet)
+leaves4	0	chestnut_leaves	ported	LeavesBlock; sapling chance 1/20; chestnut 1/20 (fortune-scaled)
 sapling4	0	chestnut_sapling	ported	SaplingBlock growing oak-shaped lotr:chestnut_tree (old custom tree shape not ported)
 wood4	1	baobab_log	ported	RotatedPillarBlock; log->planks recipe
 leaves4	1	baobab_leaves	ported	LeavesBlock; sapling chance 1/20
@@ -78,7 +78,7 @@ wood8	1	redwood_log	ported	RotatedPillarBlock; log->planks recipe
 leaves8	1	redwood_leaves	ported	LeavesBlock; sapling chance 1/20
 sapling8	1	redwood_sapling	ported	SaplingBlock growing oak-shaped lotr:redwood_tree (old custom tree shape not ported)
 wood8	2	pomegranate_log	ported	RotatedPillarBlock; log->planks recipe
-leaves8	2	pomegranate_leaves	ported	LeavesBlock; sapling chance 1/20; old lotr:pomegranate drop left out (item not registered yet)
+leaves8	2	pomegranate_leaves	ported	LeavesBlock; sapling chance 1/20; pomegranate 1/16 (fortune-scaled)
 sapling8	2	pomegranate_sapling	ported	SaplingBlock growing oak-shaped lotr:pomegranate_tree (old custom tree shape not ported)
 wood8	3	palm_log	ported	RotatedPillarBlock; log->planks recipe
 leaves8	3	palm_leaves	ported	LeavesBlock; sapling chance 1/20
