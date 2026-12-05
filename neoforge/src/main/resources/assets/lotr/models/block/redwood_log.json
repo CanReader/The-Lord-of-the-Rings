@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "lotr:block/wood8_redwood_top",
+    "side": "lotr:block/wood8_redwood_side"
+  }
+}
