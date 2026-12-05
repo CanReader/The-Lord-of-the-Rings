@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:taurethrim_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "key": {
+    "X": "lotr:tauredain_dart",
+    "Y": "lotr:bottle_poison"
+  },
+  "result": {
+    "id": "lotr:tauredain_dart_poisoned",
+    "count": 4
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:blue_mountains_crafting_table",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "YZY",
+    " X "
+  ],
+  "key": {
+    "X": "lotr:copper_ingot",
+    "Y": "minecraft:flint",
+    "Z": "lotr:blue_dwarf_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:mechanism",
+    "count": 1
+  }
+}

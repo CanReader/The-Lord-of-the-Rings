@@ -1,0 +1,15 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:uruk_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:uruk_pillar"
+  },
+  "result": {
+    "id": "lotr:uruk_pillar_slab",
+    "count": 6
+  }
+}

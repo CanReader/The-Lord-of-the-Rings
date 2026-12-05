@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:taurethrim_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:tauredain_brick"
+  },
+  "result": {
+    "id": "lotr:tauredain_brick_stairs",
+    "count": 4
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dorwinion_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "X",
+    "Y"
+  ],
+  "key": {
+    "X": "lotr:elf_steel_ingot",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:sword_dorwinion_elf",
+    "count": 1
+  }
+}

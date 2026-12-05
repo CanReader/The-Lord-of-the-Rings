@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:utumno_brick_fire"
+  },
+  "result": {
+    "id": "lotr:utumno_brick_fire_slab",
+    "count": 6
+  }
+}

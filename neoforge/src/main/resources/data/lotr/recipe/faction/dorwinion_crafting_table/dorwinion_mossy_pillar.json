@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:dorwinion_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:dorwinion_pillar",
+    [
+      "minecraft:vine",
+      "lotr:willow_vines",
+      "lotr:mirkwood_vines"
+    ]
+  ],
+  "result": {
+    "id": "lotr:dorwinion_mossy_pillar",
+    "count": 1
+  }
+}

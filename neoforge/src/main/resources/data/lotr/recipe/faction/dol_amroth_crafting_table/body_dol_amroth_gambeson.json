@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dol_amroth_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "#minecraft:wool"
+  },
+  "result": {
+    "id": "lotr:body_dol_amroth_gambeson",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    "Y Y",
+    "X X"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": [
+      "lotr:iron_nugget",
+      "minecraft:iron_nugget"
+    ]
+  },
+  "result": {
+    "id": "minecraft:chainmail_leggings",
+    "count": 1
+  }
+}

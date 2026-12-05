@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:wood_elven_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:wood_elven_brick",
+    [
+      "minecraft:vine",
+      "lotr:willow_vines",
+      "lotr:mirkwood_vines"
+    ]
+  ],
+  "result": {
+    "id": "lotr:wood_elven_brick_mossy",
+    "count": 1
+  }
+}

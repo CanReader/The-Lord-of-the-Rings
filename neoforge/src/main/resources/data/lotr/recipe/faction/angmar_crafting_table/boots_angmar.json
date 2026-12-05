@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:angmar_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "lotr:orc_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:boots_angmar",
+    "count": 1
+  }
+}

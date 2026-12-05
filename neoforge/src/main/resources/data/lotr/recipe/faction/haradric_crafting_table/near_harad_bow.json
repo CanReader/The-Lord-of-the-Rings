@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:haradric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " XY",
+    "X Y",
+    " XY"
+  ],
+  "key": {
+    "X": "#c:rods/wooden",
+    "Y": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:near_harad_bow",
+    "count": 1
+  }
+}

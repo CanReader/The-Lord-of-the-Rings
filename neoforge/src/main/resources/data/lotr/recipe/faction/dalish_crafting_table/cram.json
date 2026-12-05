@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dalish_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "XYX"
+  ],
+  "key": {
+    "X": "minecraft:wheat",
+    "Y": "lotr:salt"
+  },
+  "result": {
+    "id": "lotr:cram",
+    "count": 1
+  }
+}

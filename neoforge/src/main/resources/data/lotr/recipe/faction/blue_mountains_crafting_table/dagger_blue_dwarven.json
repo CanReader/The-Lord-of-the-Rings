@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:blue_mountains_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "Y"
+  ],
+  "key": {
+    "X": "lotr:blue_dwarf_steel_ingot",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:dagger_blue_dwarven",
+    "count": 1
+  }
+}

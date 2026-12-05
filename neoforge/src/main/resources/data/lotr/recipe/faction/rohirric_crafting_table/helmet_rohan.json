@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rohirric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "Y Y"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "minecraft:leather"
+  },
+  "result": {
+    "id": "lotr:helmet_rohan",
+    "count": 1
+  }
+}

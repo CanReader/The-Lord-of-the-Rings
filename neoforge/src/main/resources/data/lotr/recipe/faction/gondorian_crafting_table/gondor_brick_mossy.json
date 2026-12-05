@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shapeless",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "building",
+  "ingredients": [
+    "lotr:gondor_brick",
+    [
+      "minecraft:vine",
+      "lotr:willow_vines",
+      "lotr:mirkwood_vines"
+    ]
+  ],
+  "result": {
+    "id": "lotr:gondor_brick_mossy",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dalish_crafting_table",
+  "category": "misc",
+  "pattern": [
+    " Z ",
+    "XYX"
+  ],
+  "key": {
+    "X": "minecraft:paper",
+    "Y": "minecraft:gunpowder",
+    "Z": "#c:dyes/yellow"
+  },
+  "result": {
+    "id": "lotr:dale_cracker_gold",
+    "count": 1
+  }
+}

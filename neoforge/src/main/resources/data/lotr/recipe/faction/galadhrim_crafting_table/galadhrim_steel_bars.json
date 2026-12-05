@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:elf_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:galadhrim_steel_bars",
+    "count": 16
+  }
+}

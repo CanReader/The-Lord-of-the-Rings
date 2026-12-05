@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:gondor_brick_rustic"
+  },
+  "result": {
+    "id": "lotr:gondor_brick_rustic_stairs",
+    "count": 4
+  }
+}

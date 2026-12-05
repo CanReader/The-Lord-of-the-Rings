@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rohirric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " X ",
+    "YAY",
+    " X "
+  ],
+  "key": {
+    "X": "#c:nuggets/gold",
+    "Y": "minecraft:leather",
+    "A": "lotr:body_rohan"
+  },
+  "result": {
+    "id": "lotr:body_rohan_marshal",
+    "count": 1
+  }
+}

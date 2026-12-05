@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:lairelosse_log"
+  ],
+  "result": {
+    "id": "lotr:lairelosse_planks",
+    "count": 4
+  }
+}

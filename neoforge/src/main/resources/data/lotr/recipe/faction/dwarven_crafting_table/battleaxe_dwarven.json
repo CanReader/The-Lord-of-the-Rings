@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dwarven_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "XYX",
+    " Y "
+  ],
+  "key": {
+    "X": "lotr:dwarf_steel_ingot",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:battleaxe_dwarven",
+    "count": 1
+  }
+}

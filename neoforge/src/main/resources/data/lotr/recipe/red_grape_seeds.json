@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "lotr:grape_red"
+  ],
+  "result": {
+    "id": "lotr:red_grape_seeds",
+    "count": 1
+  }
+}

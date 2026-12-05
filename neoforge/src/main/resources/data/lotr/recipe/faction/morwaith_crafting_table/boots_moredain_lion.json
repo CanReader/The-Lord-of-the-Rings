@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morwaith_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "lotr:lion_fur"
+  },
+  "result": {
+    "id": "lotr:boots_moredain_lion",
+    "count": 1
+  }
+}

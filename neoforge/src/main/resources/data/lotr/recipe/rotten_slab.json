@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:rotten_planks"
+  },
+  "result": {
+    "id": "lotr:rotten_slab",
+    "count": 6
+  }
+}

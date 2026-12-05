@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:stone_pillar"
+  },
+  "result": {
+    "id": "lotr:stone_pillar_slab",
+    "count": 6
+  }
+}

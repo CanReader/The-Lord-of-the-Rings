@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XYX",
+    "YXY",
+    "XYX"
+  ],
+  "key": {
+    "X": "minecraft:wheat",
+    "Y": "minecraft:dirt"
+  },
+  "result": {
+    "id": "lotr:thatch",
+    "count": 6
+  }
+}

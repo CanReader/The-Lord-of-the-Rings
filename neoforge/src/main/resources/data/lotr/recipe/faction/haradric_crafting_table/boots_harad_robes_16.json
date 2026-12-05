@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:haradric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "minecraft:black_wool"
+  },
+  "result": {
+    "id": "lotr:boots_harad_robes",
+    "count": 1,
+    "components": {
+      "minecraft:dyed_color": 1644825
+    }
+  }
+}

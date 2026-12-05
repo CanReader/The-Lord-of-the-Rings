@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morgul_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XX",
+    " Y",
+    " Y"
+  ],
+  "key": {
+    "X": "lotr:orc_steel_ingot",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:hoe_orc",
+    "count": 1
+  }
+}

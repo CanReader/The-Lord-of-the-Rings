@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:kanuka_log"
+  ],
+  "result": {
+    "id": "lotr:kanuka_planks",
+    "count": 4
+  }
+}

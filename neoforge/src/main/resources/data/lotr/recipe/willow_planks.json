@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:willow_log"
+  ],
+  "result": {
+    "id": "lotr:willow_planks",
+    "count": 4
+  }
+}

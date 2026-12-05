@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "lotr:copper_ingot"
+  },
+  "result": {
+    "id": "minecraft:compass",
+    "count": 1
+  }
+}

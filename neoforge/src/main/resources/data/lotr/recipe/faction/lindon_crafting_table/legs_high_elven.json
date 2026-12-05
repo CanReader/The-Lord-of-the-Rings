@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:lindon_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "lotr:elf_steel_ingot"
+  },
+  "result": {
+    "id": "lotr:legs_high_elven",
+    "count": 1
+  }
+}

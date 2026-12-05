@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:blue_mountains_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XY",
+    "XX"
+  ],
+  "key": {
+    "X": "minecraft:stone",
+    "Y": "lotr:ithildin"
+  },
+  "result": {
+    "id": "lotr:ithildin_dwarven_door",
+    "count": 1
+  }
+}

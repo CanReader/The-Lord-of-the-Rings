@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morgul_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:mordor_rock"
+  },
+  "result": {
+    "id": "lotr:mordor_rock_stairs",
+    "count": 4
+  }
+}

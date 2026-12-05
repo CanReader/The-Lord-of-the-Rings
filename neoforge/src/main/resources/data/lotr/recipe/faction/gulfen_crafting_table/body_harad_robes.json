@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gulfen_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:white_wool"
+  },
+  "result": {
+    "id": "lotr:body_harad_robes",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morwaith_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "key": {
+    "X": "#minecraft:wool",
+    "Y": "#c:rods/wooden",
+    "Z": "#minecraft:planks"
+  },
+  "result": {
+    "id": "lotr:banner_moredain",
+    "count": 1
+  }
+}

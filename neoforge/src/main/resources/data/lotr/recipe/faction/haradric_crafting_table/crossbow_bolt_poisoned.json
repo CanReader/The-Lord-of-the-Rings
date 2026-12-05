@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:haradric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "key": {
+    "X": "lotr:crossbow_bolt",
+    "Y": "lotr:bottle_poison"
+  },
+  "result": {
+    "id": "lotr:crossbow_bolt_poisoned",
+    "count": 4
+  }
+}

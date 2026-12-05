@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dalish_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "lotr:body_dale",
+    "count": 1
+  }
+}

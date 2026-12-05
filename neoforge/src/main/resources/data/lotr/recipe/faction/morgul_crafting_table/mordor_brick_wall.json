@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morgul_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:mordor_brick"
+  },
+  "result": {
+    "id": "lotr:mordor_brick_wall",
+    "count": 6
+  }
+}

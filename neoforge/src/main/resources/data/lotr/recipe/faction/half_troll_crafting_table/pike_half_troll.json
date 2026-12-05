@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:half_troll_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "  X",
+    " YX",
+    "Y  "
+  ],
+  "key": {
+    "X": "minecraft:flint",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:pike_half_troll",
+    "count": 1
+  }
+}

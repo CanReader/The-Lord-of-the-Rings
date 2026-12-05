@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "Y",
+    "Y"
+  ],
+  "key": {
+    "X": "lotr:mallorn_planks",
+    "Y": "lotr:mallorn_stick"
+  },
+  "result": {
+    "id": "lotr:shovel_mallorn",
+    "count": 1
+  }
+}

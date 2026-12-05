@@ -1,0 +1,15 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dalish_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:dale_pillar"
+  },
+  "result": {
+    "id": "lotr:dale_pillar_slab",
+    "count": 6
+  }
+}

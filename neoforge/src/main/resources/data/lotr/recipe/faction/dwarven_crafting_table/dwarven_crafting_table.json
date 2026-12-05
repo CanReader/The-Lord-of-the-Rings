@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dwarven_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "YY"
+  ],
+  "key": {
+    "X": "#minecraft:planks",
+    "Y": "lotr:dwarven_brick"
+  },
+  "result": {
+    "id": "lotr:dwarven_crafting_table",
+    "count": 1
+  }
+}

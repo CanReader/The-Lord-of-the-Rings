@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rhunic_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X",
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": "lotr:red_rock"
+  },
+  "result": {
+    "id": "lotr:rhun_red_pillar",
+    "count": 3
+  }
+}

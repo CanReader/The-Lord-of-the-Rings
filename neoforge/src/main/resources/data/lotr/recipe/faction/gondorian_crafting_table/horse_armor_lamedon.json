@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XZ ",
+    "XYX",
+    "XXX"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "minecraft:leather",
+    "Z": "#c:dyes/blue"
+  },
+  "result": {
+    "id": "lotr:horse_armor_lamedon",
+    "count": 1
+  }
+}

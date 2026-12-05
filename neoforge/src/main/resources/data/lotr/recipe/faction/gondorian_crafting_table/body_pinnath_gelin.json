@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XZX",
+    "YYY",
+    "XXX"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "minecraft:leather",
+    "Z": "#c:dyes/green"
+  },
+  "result": {
+    "id": "lotr:body_pinnath_gelin",
+    "count": 1
+  }
+}

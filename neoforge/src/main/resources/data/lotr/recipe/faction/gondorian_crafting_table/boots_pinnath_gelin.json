@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "YZY",
+    "X X"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "minecraft:leather",
+    "Z": "#c:dyes/green"
+  },
+  "result": {
+    "id": "lotr:boots_pinnath_gelin",
+    "count": 1
+  }
+}

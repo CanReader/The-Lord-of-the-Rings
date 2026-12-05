@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gulfen_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "Y Y"
+  ],
+  "key": {
+    "X": "lotr:bronze_ingot",
+    "Y": "lotr:dried_reeds"
+  },
+  "result": {
+    "id": "lotr:helmet_gulf_harad",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "lotr:tears_of_yavanna"
+  ],
+  "result": {
+    "id": "minecraft:lime_dye",
+    "count": 1
+  }
+}

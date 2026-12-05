@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " XY",
+    "Z Y",
+    " XY"
+  ],
+  "key": {
+    "X": "lotr:blackroot_stick",
+    "Y": "minecraft:string",
+    "Z": "lotr:blackroot"
+  },
+  "result": {
+    "id": "lotr:blackroot_bow",
+    "count": 1
+  }
+}

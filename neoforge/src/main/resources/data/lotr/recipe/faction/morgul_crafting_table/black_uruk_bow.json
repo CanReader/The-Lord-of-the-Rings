@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morgul_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " XY",
+    "X Y",
+    " XY"
+  ],
+  "key": {
+    "X": "lotr:black_uruk_steel_ingot",
+    "Y": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:black_uruk_bow",
+    "count": 1
+  }
+}

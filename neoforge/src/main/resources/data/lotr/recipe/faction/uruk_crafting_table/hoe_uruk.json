@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:uruk_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XX",
+    " Y",
+    " Y"
+  ],
+  "key": {
+    "X": "lotr:uruk_steel_ingot",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:hoe_uruk",
+    "count": 1
+  }
+}

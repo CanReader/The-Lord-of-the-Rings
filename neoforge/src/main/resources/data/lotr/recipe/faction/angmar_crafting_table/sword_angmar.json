@@ -2,7 +2,17 @@
   "type": "lotr:faction_shaped",
   "table": "lotr:angmar_crafting_table",
   "category": "equipment",
-  "pattern": ["X", "X", "Y"],
-  "key": { "X": "lotr:orc_steel_ingot", "Y": "minecraft:stick" },
-  "result": { "id": "lotr:sword_angmar", "count": 1 }
+  "pattern": [
+    "X",
+    "X",
+    "Y"
+  ],
+  "key": {
+    "X": "lotr:orc_steel_ingot",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:sword_angmar",
+    "count": 1
+  }
 }

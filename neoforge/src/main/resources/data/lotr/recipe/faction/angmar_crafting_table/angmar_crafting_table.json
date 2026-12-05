@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:angmar_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "YY"
+  ],
+  "key": {
+    "X": "#minecraft:planks",
+    "Y": "lotr:angmar_brick"
+  },
+  "result": {
+    "id": "lotr:angmar_crafting_table",
+    "count": 1
+  }
+}

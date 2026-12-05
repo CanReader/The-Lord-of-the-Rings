@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:morwaith_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "key": {
+    "X": "lotr:gemsbok_hide"
+  },
+  "result": {
+    "id": "lotr:helmet_moredain",
+    "count": 1
+  }
+}

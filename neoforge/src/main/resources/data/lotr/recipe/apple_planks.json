@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:apple_log"
+  ],
+  "result": {
+    "id": "lotr:apple_planks",
+    "count": 4
+  }
+}

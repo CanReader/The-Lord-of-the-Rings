@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "YYY"
+  ],
+  "key": {
+    "X": "lotr:warg_fur",
+    "Y": "#minecraft:planks"
+  },
+  "result": {
+    "id": "lotr:fur_bed",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:wood_elven_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "key": {
+    "X": "lotr:mirk_oak_red_leaves",
+    "Y": "#minecraft:coals",
+    "Z": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:wood_elven_torch",
+    "count": 4
+  }
+}

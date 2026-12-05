@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "XYX",
+    " YA"
+  ],
+  "key": {
+    "X": "#c:ingots/iron",
+    "Y": "#c:rods/wooden",
+    "A": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:battleaxe_corsair",
+    "count": 1
+  }
+}

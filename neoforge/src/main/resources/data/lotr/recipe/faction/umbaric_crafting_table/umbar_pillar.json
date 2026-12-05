@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:umbaric_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X",
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": "minecraft:stone"
+  },
+  "result": {
+    "id": "lotr:umbar_pillar",
+    "count": 3
+  }
+}

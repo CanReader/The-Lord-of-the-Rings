@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "YYY",
+    "Y Y",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:silver_ingot",
+    "Y": "lotr:silver_bars"
+  },
+  "result": {
+    "id": "lotr:silver_bird_cage",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:bree_land_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "#minecraft:planks"
+  },
+  "result": {
+    "id": "lotr:bree_land_crafting_table",
+    "count": 1
+  }
+}

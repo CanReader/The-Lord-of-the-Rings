@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:lime_leaves"
+  },
+  "result": {
+    "id": "lotr:fallen_lime_leaves",
+    "count": 6
+  }
+}

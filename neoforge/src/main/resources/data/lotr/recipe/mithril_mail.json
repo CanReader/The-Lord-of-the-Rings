@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XX",
+    "XX"
+  ],
+  "key": {
+    "X": "lotr:mithril_ingot"
+  },
+  "result": {
+    "id": "lotr:mithril_mail",
+    "count": 8
+  }
+}

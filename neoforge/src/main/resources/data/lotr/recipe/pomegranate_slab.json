@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:pomegranate_planks"
+  },
+  "result": {
+    "id": "lotr:pomegranate_slab",
+    "count": 6
+  }
+}

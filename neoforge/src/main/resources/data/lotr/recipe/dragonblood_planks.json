@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:dragonblood_log"
+  ],
+  "result": {
+    "id": "lotr:dragonblood_planks",
+    "count": 4
+  }
+}

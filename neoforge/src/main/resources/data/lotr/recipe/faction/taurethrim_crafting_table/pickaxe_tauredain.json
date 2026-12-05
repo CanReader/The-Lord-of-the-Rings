@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:taurethrim_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    " Y ",
+    " Y "
+  ],
+  "key": {
+    "X": "lotr:obsidian_shard",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:pickaxe_tauredain",
+    "count": 1
+  }
+}

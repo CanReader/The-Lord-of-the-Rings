@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "#minecraft:wool"
+  },
+  "result": {
+    "id": "lotr:body_gondor_gambeson",
+    "count": 1
+  }
+}

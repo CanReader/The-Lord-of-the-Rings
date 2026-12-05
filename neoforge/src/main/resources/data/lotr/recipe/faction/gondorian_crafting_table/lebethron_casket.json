@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gondorian_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XYX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:lebethron_planks",
+    "Y": "lotr:silver_nugget"
+  },
+  "result": {
+    "id": "lotr:lebethron_casket",
+    "count": 1
+  }
+}

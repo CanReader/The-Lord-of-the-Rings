@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gundabad_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " XY",
+    "X Y",
+    " XY"
+  ],
+  "key": {
+    "X": "lotr:uruk_steel_ingot",
+    "Y": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:gundabad_uruk_bow",
+    "count": 1
+  }
+}

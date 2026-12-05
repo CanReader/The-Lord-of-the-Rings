@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA",
+    "BBB",
+    "CCC"
+  ],
+  "key": {
+    "A": "minecraft:milk_bucket",
+    "B": [
+      "lotr:blueberry",
+      "lotr:blackberry",
+      "lotr:raspberry",
+      "lotr:cranberry",
+      "lotr:elderberry",
+      "lotr:wildberry"
+    ],
+    "C": "minecraft:wheat"
+  },
+  "result": {
+    "id": "lotr:berry_pie",
+    "count": 1
+  }
+}

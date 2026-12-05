@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:ranger_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "minecraft:leather"
+  },
+  "result": {
+    "id": "lotr:boots_ranger",
+    "count": 1
+  }
+}

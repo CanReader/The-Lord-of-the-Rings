@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:taurethrim_crafting_table",
+  "category": "misc",
+  "pattern": [
+    "XYY"
+  ],
+  "key": {
+    "X": "#c:rods/wooden",
+    "Y": "lotr:reeds"
+  },
+  "result": {
+    "id": "lotr:tauredain_blowgun",
+    "count": 1
+  }
+}

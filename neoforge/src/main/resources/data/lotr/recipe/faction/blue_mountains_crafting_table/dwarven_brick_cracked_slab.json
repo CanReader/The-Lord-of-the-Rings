@@ -1,0 +1,15 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:blue_mountains_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:dwarven_brick_cracked"
+  },
+  "result": {
+    "id": "lotr:dwarven_brick_cracked_slab",
+    "count": 6
+  }
+}

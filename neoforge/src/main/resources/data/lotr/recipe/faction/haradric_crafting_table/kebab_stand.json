@@ -1,0 +1,19 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:haradric_crafting_table",
+  "category": "building",
+  "pattern": [
+    " X ",
+    " Y ",
+    "ZZZ"
+  ],
+  "key": {
+    "X": "#minecraft:planks",
+    "Y": "#c:rods/wooden",
+    "Z": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "lotr:kebab_stand",
+    "count": 1
+  }
+}

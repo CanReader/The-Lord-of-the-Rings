@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:gulfen_crafting_table",
+  "category": "building",
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "key": {
+    "X": "#c:gems/lapis",
+    "Y": "lotr:near_harad_brick"
+  },
+  "result": {
+    "id": "lotr:near_harad_brick_lapis",
+    "count": 1
+  }
+}

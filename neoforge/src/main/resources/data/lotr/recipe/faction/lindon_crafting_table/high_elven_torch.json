@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:lindon_crafting_table",
+  "category": "building",
+  "pattern": [
+    "X",
+    "Y"
+  ],
+  "key": {
+    "X": "lotr:quendite_crystal",
+    "Y": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "lotr:high_elven_torch",
+    "count": 4
+  }
+}

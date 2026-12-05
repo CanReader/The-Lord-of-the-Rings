@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:dwarven_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "XYX",
+    "XXX"
+  ],
+  "key": {
+    "X": "#c:nuggets/gold",
+    "Y": "lotr:body_dwarven"
+  },
+  "result": {
+    "id": "lotr:body_dwarven_gold",
+    "count": 1
+  }
+}

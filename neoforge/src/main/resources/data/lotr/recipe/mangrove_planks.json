@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "lotr:mangrove_log"
+  ],
+  "result": {
+    "id": "lotr:mangrove_planks",
+    "count": 4
+  }
+}

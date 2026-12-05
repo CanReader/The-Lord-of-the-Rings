@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XYX",
+    "XXX"
+  ],
+  "key": {
+    "X": "#c:rods/wooden",
+    "Y": "lotr:gemsbok_hide"
+  },
+  "result": {
+    "id": "minecraft:item_frame",
+    "count": 1
+  }
+}

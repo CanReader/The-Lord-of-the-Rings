@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:bone_block"
+  },
+  "result": {
+    "id": "lotr:bone_wall",
+    "count": 6
+  }
+}

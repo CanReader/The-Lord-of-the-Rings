@@ -1,0 +1,15 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:rohirric_crafting_table",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:smooth_rohan_rock"
+  },
+  "result": {
+    "id": "lotr:smooth_rohan_rock_slab",
+    "count": 6
+  }
+}

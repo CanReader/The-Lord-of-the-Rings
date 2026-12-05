@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:larch_leaves"
+  },
+  "result": {
+    "id": "lotr:fallen_larch_leaves",
+    "count": 6
+  }
+}

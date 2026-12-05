@@ -1,0 +1,18 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:galadhrim_crafting_table",
+  "category": "equipment",
+  "pattern": [
+    " XY",
+    "X Y",
+    " XY"
+  ],
+  "key": {
+    "X": "lotr:mallorn_stick",
+    "Y": "minecraft:string"
+  },
+  "result": {
+    "id": "lotr:mallorn_bow",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "lotr:kanuka_leaves"
+  },
+  "result": {
+    "id": "lotr:fallen_kanuka_leaves",
+    "count": 6
+  }
+}
