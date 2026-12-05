@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "lotr:block/brick2_arnor_mossy",
+    "side": "lotr:block/brick2_arnor_mossy",
+    "top": "lotr:block/brick2_arnor_mossy"
+  }
+}

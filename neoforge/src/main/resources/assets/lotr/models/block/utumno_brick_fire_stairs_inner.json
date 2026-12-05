@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "lotr:block/utumno_brick_fire",
+    "side": "lotr:block/utumno_brick_fire",
+    "top": "lotr:block/utumno_brick_fire"
+  }
+}
