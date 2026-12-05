@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:unsmeltery",
+  "category": "equipment",
+  "pattern": [
+    "X",
+    "Y"
+  ],
+  "key": {
+    "X": "lotr:orc_steel_ingot",
+    "Y": "minecraft:stick"
+  },
+  "result": {
+    "id": "lotr:dagger_utumno"
+  }
+}

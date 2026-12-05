@@ -74,11 +74,12 @@ public class LOTRFunctionalBlocks {
             item(BLOCKS.registerBlock(n + "_crafting_table", FactionTable::new, p -> p.strength(2.5f).sound(SoundType.WOOD).ignitedByLava()));
         }
 
-        // LOTRBlockForgeBase: hardness 4, light 13 while active
+        // LOTRBlockForgeBase: hardness 4, light 13 while active; block entity, menu and recipes in LOTRForges
         for (String n : new String[] {"dwarven_forge", "orc_forge", "elven_forge", "alloy_forge"}) {
-            FURNACES.add(item(BLOCKS.registerBlock(n, FurnaceBlock::new, p -> furnace(p, 4f))));
+            item(BLOCKS.registerBlock(n, p -> new LOTRForges.MachineBlock(LOTRForges.Kind.FORGE, p), p -> furnace(p, 4f)));
         }
-        SMOKERS.add(item(BLOCKS.registerBlock("hobbit_oven", SmokerBlock::new, p -> furnace(p, 3.5f))));
+        item(BLOCKS.registerBlock("hobbit_oven", p -> new LOTRForges.MachineBlock(LOTRForges.Kind.OVEN, p), p -> furnace(p, 3.5f)));
+        item(BLOCKS.registerBlock("unsmeltery", p -> new LOTRForges.MachineBlock(LOTRForges.Kind.UNSMELTERY, p), p -> furnace(p, 4f).noOcclusion()));
 
         // LOTRBlockChest: hardness 3 (stone) / 2.5 (wood) / 0.5 (basket)
         CHESTS.add(item(BLOCKS.registerBlock("stone_chest", LOTRFunctionalBlocks::chest, p -> p.strength(3f).sound(SoundType.STONE).requiresCorrectToolForDrops())));

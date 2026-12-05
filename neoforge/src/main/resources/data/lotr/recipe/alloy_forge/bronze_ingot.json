@@ -1,0 +1,26 @@
+{
+  "type": "lotr:alloy_forge",
+  "forges": [
+    "lotr:alloy_forge",
+    "lotr:orc_forge",
+    "lotr:dwarven_forge",
+    "lotr:elven_forge"
+  ],
+  "input": [
+    "lotr:ore_copper",
+    "lotr:copper_ingot",
+    "minecraft:copper_ore",
+    "minecraft:deepslate_copper_ore",
+    "minecraft:raw_copper",
+    "minecraft:copper_ingot"
+  ],
+  "alloy": [
+    "lotr:ore_tin",
+    "lotr:tin_ingot"
+  ],
+  "either_order": true,
+  "result": {
+    "id": "lotr:bronze_ingot",
+    "count": 2
+  }
+}

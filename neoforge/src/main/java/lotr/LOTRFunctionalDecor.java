@@ -101,7 +101,7 @@ public class LOTRFunctionalDecor {
         deco("kebab_stand", CUBE, true, p -> p.strength(0f, 1f).sound(SoundType.WOOD));
         deco("sandstone_kebab_stand", CUBE, true, p -> p.strength(0f, 1f).sound(SoundType.WOOD));
         for (String n : new String[] {"taurethrim_dart_trap", "golden_taurethrim_dart_trap", "obsidian_taurethrim_dart_trap",
-                "unsmeltery", "millstone"}) {
+                "millstone"}) {
             deco(n, CUBE, true, p -> p.strength(4f).sound(SoundType.STONE).requiresCorrectToolForDrops());
         }
         deco("table_of_command", CUBE, true, p -> p.strength(2.5f).sound(SoundType.METAL).requiresCorrectToolForDrops());

@@ -1,0 +1,16 @@
+{
+  "type": "lotr:alloy_forge",
+  "forges": [
+    "lotr:dwarven_forge"
+  ],
+  "input": [
+    "minecraft:iron_ore",
+    "minecraft:deepslate_iron_ore",
+    "minecraft:raw_iron",
+    "minecraft:iron_ingot"
+  ],
+  "alloy": "lotr:blue_rock",
+  "result": {
+    "id": "lotr:blue_dwarf_steel_ingot"
+  }
+}

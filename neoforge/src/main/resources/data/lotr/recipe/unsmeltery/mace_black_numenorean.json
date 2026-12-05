@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:unsmeltery",
+  "category": "equipment",
+  "pattern": [
+    " XX",
+    " XX",
+    "Y  "
+  ],
+  "key": {
+    "X": "minecraft:iron_ingot",
+    "Y": "minecraft:stick"
+  },
+  "result": {
+    "id": "lotr:mace_black_numenorean"
+  }
+}

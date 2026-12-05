@@ -1,0 +1,16 @@
+{
+  "type": "lotr:alloy_forge",
+  "forges": [
+    "lotr:alloy_forge"
+  ],
+  "input": [
+    "minecraft:iron_ore",
+    "minecraft:deepslate_iron_ore",
+    "minecraft:raw_iron",
+    "minecraft:iron_ingot"
+  ],
+  "alloy": "minecraft:gold_nugget",
+  "result": {
+    "id": "lotr:gilded_iron"
+  }
+}
