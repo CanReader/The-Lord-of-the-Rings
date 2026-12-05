@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:wild_flax"
+  ],
+  "result": {
+    "id": "lotr:flax_seeds",
+    "count": 2
+  }
+}
