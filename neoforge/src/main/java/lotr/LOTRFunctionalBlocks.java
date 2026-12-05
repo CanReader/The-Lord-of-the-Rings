@@ -2,15 +2,19 @@ package lotr;
 
 import java.util.ArrayList;
 import java.util.List;
+import lotr.LOTRFactions.Faction;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.SimpleMenuProvider;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.item.PrimedTnt;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ContainerLevelAccess;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.ItemStack;
@@ -36,6 +40,7 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.gamerules.GameRules;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.level.storage.ValueOutput;
+import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.neoforged.bus.api.IEventBus;
@@ -48,7 +53,7 @@ import org.jspecify.annotations.Nullable;
 
 /**
  * Machines, storage and beds (b7_functional) on vanilla behaviour, without custom block entities, menus or renderers:
- * faction tables open a vanilla 3x3 grid limited to their faction recipes (LOTRFactionCrafting), forges/oven reuse the
+ * faction tables open a vanilla 3x3 grid limited to their faction recipes (LOTRFactionCrafting) behind the optional alignment check, forges/oven reuse the
  * vanilla furnace/smoker block entity, chests/barrel the vanilla chest/barrel one (registered as extra valid blocks below). What is missing per block: porting/coverage/b7_functional.tsv.
  */
 @Mod(LOTR.MODID)
@@ -66,12 +71,12 @@ public class LOTRFunctionalBlocks {
         for (String n : new String[] {"morgul", "dwarven", "uruk", "gondorian", "dunlending", "angmar", "haradric",
                 "blue_mountains", "dol_guldur", "gundabad", "half_troll", "dol_amroth", "morwaith", "dorwinion", "rhunic",
                 "umbaric", "gulfen"}) {
-            item(BLOCKS.registerBlock(n + "_crafting_table", FactionTable::new,
+            item(BLOCKS.registerBlock(n + "_crafting_table", p -> new FactionTable(tableFaction(n), p),
                     p -> p.strength(2.5f).sound(SoundType.STONE).requiresCorrectToolForDrops()));
         }
         for (String n : new String[] {"galadhrim", "wood_elven", "rohirric", "lindon", "ranger", "taurethrim", "dalish",
                 "hobbit", "rivendell", "bree_land"}) {
-            item(BLOCKS.registerBlock(n + "_crafting_table", FactionTable::new, p -> p.strength(2.5f).sound(SoundType.WOOD).ignitedByLava()));
+            item(BLOCKS.registerBlock(n + "_crafting_table", p -> new FactionTable(tableFaction(n), p), p -> p.strength(2.5f).sound(SoundType.WOOD).ignitedByLava()));
         }
 
         // LOTRBlockForgeBase: hardness 4, light 13 while active; block entity, menu and recipes in LOTRForges
@@ -165,6 +170,36 @@ public class LOTRFunctionalBlocks {
         return block;
     }
 
+    /** The faction each LOTRBlock*Table subclass passed to LOTRBlockCraftingTable. */
+    private static Faction tableFaction(String table) {
+        return switch (table) {
+            case "morgul" -> Faction.MORDOR;
+            case "dwarven" -> Faction.DURINS_FOLK;
+            case "uruk" -> Faction.ISENGARD;
+            case "gondorian", "dol_amroth" -> Faction.GONDOR;
+            case "dunlending" -> Faction.DUNLAND;
+            case "angmar" -> Faction.ANGMAR;
+            case "haradric", "umbaric", "gulfen" -> Faction.NEAR_HARAD;
+            case "blue_mountains" -> Faction.BLUE_MOUNTAINS;
+            case "dol_guldur" -> Faction.DOL_GULDUR;
+            case "gundabad" -> Faction.GUNDABAD;
+            case "half_troll" -> Faction.HALF_TROLL;
+            case "morwaith" -> Faction.MORWAITH;
+            case "dorwinion" -> Faction.DORWINION;
+            case "rhunic" -> Faction.RHUDEL;
+            case "galadhrim" -> Faction.LOTHLORIEN;
+            case "wood_elven" -> Faction.WOOD_ELF;
+            case "rohirric" -> Faction.ROHAN;
+            case "lindon", "rivendell" -> Faction.HIGH_ELF;
+            case "ranger" -> Faction.RANGER_NORTH;
+            case "taurethrim" -> Faction.TAURETHRIM;
+            case "dalish" -> Faction.DALE;
+            case "hobbit" -> Faction.HOBBIT;
+            case "bree_land" -> Faction.BREE;
+            default -> throw new IllegalArgumentException("No faction for table " + table);
+        };
+    }
+
     private static Properties furnace(Properties p, float hardness) {
         return p.strength(hardness).sound(SoundType.STONE).requiresCorrectToolForDrops()
                 .lightLevel(s -> s.getValue(BlockStateProperties.LIT) ? 13 : 0);
@@ -190,10 +225,31 @@ public class LOTRFunctionalBlocks {
                 .sound(SoundType.GLASS).pushReaction(PushReaction.IMMOVEABLE));
     }
 
-    /** Faction table: 3x3 grid that crafts only the lotr:faction_crafting recipes naming this block (LOTRFactionCrafting). */
+    /**
+     * Faction table: 3x3 grid that crafts only the lotr:faction_crafting recipes naming this block (LOTRFactionCrafting).
+     * Opens only with alignment >= +1 towards its faction when LOTRFactions.TABLES_NEED_ALIGNMENT is on.
+     */
     static class FactionTable extends CraftingTableBlock {
-        FactionTable(Properties p) {
+        private final Faction faction;
+
+        FactionTable(Faction faction, Properties p) {
             super(p);
+            this.faction = faction;
+        }
+
+        /** LOTRBlockCraftingTable.onBlockActivated: both sides check, so the client puffs its own smoke. */
+        @Override
+        protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
+            if (!LOTRFactions.TABLES_NEED_ALIGNMENT.getAsBoolean() || LOTRFactions.getAlignment(player, faction) >= LOTRFactions.USE_TABLE) {
+                return super.useWithoutItem(state, level, pos, player, hitResult);
+            }
+            for (int i = 0; i < 8; i++) {
+                level.addParticle(ParticleTypes.SMOKE, pos.getX() + level.getRandom().nextFloat(), pos.getY() + 1.0, pos.getZ() + level.getRandom().nextFloat(), 0, 0, 0);
+            }
+            if (!level.isClientSide()) {
+                LOTRFactions.notifyAlignmentNotHighEnough(player, LOTRFactions.USE_TABLE, faction);
+            }
+            return InteractionResult.SUCCESS;
         }
 
         @Override
