@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:utumno_key_obsidian0",
+    "lotr:utumno_key_obsidian1",
+    "lotr:utumno_key_obsidian2"
+  ],
+  "result": {
+    "id": "lotr:utumno_key_obsidian"
+  }
+}

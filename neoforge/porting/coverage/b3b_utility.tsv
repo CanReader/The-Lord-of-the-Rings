@@ -1,0 +1,84 @@
+old_field	meta	new_id	status	note
+orcSteelBars	-	orc_steel_bars	ported	IronBarsBlock
+bronzeBars	-	bronze_bars	ported	IronBarsBlock
+goldBars	-	gold_bars	ported	IronBarsBlock
+silverBars	-	silver_bars	ported	IronBarsBlock
+mithrilBars	-	mithril_bars	ported	IronBarsBlock
+urukBars	-	uruk_steel_bars	ported	IronBarsBlock
+highElfBars	-	high_elven_steel_bars	ported	IronBarsBlock
+galadhrimBars	-	galadhrim_steel_bars	ported	IronBarsBlock
+woodElfBars	-	wood_elven_steel_bars	ported	IronBarsBlock
+dwarfBars	-	dwarven_steel_bars	ported	IronBarsBlock
+blueDwarfBars	-	blue_dwarven_steel_bars	ported	IronBarsBlock
+highElfWoodBars	-	high_elven_wood_bars	ported	IronBarsBlock
+galadhrimWoodBars	-	galadhrim_wood_bars	ported	IronBarsBlock
+woodElfWoodBars	-	wood_elven_wood_bars	ported	IronBarsBlock
+reedBars	-	reed_bars	ported	IronBarsBlock
+mallornLadder	-	mallorn_ladder	ported	LadderBlock
+rope	-	rope	ported	LadderBlock that can also hang from the rope above; right-click-with-rope auto-extend not ported (place under the bottom rope instead); knot render dropped
+hithlainLadder	-	elven_rope	placeholder	LadderBlock + hanging + light 5 work; missing: harming climbers with negative Lothlorien alignment (needs faction alignment system) and right-click retract into inventory
+orcChain	-	orc_chain	ported	ChainBlock (climbable via tag); old top/bottom/single connected textures, must-hang-from-above rule and right-click extend not ported
+mallornTorchSilver	-	silver_mallorn_torch	ported	TorchBlock + silver_mallorn_wall_torch (WallTorchBlock); custom LOTR particle replaced by nearest vanilla particle (plus vanilla torch smoke)
+mallornTorchBlue	-	blue_mallorn_torch	ported	TorchBlock + blue_mallorn_wall_torch (WallTorchBlock); custom LOTR particle replaced by nearest vanilla particle (plus vanilla torch smoke)
+mallornTorchGold	-	golden_mallorn_torch	ported	TorchBlock + golden_mallorn_wall_torch (WallTorchBlock); custom LOTR particle replaced by nearest vanilla particle (plus vanilla torch smoke)
+mallornTorchGreen	-	green_mallorn_torch	ported	TorchBlock + green_mallorn_wall_torch (WallTorchBlock); custom LOTR particle replaced by nearest vanilla particle (plus vanilla torch smoke)
+woodElvenTorch	-	wood_elven_torch	ported	TorchBlock + wood_elven_wall_torch (WallTorchBlock); custom LOTR particle replaced by nearest vanilla particle (plus vanilla torch smoke)
+highElvenTorch	-	high_elven_torch	ported	TorchBlock + high_elven_wall_torch (WallTorchBlock); custom LOTR particle replaced by nearest vanilla particle (plus vanilla torch smoke)
+morgulTorch	-	morgul_torch	ported	TorchBlock + morgul_wall_torch (WallTorchBlock); custom LOTR particle replaced by nearest vanilla particle (plus vanilla torch smoke)
+orcTorch	-	orc_torch	ported	DoublePlantBlock (2 tall, top half light 14) + DoubleHighBlockItem lotr:orc_torch; this item replaces the old orcTorchItem (bucket b7) - register it there as merged, not again
+tauredainDoubleTorch	-	taurethrim_torch	ported	DoublePlantBlock (2 tall, top half light 14) + DoubleHighBlockItem lotr:taurethrim_torch; this item replaces the old tauredainDoubleTorchItem (bucket b7) - register it there as merged, not again
+chandelier	0	bronze_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	1	iron_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	2	silver_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	3	gold_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	4	mithril_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	5	silver_mallorn_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	6	wood_elven_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	7	orc_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	8	dwarven_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	9	uruk_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	10	high_elven_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	11	blue_dwarven_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	12	morgul_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	13	blue_mallorn_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	14	golden_mallorn_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+chandelier	15	green_mallorn_chandelier	ported	hangs from the block above, light 14; custom particles mapped to vanilla ones
+buttonMordorRock	-	mordor_rock_button	ported	ButtonBlock(STONE, 20 ticks)
+pressurePlateMordorRock	-	mordor_rock_pressure_plate	ported	PressurePlateBlock(STONE): mobs sensitivity
+buttonGondorRock	-	gondor_rock_button	ported	ButtonBlock(STONE, 20 ticks)
+pressurePlateGondorRock	-	gondor_rock_pressure_plate	ported	PressurePlateBlock(STONE): mobs sensitivity
+buttonRohanRock	-	rohan_rock_button	ported	ButtonBlock(STONE, 20 ticks)
+pressurePlateRohanRock	-	rohan_rock_pressure_plate	ported	PressurePlateBlock(STONE): mobs sensitivity
+buttonBlueRock	-	blue_rock_button	ported	ButtonBlock(STONE, 20 ticks)
+pressurePlateBlueRock	-	blue_rock_pressure_plate	ported	PressurePlateBlock(STONE): mobs sensitivity
+buttonRedRock	-	red_rock_button	ported	ButtonBlock(STONE, 20 ticks)
+pressurePlateRedRock	-	red_rock_pressure_plate	ported	PressurePlateBlock(STONE): mobs sensitivity
+buttonChalk	-	chalk_button	ported	ButtonBlock(STONE, 20 ticks)
+pressurePlateChalk	-	chalk_pressure_plate	ported	PressurePlateBlock(STONE): mobs sensitivity
+gateWooden	-	wooden_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateIronBars	-	iron_portcullis	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateBronzeBars	-	bronze_portcullis	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateWoodenCross	-	wooden_portcullis	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateOrc	-	orc_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateElven	-	galadhrim_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateDwarven	-	dwarven_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateGondor	-	gondorian_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateHighElven	-	high_elven_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateWoodElven	-	wood_elven_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateNearHarad	-	haradric_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateTauredain	-	taurethrim_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateDolAmroth	-	dol_amroth_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateUruk	-	uruk_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateSilver	-	silver_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateGold	-	golden_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateMithril	-	mithril_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateHobbitGreen	-	green_hobbit_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateHobbitBlue	-	blue_hobbit_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateHobbitRed	-	red_hobbit_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateHobbitYellow	-	yellow_hobbit_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateRohan	-	rohirric_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+gateRhun	-	rhunic_gate	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); connected border textures baked into one texture; horizontal (floor/ceiling) placement not ported; open gates show a frame per block
+dwarvenDoor	-	dwarven_door	ported	door-like gate on FenceGateBlock (centred 4px panel, click/redstone, whole connected gate opens together); horizontal (floor/ceiling) placement not ported; open gates show a frame per block; full stone block while closed; useDwarvenDoor achievement not ported
+dwarvenDoorIthildin	-	ithildin_dwarven_door	placeholder	works as the plain Dwarven Door; missing: LOTRTileEntityDwarvenDoor (BlockEntity) that detects the 1x1..3x4 door size and renders the ithildin glow, and the useDwarvenDoor achievement
+mechanisedRailOn	-	mechanised_rail_on	ported	PoweredRailBlock that boosts unless redstone-powered (no signal propagation along the track); right-click swaps on/off; drops itself instead of rail + lotr:mechanism (mechanism item is bucket i5's: its rail->mechanised rail use and the shift-click revert are not ported)
+mechanisedRailOff	-	mechanised_rail_off	ported	plain vanilla PoweredRailBlock behaviour (boost only when powered); right-click swaps on/off; drops itself instead of rail + lotr:mechanism (mechanism item is bucket i5's: its rail->mechanised rail use and the shift-click revert are not ported)

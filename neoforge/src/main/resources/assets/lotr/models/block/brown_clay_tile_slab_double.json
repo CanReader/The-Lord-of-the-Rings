@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "lotr:block/clay_tile_dyed_brown",
+    "side": "lotr:block/clay_tile_dyed_brown",
+    "top": "lotr:block/clay_tile_dyed_brown"
+  }
+}

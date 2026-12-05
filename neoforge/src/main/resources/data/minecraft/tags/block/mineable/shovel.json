@@ -7,6 +7,17 @@
     "lotr:jungle_grass",
     "lotr:jungle_mud_farmland",
     "lotr:dirt_path",
-    "lotr:jungle_mud_path"
+    "lotr:jungle_mud_path",
+    "lotr:dirt_slab",
+    "lotr:dirt_path_slab",
+    "lotr:mud_slab",
+    "lotr:mordor_dirt_slab",
+    "lotr:mud_path_slab",
+    "lotr:sand_slab",
+    "lotr:red_sand_slab",
+    "lotr:white_sand_slab",
+    "lotr:gravel_slab",
+    "lotr:mordor_gravel_slab",
+    "lotr:obsidian_gravel_slab"
   ]
 }

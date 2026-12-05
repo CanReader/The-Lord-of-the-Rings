@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:charcoal"
+  ],
+  "result": {
+    "id": "lotr:dye_charcoal"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "variants": {
+    "facing=east,in_wall=false,open=false,powered=false": {
+      "model": "minecraft:block/stone",
+      "y": 90
+    },
+    "facing=east,in_wall=false,open=false,powered=true": {
+      "model": "minecraft:block/stone",
+      "y": 90
+    },
+    "facing=east,in_wall=false,open=true,powered=false": {
+      "model": "lotr:block/dwarven_door_open",
+      "y": 90
+    },
+    "facing=east,in_wall=false,open=true,powered=true": {
+      "model": "lotr:block/dwarven_door_open",
+      "y": 90
+    },
+    "facing=east,in_wall=true,open=false,powered=false": {
+      "model": "minecraft:block/stone",
+      "y": 90
+    },
+    "facing=east,in_wall=true,open=false,powered=true": {
+      "model": "minecraft:block/stone",
+      "y": 90
+    },
+    "facing=east,in_wall=true,open=true,powered=false": {
+      "model": "lotr:block/dwarven_door_open",
+      "y": 90
+    },
+    "facing=east,in_wall=true,open=true,powered=true": {
+      "model": "lotr:block/dwarven_door_open",
+      "y": 90
+    },
+    "facing=north,in_wall=false,open=false,powered=false": {
+      "model": "minecraft:block/stone"
+    },
+    "facing=north,in_wall=false,open=false,powered=true": {
+      "model": "minecraft:block/stone"
+    },
+    "facing=north,in_wall=false,open=true,powered=false": {
+      "model": "lotr:block/dwarven_door_open"
+    },
+    "facing=north,in_wall=false,open=true,powered=true": {
+      "model": "lotr:block/dwarven_door_open"
+    },
+    "facing=north,in_wall=true,open=false,powered=false": {
+      "model": "minecraft:block/stone"
+    },
+    "facing=north,in_wall=true,open=false,powered=true": {
+      "model": "minecraft:block/stone"
+    },
+    "facing=north,in_wall=true,open=true,powered=false": {
+      "model": "lotr:block/dwarven_door_open"
+    },
+    "facing=north,in_wall=true,open=true,powered=true": {
+      "model": "lotr:block/dwarven_door_open"
+    },
+    "facing=south,in_wall=false,open=false,powered=false": {
+      "model": "minecraft:block/stone"
+    },
+    "facing=south,in_wall=false,open=false,powered=true": {
+      "model": "minecraft:block/stone"
+    },
+    "facing=south,in_wall=false,open=true,powered=false": {
+      "model": "lotr:block/dwarven_door_open"
+    },
+    "facing=south,in_wall=false,open=true,powered=true": {
+      "model": "lotr:block/dwarven_door_open"
+    },
+    "facing=south,in_wall=true,open=false,powered=false": {
+      "model": "minecraft:block/stone"
+    },
+    "facing=south,in_wall=true,open=false,powered=true": {
+      "model": "minecraft:block/stone"
+    },
+    "facing=south,in_wall=true,open=true,powered=false": {
+      "model": "lotr:block/dwarven_door_open"
+    },
+    "facing=south,in_wall=true,open=true,powered=true": {
+      "model": "lotr:block/dwarven_door_open"
+    },
+    "facing=west,in_wall=false,open=false,powered=false": {
+      "model": "minecraft:block/stone",
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=false,powered=true": {
+      "model": "minecraft:block/stone",
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=true,powered=false": {
+      "model": "lotr:block/dwarven_door_open",
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=true,powered=true": {
+      "model": "lotr:block/dwarven_door_open",
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=false,powered=false": {
+      "model": "minecraft:block/stone",
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=false,powered=true": {
+      "model": "minecraft:block/stone",
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=true,powered=false": {
+      "model": "lotr:block/dwarven_door_open",
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=true,powered=true": {
+      "model": "lotr:block/dwarven_door_open",
+      "y": 90
+    }
+  }
+}

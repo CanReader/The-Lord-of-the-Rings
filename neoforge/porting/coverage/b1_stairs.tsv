@@ -1,0 +1,143 @@
+old_field	meta	new_id	status	note
+stairsShirePine	-	lotr:shire_pine_stairs	existing	registered by LOTRShapedBlocks
+stairsMordorBrick	-	lotr:mordor_brick_stairs	existing	registered by LOTRShapedBlocks
+stairsGondorBrick	-	lotr:gondor_brick_stairs	existing	registered by LOTRShapedBlocks
+stairsMallorn	-	lotr:mallorn_stairs	existing	registered by LOTRShapedBlocks
+stairsGondorBrickMossy	-	lotr:gondor_brick_mossy_stairs	existing	registered by LOTRShapedBlocks
+stairsGondorBrickCracked	-	lotr:gondor_brick_cracked_stairs	existing	registered by LOTRShapedBlocks
+stairsRohanBrick	-	lotr:rohan_brick_stairs	existing	registered by LOTRShapedBlocks
+stairsDwarvenBrick	-	lotr:dwarven_brick_stairs	existing	registered by LOTRShapedBlocks
+stairsApple	-	lotr:apple_stairs	existing	registered by LOTRShapedBlocks
+stairsPear	-	lotr:pear_stairs	existing	registered by LOTRShapedBlocks
+stairsCherry	-	lotr:cherry_stairs	existing	registered by LOTRShapedBlocks
+stairsMirkOak	-	lotr:mirk_oak_stairs	existing	registered by LOTRShapedBlocks
+stairsCharred	-	lotr:charred_stairs	existing	registered by LOTRShapedBlocks
+stairsLebethron	-	lotr:lebethron_stairs	existing	registered by LOTRShapedBlocks
+stairsBeech	-	lotr:beech_stairs	existing	registered by LOTRShapedBlocks
+stairsMordorBrickCracked	-	lotr:mordor_brick_cracked_stairs	existing	registered by LOTRShapedBlocks
+stairsElvenBrick	-	lotr:galadhrim_brick_stairs	ported	recipe skipped: elven faction crafting table
+stairsElvenBrickMossy	-	lotr:galadhrim_brick_mossy_stairs	ported	recipe skipped: elven faction crafting table
+stairsElvenBrickCracked	-	lotr:galadhrim_brick_cracked_stairs	ported	recipe skipped: elven faction crafting table
+stairsHolly	-	lotr:holly_stairs	existing	registered by LOTRShapedBlocks
+stairsBlueRockBrick	-	lotr:blue_rock_brick_stairs	ported	-
+stairsAngmarBrick	-	lotr:angmar_brick_stairs	ported	recipe skipped: angmar faction crafting table
+stairsAngmarBrickCracked	-	lotr:angmar_brick_cracked_stairs	ported	recipe skipped: angmar faction crafting table
+stairsMango	-	lotr:mango_stairs	existing	registered by LOTRShapedBlocks
+stairsBanana	-	lotr:banana_stairs	existing	registered by LOTRShapedBlocks
+stairsMaple	-	lotr:maple_stairs	existing	registered by LOTRShapedBlocks
+stairsLarch	-	lotr:larch_stairs	existing	registered by LOTRShapedBlocks
+stairsRedRockBrick	-	lotr:red_rock_brick_stairs	ported	-
+stairsNearHaradBrick	-	lotr:near_harad_brick_stairs	ported	recipe skipped: near harad faction crafting table
+stairsDatePalm	-	lotr:date_palm_stairs	existing	registered by LOTRShapedBlocks
+stairsThatch	-	lotr:thatch_stairs	ported	-
+stairsArnorBrick	-	lotr:arnor_brick_stairs	ported	recipe skipped: ranger faction crafting table
+stairsArnorBrickMossy	-	lotr:arnor_brick_mossy_stairs	ported	recipe skipped: ranger faction crafting table
+stairsArnorBrickCracked	-	lotr:arnor_brick_cracked_stairs	ported	recipe skipped: ranger faction crafting table
+stairsUrukBrick	-	lotr:uruk_brick_stairs	ported	recipe skipped: uruk faction crafting table
+stairsDolGuldurBrick	-	lotr:dol_guldur_brick_stairs	ported	recipe skipped: dol guldur faction crafting table
+stairsDolGuldurBrickCracked	-	lotr:dol_guldur_brick_cracked_stairs	ported	recipe skipped: dol guldur faction crafting table
+stairsMangrove	-	lotr:mangrove_stairs	existing	registered by LOTRShapedBlocks
+stairsChestnut	-	lotr:chestnut_stairs	ported	-
+stairsBaobab	-	lotr:baobab_stairs	ported	-
+stairsCedar	-	lotr:cedar_stairs	ported	-
+stairsBlackGondorBrick	-	lotr:numenorean_brick_stairs	ported	recipe skipped: numenorean faction crafting table
+stairsHighElvenBrick	-	lotr:high_elven_brick_stairs	ported	recipe skipped: high elf faction crafting table
+stairsHighElvenBrickMossy	-	lotr:high_elven_brick_mossy_stairs	ported	recipe skipped: high elf faction crafting table
+stairsHighElvenBrickCracked	-	lotr:high_elven_brick_cracked_stairs	ported	recipe skipped: high elf faction crafting table
+stairsWoodElvenBrick	-	lotr:wood_elven_brick_stairs	ported	recipe skipped: wood elf faction crafting table
+stairsWoodElvenBrickMossy	-	lotr:wood_elven_brick_mossy_stairs	ported	recipe skipped: wood elf faction crafting table
+stairsWoodElvenBrickCracked	-	lotr:wood_elven_brick_cracked_stairs	ported	recipe skipped: wood elf faction crafting table
+stairsDolAmrothBrick	-	lotr:dol_amroth_brick_stairs	ported	recipe skipped: dol amroth faction crafting table
+stairsFir	-	lotr:fir_stairs	ported	-
+stairsPine	-	lotr:pine_stairs	ported	-
+stairsMoredainBrick	-	lotr:morwaith_brick_stairs	ported	recipe skipped: morwaith faction crafting table
+stairsNearHaradBrickCracked	-	lotr:near_harad_brick_cracked_stairs	ported	recipe skipped: near harad faction crafting table
+stairsRotten	-	lotr:rotten_stairs	ported	base block lotr:rotten_planks not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsScorchedStone	-	lotr:scorched_stone_stairs	ported	base block lotr:scorched_stone not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsLemon	-	lotr:lemon_stairs	ported	-
+stairsOrange	-	lotr:orange_stairs	ported	-
+stairsLime	-	lotr:lime_stairs	ported	-
+stairsTauredainBrick	-	lotr:tauredain_brick_stairs	ported	recipe skipped: tauredain faction crafting table
+stairsTauredainBrickMossy	-	lotr:tauredain_brick_mossy_stairs	ported	recipe skipped: tauredain faction crafting table
+stairsTauredainBrickCracked	-	lotr:tauredain_brick_cracked_stairs	ported	recipe skipped: tauredain faction crafting table
+stairsTauredainBrickGold	-	lotr:tauredain_brick_gold_stairs	ported	recipe skipped: tauredain faction crafting table
+stairsTauredainBrickObsidian	-	lotr:tauredain_brick_obsidian_stairs	ported	recipe skipped: tauredain faction crafting table
+stairsMahogany	-	lotr:mahogany_stairs	ported	-
+stairsNearHaradBrickRed	-	lotr:near_harad_brick_red_stairs	ported	recipe skipped: near harad faction crafting table
+stairsNearHaradBrickRedCracked	-	lotr:near_harad_brick_red_cracked_stairs	ported	recipe skipped: near harad faction crafting table
+stairsRedSandstone	-	minecraft:red_sandstone_stairs	vanilla	same block as vanilla red_sandstone_stairs
+stairsDwarvenBrickCracked	-	lotr:dwarven_brick_cracked_stairs	ported	recipe skipped: dwarf faction crafting table
+stairsReed	-	lotr:reed_thatch_stairs	ported	-
+stairsDwarvenBrickObsidian	-	lotr:dwarven_brick_obsidian_stairs	ported	recipe skipped: dwarf faction crafting table
+stairsWillow	-	lotr:willow_stairs	ported	-
+stairsChalkBrick	-	lotr:chalk_brick_stairs	ported	-
+stairsStoneBrickMossy	-	minecraft:mossy_stone_brick_stairs	vanilla	same block as vanilla mossy_stone_brick_stairs
+stairsStoneBrickCracked	-	lotr:stone_brick_cracked_stairs	ported	-
+stairsStone	-	minecraft:stone_stairs	vanilla	same block as vanilla stone_stairs
+stairsMordorRock	-	lotr:mordor_rock_stairs	ported	recipe skipped: morgul faction crafting table
+stairsGondorRock	-	lotr:gondor_rock_stairs	ported	recipe skipped: gondor faction crafting table
+stairsRohanRock	-	lotr:rohan_rock_stairs	ported	recipe skipped: rohan faction crafting table
+stairsBlueRock	-	lotr:blue_rock_stairs	ported	-
+stairsRedRock	-	lotr:red_rock_stairs	ported	-
+stairsChalk	-	lotr:chalk_stairs	ported	-
+stairsClayTile	-	lotr:clay_tile_stairs	ported	base block lotr:clay_tile not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedWhite	-	lotr:clay_tile_dyed_white_stairs	ported	base block lotr:clay_tile_dyed_white not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedOrange	-	lotr:clay_tile_dyed_orange_stairs	ported	base block lotr:clay_tile_dyed_orange not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedMagenta	-	lotr:clay_tile_dyed_magenta_stairs	ported	base block lotr:clay_tile_dyed_magenta not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedLightBlue	-	lotr:clay_tile_dyed_light_blue_stairs	ported	base block lotr:clay_tile_dyed_light_blue not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedYellow	-	lotr:clay_tile_dyed_yellow_stairs	ported	base block lotr:clay_tile_dyed_yellow not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedLime	-	lotr:clay_tile_dyed_lime_stairs	ported	base block lotr:clay_tile_dyed_lime not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedPink	-	lotr:clay_tile_dyed_pink_stairs	ported	base block lotr:clay_tile_dyed_pink not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedGray	-	lotr:clay_tile_dyed_gray_stairs	ported	base block lotr:clay_tile_dyed_gray not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedLightGray	-	lotr:clay_tile_dyed_light_gray_stairs	ported	base block lotr:clay_tile_dyed_light_gray not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedCyan	-	lotr:clay_tile_dyed_cyan_stairs	ported	base block lotr:clay_tile_dyed_cyan not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedPurple	-	lotr:clay_tile_dyed_purple_stairs	ported	base block lotr:clay_tile_dyed_purple not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedBlue	-	lotr:clay_tile_dyed_blue_stairs	ported	base block lotr:clay_tile_dyed_blue not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedBrown	-	lotr:clay_tile_dyed_brown_stairs	ported	base block lotr:clay_tile_dyed_brown not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedGreen	-	lotr:clay_tile_dyed_green_stairs	ported	base block lotr:clay_tile_dyed_green not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedRed	-	lotr:clay_tile_dyed_red_stairs	ported	base block lotr:clay_tile_dyed_red not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsClayTileDyedBlack	-	lotr:clay_tile_dyed_black_stairs	ported	base block lotr:clay_tile_dyed_black not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsUtumnoBrickFire	-	lotr:utumno_brick_fire_stairs	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); base block lotr:utumno_brick_fire not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsUtumnoBrickIce	-	lotr:utumno_brick_ice_stairs	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); base block lotr:utumno_brick_ice not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsUtumnoBrickObsidian	-	lotr:utumno_brick_obsidian_stairs	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); base block lotr:utumno_brick_obsidian not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsMudBrick	-	lotr:mud_brick_stairs	ported	base block lotr:mud_brick not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsDaleBrick	-	lotr:dale_brick_stairs	ported	base block lotr:dale_brick not in new mod yet: texture used directly; recipe skipped: dale faction crafting table
+stairsDorwinionBrick	-	lotr:dorwinion_brick_stairs	ported	base block lotr:dorwinion_brick not in new mod yet: texture used directly; recipe skipped: dorwinion faction crafting table
+stairsCypress	-	lotr:cypress_stairs	ported	-
+stairsOlive	-	lotr:olive_stairs	ported	-
+stairsBrickMossy	-	lotr:brick_mossy_stairs	ported	base block lotr:brick_mossy not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsBrickCracked	-	lotr:brick_cracked_stairs	ported	base block lotr:brick_cracked not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsDorwinionBrickCracked	-	lotr:dorwinion_brick_cracked_stairs	ported	base block lotr:dorwinion_brick_cracked not in new mod yet: texture used directly; recipe skipped: dorwinion faction crafting table
+stairsDorwinionBrickMossy	-	lotr:dorwinion_brick_mossy_stairs	ported	base block lotr:dorwinion_brick_mossy not in new mod yet: texture used directly; recipe skipped: dorwinion faction crafting table
+stairsDorwinionBrickFlowers	-	lotr:dorwinion_brick_flowers_stairs	ported	base block lotr:dorwinion_brick_flowers not in new mod yet: texture used directly; recipe skipped: dorwinion faction crafting table
+stairsAspen	-	lotr:aspen_stairs	ported	-
+stairsGreenOak	-	lotr:green_oak_stairs	ported	-
+stairsLairelosse	-	lotr:lairelosse_stairs	ported	-
+stairsAlmond	-	lotr:almond_stairs	ported	-
+stairsPlum	-	lotr:plum_stairs	ported	base block lotr:plum_planks not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsGondorBrickRustic	-	lotr:gondor_brick_rustic_stairs	ported	base block lotr:gondor_brick_rustic not in new mod yet: texture used directly; recipe skipped: gondor faction crafting table
+stairsGondorBrickRusticMossy	-	lotr:gondor_brick_rustic_mossy_stairs	ported	base block lotr:gondor_brick_rustic_mossy not in new mod yet: texture used directly; recipe skipped: gondor faction crafting table
+stairsGondorBrickRusticCracked	-	lotr:gondor_brick_rustic_cracked_stairs	ported	base block lotr:gondor_brick_rustic_cracked not in new mod yet: texture used directly; recipe skipped: gondor faction crafting table
+stairsWhiteSandstone	-	lotr:white_sandstone_stairs	ported	base block lotr:white_sandstone not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsCobblestoneMossy	-	minecraft:mossy_cobblestone_stairs	vanilla	same block as vanilla mossy_cobblestone_stairs
+stairsRhunBrick	-	lotr:rhun_brick_stairs	ported	base block lotr:rhun_brick not in new mod yet: texture used directly; recipe skipped: rhun faction crafting table
+stairsRhunBrickMossy	-	lotr:rhun_brick_mossy_stairs	ported	base block lotr:rhun_brick_mossy not in new mod yet: texture used directly; recipe skipped: rhun faction crafting table
+stairsRhunBrickCracked	-	lotr:rhun_brick_cracked_stairs	ported	base block lotr:rhun_brick_cracked not in new mod yet: texture used directly; recipe skipped: rhun faction crafting table
+stairsRhunBrickFlowers	-	lotr:rhun_brick_flowers_stairs	ported	base block lotr:rhun_brick_flowers not in new mod yet: texture used directly; recipe skipped: rhun faction crafting table
+stairsRhunBrickRed	-	lotr:rhun_brick_red_stairs	ported	base block lotr:rhun_brick_red not in new mod yet: texture used directly; recipe skipped: rhun faction crafting table
+stairsRedwood	-	lotr:redwood_stairs	ported	base block lotr:redwood_planks not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsPomegranate	-	lotr:pomegranate_stairs	ported	base block lotr:pomegranate_planks not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsUtumnoTileIce	-	lotr:utumno_tile_ice_stairs	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); base block lotr:utumno_tile_ice not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsUtumnoTileObsidian	-	lotr:utumno_tile_obsidian_stairs	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); base block lotr:utumno_tile_obsidian not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsUtumnoTileFire	-	lotr:utumno_tile_fire_stairs	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); base block lotr:utumno_tile_fire not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsDaleBrickMossy	-	lotr:dale_brick_mossy_stairs	ported	base block lotr:dale_brick_mossy not in new mod yet: texture used directly; recipe skipped: dale faction crafting table
+stairsDaleBrickCracked	-	lotr:dale_brick_cracked_stairs	ported	base block lotr:dale_brick_cracked not in new mod yet: texture used directly; recipe skipped: dale faction crafting table
+stairsPalm	-	lotr:palm_stairs	ported	base block lotr:palm_planks not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsDragon	-	lotr:dragon_stairs	ported	base block lotr:dragon_planks not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsUmbarBrick	-	lotr:umbar_brick_stairs	ported	base block lotr:umbar_brick not in new mod yet: texture used directly; recipe skipped: umbar faction crafting table
+stairsUmbarBrickCracked	-	lotr:umbar_brick_cracked_stairs	ported	base block lotr:umbar_brick_cracked not in new mod yet: texture used directly; recipe skipped: umbar faction crafting table
+stairsBone	-	lotr:bone_stairs	ported	base block lotr:bone_block not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsAngmarBrickSnow	-	lotr:angmar_brick_snow_stairs	ported	base block lotr:angmar_brick_snow not in new mod yet: texture used directly; recipe skipped: angmar faction crafting table
+stairsKanuka	-	lotr:kanuka_stairs	ported	base block lotr:kanuka_planks not in new mod yet: texture used directly; recipe only loads once that base id is registered
+stairsDolGuldurBrickMossy	-	lotr:dol_guldur_brick_mossy_stairs	ported	base block lotr:dol_guldur_brick_mossy not in new mod yet: texture used directly; recipe skipped: dol guldur faction crafting table
+stairsMorwaithBrickCracked	-	lotr:morwaith_brick_cracked_stairs	ported	base block lotr:morwaith_brick_cracked not in new mod yet: texture used directly; recipe skipped: morwaith faction crafting table

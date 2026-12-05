@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "red_dye",
+  "ingredients": [
+    "lotr:dragonblood_log",
+    "lotr:dragonblood_log"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:red_dye"
+  }
+}

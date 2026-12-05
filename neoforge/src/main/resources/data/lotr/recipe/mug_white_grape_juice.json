@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:mug",
+    "lotr:grape_white",
+    "lotr:grape_white",
+    "lotr:grape_white"
+  ],
+  "result": {
+    "id": "lotr:mug_white_grape_juice"
+  }
+}

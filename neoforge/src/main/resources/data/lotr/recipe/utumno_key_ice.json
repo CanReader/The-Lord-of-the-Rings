@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:utumno_key_ice0",
+    "lotr:utumno_key_ice1",
+    "lotr:utumno_key_ice2"
+  ],
+  "result": {
+    "id": "lotr:utumno_key_ice"
+  }
+}

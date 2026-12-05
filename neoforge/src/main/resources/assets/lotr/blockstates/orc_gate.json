@@ -1,0 +1,116 @@
+{
+  "variants": {
+    "facing=east,in_wall=false,open=false,powered=false": {
+      "model": "lotr:block/orc_gate",
+      "y": 90
+    },
+    "facing=east,in_wall=false,open=false,powered=true": {
+      "model": "lotr:block/orc_gate",
+      "y": 90
+    },
+    "facing=east,in_wall=false,open=true,powered=false": {
+      "model": "lotr:block/orc_gate_open",
+      "y": 90
+    },
+    "facing=east,in_wall=false,open=true,powered=true": {
+      "model": "lotr:block/orc_gate_open",
+      "y": 90
+    },
+    "facing=east,in_wall=true,open=false,powered=false": {
+      "model": "lotr:block/orc_gate",
+      "y": 90
+    },
+    "facing=east,in_wall=true,open=false,powered=true": {
+      "model": "lotr:block/orc_gate",
+      "y": 90
+    },
+    "facing=east,in_wall=true,open=true,powered=false": {
+      "model": "lotr:block/orc_gate_open",
+      "y": 90
+    },
+    "facing=east,in_wall=true,open=true,powered=true": {
+      "model": "lotr:block/orc_gate_open",
+      "y": 90
+    },
+    "facing=north,in_wall=false,open=false,powered=false": {
+      "model": "lotr:block/orc_gate"
+    },
+    "facing=north,in_wall=false,open=false,powered=true": {
+      "model": "lotr:block/orc_gate"
+    },
+    "facing=north,in_wall=false,open=true,powered=false": {
+      "model": "lotr:block/orc_gate_open"
+    },
+    "facing=north,in_wall=false,open=true,powered=true": {
+      "model": "lotr:block/orc_gate_open"
+    },
+    "facing=north,in_wall=true,open=false,powered=false": {
+      "model": "lotr:block/orc_gate"
+    },
+    "facing=north,in_wall=true,open=false,powered=true": {
+      "model": "lotr:block/orc_gate"
+    },
+    "facing=north,in_wall=true,open=true,powered=false": {
+      "model": "lotr:block/orc_gate_open"
+    },
+    "facing=north,in_wall=true,open=true,powered=true": {
+      "model": "lotr:block/orc_gate_open"
+    },
+    "facing=south,in_wall=false,open=false,powered=false": {
+      "model": "lotr:block/orc_gate"
+    },
+    "facing=south,in_wall=false,open=false,powered=true": {
+      "model": "lotr:block/orc_gate"
+    },
+    "facing=south,in_wall=false,open=true,powered=false": {
+      "model": "lotr:block/orc_gate_open"
+    },
+    "facing=south,in_wall=false,open=true,powered=true": {
+      "model": "lotr:block/orc_gate_open"
+    },
+    "facing=south,in_wall=true,open=false,powered=false": {
+      "model": "lotr:block/orc_gate"
+    },
+    "facing=south,in_wall=true,open=false,powered=true": {
+      "model": "lotr:block/orc_gate"
+    },
+    "facing=south,in_wall=true,open=true,powered=false": {
+      "model": "lotr:block/orc_gate_open"
+    },
+    "facing=south,in_wall=true,open=true,powered=true": {
+      "model": "lotr:block/orc_gate_open"
+    },
+    "facing=west,in_wall=false,open=false,powered=false": {
+      "model": "lotr:block/orc_gate",
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=false,powered=true": {
+      "model": "lotr:block/orc_gate",
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=true,powered=false": {
+      "model": "lotr:block/orc_gate_open",
+      "y": 90
+    },
+    "facing=west,in_wall=false,open=true,powered=true": {
+      "model": "lotr:block/orc_gate_open",
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=false,powered=false": {
+      "model": "lotr:block/orc_gate",
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=false,powered=true": {
+      "model": "lotr:block/orc_gate",
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=true,powered=false": {
+      "model": "lotr:block/orc_gate_open",
+      "y": 90
+    },
+    "facing=west,in_wall=true,open=true,powered=true": {
+      "model": "lotr:block/orc_gate_open",
+      "y": 90
+    }
+  }
+}
