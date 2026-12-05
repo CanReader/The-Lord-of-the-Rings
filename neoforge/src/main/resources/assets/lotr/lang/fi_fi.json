@@ -5793,5 +5793,6 @@
   "entity.lotr.jungle_scorpion": "Viidakkoskorpioni",
   "entity.lotr.desert_scorpion": "Aavikkoskorpioni",
   "entity.lotr.termite": "Räjähtävä termiitti",
-  "entity.lotr.thrown_termite": "Räjähtävä termiitti"
+  "entity.lotr.thrown_termite": "Räjähtävä termiitti",
+  "entity.lotr.portal": "Sormuksen portaali"
 }

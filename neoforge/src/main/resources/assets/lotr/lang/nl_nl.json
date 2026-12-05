@@ -6866,5 +6866,6 @@
   "entity.lotr.jungle_scorpion": "Jungleschorpioen",
   "entity.lotr.desert_scorpion": "Woestijnschorpioen",
   "entity.lotr.termite": "Exploderende Termiet",
-  "entity.lotr.thrown_termite": "Exploderende Termiet"
+  "entity.lotr.thrown_termite": "Exploderende Termiet",
+  "entity.lotr.portal": "Ring Portaal"
 }

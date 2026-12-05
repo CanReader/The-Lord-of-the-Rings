@@ -8980,5 +8980,6 @@
   "entity.lotr.jungle_scorpion": "ジャングルのサソリ",
   "entity.lotr.desert_scorpion": "砂漠のサソリ",
   "entity.lotr.termite": "爆発シロアリ",
-  "entity.lotr.thrown_termite": "爆発シロアリ"
+  "entity.lotr.thrown_termite": "爆発シロアリ",
+  "entity.lotr.portal": "指輪のポータル"
 }

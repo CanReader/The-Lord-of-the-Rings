@@ -8982,5 +8982,6 @@
   "entity.lotr.jungle_scorpion": "Скорпион Джунглей",
   "entity.lotr.desert_scorpion": "Пустынный скорпион",
   "entity.lotr.termite": "Взрывающийся термит",
-  "entity.lotr.thrown_termite": "Взрывающийся термит"
+  "entity.lotr.thrown_termite": "Взрывающийся термит",
+  "entity.lotr.portal": "Кольцевой портал"
 }

@@ -9024,5 +9024,6 @@
   "entity.lotr.jungle_scorpion": "丛林蝎子",
   "entity.lotr.desert_scorpion": "沙漠蝎子",
   "entity.lotr.termite": "爆炸白蚁",
-  "entity.lotr.thrown_termite": "爆炸白蚁"
+  "entity.lotr.thrown_termite": "爆炸白蚁",
+  "entity.lotr.portal": "戒指传送门"
 }

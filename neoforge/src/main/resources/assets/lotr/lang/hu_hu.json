@@ -7528,5 +7528,6 @@
   "entity.lotr.jungle_scorpion": "Dzsungeli Skorpió",
   "entity.lotr.desert_scorpion": "Sivatagi Skorpió",
   "entity.lotr.termite": "Robbanó Termesz",
-  "entity.lotr.thrown_termite": "Robbanó Termesz"
+  "entity.lotr.thrown_termite": "Robbanó Termesz",
+  "entity.lotr.portal": "Gyűrű Portál"
 }

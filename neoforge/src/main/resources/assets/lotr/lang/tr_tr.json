@@ -8317,5 +8317,6 @@
   "entity.lotr.jungle_scorpion": "Orman Akrebi",
   "entity.lotr.desert_scorpion": "Çöl Akrebi",
   "entity.lotr.termite": "Patlayan Termit",
-  "entity.lotr.thrown_termite": "Patlayan Termit"
+  "entity.lotr.thrown_termite": "Patlayan Termit",
+  "entity.lotr.portal": "Yüzük Portalı"
 }

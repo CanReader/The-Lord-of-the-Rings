@@ -8174,5 +8174,6 @@
   "entity.lotr.jungle_scorpion": "Escorpión de la Jungla",
   "entity.lotr.desert_scorpion": "Escorpión del Desierto",
   "entity.lotr.termite": "Termita Explosiva",
-  "entity.lotr.thrown_termite": "Termita Explosiva"
+  "entity.lotr.thrown_termite": "Termita Explosiva",
+  "entity.lotr.portal": "Portal del Anillo"
 }

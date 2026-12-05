@@ -8548,5 +8548,6 @@
   "entity.lotr.jungle_scorpion": "Urwaldskorpion",
   "entity.lotr.desert_scorpion": "Wüstenskorpion",
   "entity.lotr.termite": "Termite",
-  "entity.lotr.thrown_termite": "Termite"
+  "entity.lotr.thrown_termite": "Termite",
+  "entity.lotr.portal": "Ring-Portal"
 }

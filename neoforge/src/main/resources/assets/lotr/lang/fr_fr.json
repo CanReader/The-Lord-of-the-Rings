@@ -8442,5 +8442,6 @@
   "entity.lotr.jungle_scorpion": "Scorpion de la jungle",
   "entity.lotr.desert_scorpion": "Scorpion du désert",
   "entity.lotr.termite": "Termite explosive",
-  "entity.lotr.thrown_termite": "Termite explosive"
+  "entity.lotr.thrown_termite": "Termite explosive",
+  "entity.lotr.portal": "Portail de l'Anneau"
 }

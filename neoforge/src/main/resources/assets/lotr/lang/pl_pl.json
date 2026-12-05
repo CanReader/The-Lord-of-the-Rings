@@ -8469,5 +8469,6 @@
   "entity.lotr.jungle_scorpion": "Tropikalny skorpion",
   "entity.lotr.desert_scorpion": "Pustynny skorpion",
   "entity.lotr.termite": "Eksplodujący termit",
-  "entity.lotr.thrown_termite": "Eksplodujący termit"
+  "entity.lotr.thrown_termite": "Eksplodujący termit",
+  "entity.lotr.portal": "Portal pierścienny"
 }
