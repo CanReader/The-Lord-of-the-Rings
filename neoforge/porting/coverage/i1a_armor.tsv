@@ -1,0 +1,166 @@
+old_field	meta	new_id	status	note
+helmetBronze	-	lotr:helmet_bronze	existing	LOTRArmory
+bodyBronze	-	lotr:body_bronze	existing	LOTRArmory
+legsBronze	-	lotr:legs_bronze	existing	LOTRArmory
+bootsBronze	-	lotr:boots_bronze	existing	LOTRArmory
+helmetGondor	-	lotr:helmet_gondor	existing	LOTRArmory; old distinct helmet/body texture + custom model not applied (LOTRArmory uses the set layer)
+bodyGondor	-	lotr:body_gondor	existing	LOTRArmory
+legsGondor	-	lotr:legs_gondor	existing	LOTRArmory
+bootsGondor	-	lotr:boots_gondor	existing	LOTRArmory
+helmetMithril	-	lotr:helmet_mithril	ported	crafted from lotr:mithril_mail; mithril-only protection enchantment (LOTREnchantmentProtectionMithril) not ported
+bodyMithril	-	lotr:body_mithril	ported	crafted from lotr:mithril_mail; mithril-only protection enchantment (LOTREnchantmentProtectionMithril) not ported
+legsMithril	-	lotr:legs_mithril	ported	crafted from lotr:mithril_mail; mithril-only protection enchantment (LOTREnchantmentProtectionMithril) not ported
+bootsMithril	-	lotr:boots_mithril	ported	crafted from lotr:mithril_mail; mithril-only protection enchantment (LOTREnchantmentProtectionMithril) not ported
+helmetElven	-	lotr:helmet_elven	existing	LOTRArmory; old distinct helmet/body texture + custom model not applied (LOTRArmory uses the set layer)
+bodyElven	-	lotr:body_elven	existing	LOTRArmory
+legsElven	-	lotr:legs_elven	existing	LOTRArmory
+bootsElven	-	lotr:boots_elven	existing	LOTRArmory
+helmetFur	-	lotr:helmet_fur	ported	old unlocalized name helmetWarg etc.; item textures *_warg
+bodyFur	-	lotr:body_fur	ported	old unlocalized name helmetWarg etc.; item textures *_warg
+legsFur	-	lotr:legs_fur	ported	old unlocalized name helmetWarg etc.; item textures *_warg
+bootsFur	-	lotr:boots_fur	ported	old unlocalized name helmetWarg etc.; item textures *_warg
+helmetDwarven	-	lotr:helmet_dwarven	existing	LOTRArmory
+bodyDwarven	-	lotr:body_dwarven	existing	LOTRArmory
+legsDwarven	-	lotr:legs_dwarven	existing	LOTRArmory
+bootsDwarven	-	lotr:boots_dwarven	existing	LOTRArmory
+helmetGalvorn	-	lotr:helmet_galvorn	existing	LOTRArmory
+bodyGalvorn	-	lotr:body_galvorn	existing	LOTRArmory
+legsGalvorn	-	lotr:legs_galvorn	existing	LOTRArmory
+bootsGalvorn	-	lotr:boots_galvorn	existing	LOTRArmory
+helmetGondorWinged	-	lotr:helmet_gondor_winged	ported	own equipment asset gondor_winged (gondor_wingedHelmet); custom LOTRModelWingedHelmet 3D model not ported; feather+helmet recipe is Gondor table
+helmetDunlending	-	lotr:helmet_dunlending	ported	
+bodyDunlending	-	lotr:body_dunlending	ported	
+legsDunlending	-	lotr:legs_dunlending	ported	
+bootsDunlending	-	lotr:boots_dunlending	ported	
+helmetMorgul	-	lotr:helmet_morgul	existing	LOTRArmory; old distinct helmet/body texture + custom model not applied (LOTRArmory uses the set layer)
+bodyMorgul	-	lotr:body_morgul	existing	LOTRArmory
+legsMorgul	-	lotr:legs_morgul	existing	LOTRArmory
+bootsMorgul	-	lotr:boots_morgul	existing	LOTRArmory
+helmetAngmar	-	lotr:helmet_angmar	ported	
+bodyAngmar	-	lotr:body_angmar	ported	
+legsAngmar	-	lotr:legs_angmar	ported	
+bootsAngmar	-	lotr:boots_angmar	ported	
+helmetNearHarad	-	lotr:helmet_near_harad	ported	
+bodyNearHarad	-	lotr:body_near_harad	ported	
+legsNearHarad	-	lotr:legs_near_harad	ported	
+bootsNearHarad	-	lotr:boots_near_harad	ported	
+helmetGemsbok	-	lotr:helmet_gemsbok	ported	custom LOTRModelGemsbokHelmet 3D model not ported (horns)
+bodyGemsbok	-	lotr:body_gemsbok	ported	
+legsGemsbok	-	lotr:legs_gemsbok	ported	
+bootsGemsbok	-	lotr:boots_gemsbok	ported	
+helmetHighElven	-	lotr:helmet_high_elven	existing	LOTRArmory
+bodyHighElven	-	lotr:body_high_elven	existing	LOTRArmory
+legsHighElven	-	lotr:legs_high_elven	existing	LOTRArmory
+bootsHighElven	-	lotr:boots_high_elven	existing	LOTRArmory
+helmetBlueDwarven	-	lotr:helmet_blue_dwarven	existing	LOTRArmory
+bodyBlueDwarven	-	lotr:body_blue_dwarven	existing	LOTRArmory
+legsBlueDwarven	-	lotr:legs_blue_dwarven	existing	LOTRArmory
+bootsBlueDwarven	-	lotr:boots_blue_dwarven	existing	LOTRArmory
+helmetDolGuldur	-	lotr:helmet_dol_guldur	ported	
+bodyDolGuldur	-	lotr:body_dol_guldur	ported	
+legsDolGuldur	-	lotr:legs_dol_guldur	ported	
+bootsDolGuldur	-	lotr:boots_dol_guldur	ported	
+helmetBlackUruk	-	lotr:helmet_black_uruk	existing	LOTRArmory
+bodyBlackUruk	-	lotr:body_black_uruk	existing	LOTRArmory
+legsBlackUruk	-	lotr:legs_black_uruk	existing	LOTRArmory
+bootsBlackUruk	-	lotr:boots_black_uruk	existing	LOTRArmory
+helmetHalfTroll	-	lotr:helmet_half_troll	ported	half-troll NPC texture path (mob/halfTroll) is NPC rendering, not ported
+bodyHalfTroll	-	lotr:body_half_troll	ported	half-troll NPC texture path (mob/halfTroll) is NPC rendering, not ported
+legsHalfTroll	-	lotr:legs_half_troll	ported	half-troll NPC texture path (mob/halfTroll) is NPC rendering, not ported
+bootsHalfTroll	-	lotr:boots_half_troll	ported	half-troll NPC texture path (mob/halfTroll) is NPC rendering, not ported
+helmetDwarvenSilver	-	lotr:helmet_dwarven_silver	ported	LOTRMaterial.DWARVEN + dwarven_silver texture; trim recipe is Dwarven table
+bodyDwarvenSilver	-	lotr:body_dwarven_silver	ported	LOTRMaterial.DWARVEN + dwarven_silver texture; trim recipe is Dwarven table
+legsDwarvenSilver	-	lotr:legs_dwarven_silver	ported	LOTRMaterial.DWARVEN + dwarven_silver texture; trim recipe is Dwarven table
+bootsDwarvenSilver	-	lotr:boots_dwarven_silver	ported	LOTRMaterial.DWARVEN + dwarven_silver texture; trim recipe is Dwarven table
+helmetDwarvenGold	-	lotr:helmet_dwarven_gold	ported	LOTRMaterial.DWARVEN + dwarven_gold texture; trim recipe is Dwarven table
+bodyDwarvenGold	-	lotr:body_dwarven_gold	ported	LOTRMaterial.DWARVEN + dwarven_gold texture; trim recipe is Dwarven table
+legsDwarvenGold	-	lotr:legs_dwarven_gold	ported	LOTRMaterial.DWARVEN + dwarven_gold texture; trim recipe is Dwarven table
+bootsDwarvenGold	-	lotr:boots_dwarven_gold	ported	LOTRMaterial.DWARVEN + dwarven_gold texture; trim recipe is Dwarven table
+helmetDwarvenMithril	-	lotr:helmet_dwarven_mithril	ported	LOTRMaterial.DWARVEN + dwarven_mithril texture; trim recipe is Dwarven table
+bodyDwarvenMithril	-	lotr:body_dwarven_mithril	ported	LOTRMaterial.DWARVEN + dwarven_mithril texture; trim recipe is Dwarven table
+legsDwarvenMithril	-	lotr:legs_dwarven_mithril	ported	LOTRMaterial.DWARVEN + dwarven_mithril texture; trim recipe is Dwarven table
+bootsDwarvenMithril	-	lotr:boots_dwarven_mithril	ported	LOTRMaterial.DWARVEN + dwarven_mithril texture; trim recipe is Dwarven table
+helmetDolAmroth	-	lotr:helmet_dol_amroth	existing	LOTRArmory; old distinct helmet/body texture + custom model not applied (LOTRArmory uses the set layer)
+bodyDolAmroth	-	lotr:body_dol_amroth	existing	LOTRArmory; old distinct helmet/body texture + custom model not applied (LOTRArmory uses the set layer)
+legsDolAmroth	-	lotr:legs_dol_amroth	existing	LOTRArmory
+bootsDolAmroth	-	lotr:boots_dol_amroth	existing	LOTRArmory
+helmetMoredain	-	lotr:helmet_moredain	ported	
+bodyMoredain	-	lotr:body_moredain	ported	
+legsMoredain	-	lotr:legs_moredain	ported	
+bootsMoredain	-	lotr:boots_moredain	ported	
+helmetMoredainLion	-	lotr:helmet_moredain_lion	ported	own equipment asset moredain_lion_helmet; custom LOTRModelMoredainLionHelmet 3D model not ported
+bodyMoredainLion	-	lotr:body_moredain_lion	ported	
+legsMoredainLion	-	lotr:legs_moredain_lion	ported	
+bootsMoredainLion	-	lotr:boots_moredain_lion	ported	
+helmetHaradRobes	-	lotr:helmet_harad_robes	placeholder	Harad Turban: dyeable (dyed_color + dyeable equipment layer); custom turban model and ornament NBT (LOTRRecipeHaradTurbanOrnament) not ported; dye recipe is Near Harad table
+bodyHaradRobes	-	lotr:body_harad_robes	ported	cosmetic (undamageable, 0 armor): dyeable via dyed_color + dyeable equipment layer, white undyed; dye recipe (LOTRRecipeHaradRobesDye) is Near Harad table
+legsHaradRobes	-	lotr:legs_harad_robes	ported	cosmetic (undamageable, 0 armor): dyeable via dyed_color + dyeable equipment layer, white undyed; dye recipe (LOTRRecipeHaradRobesDye) is Near Harad table
+bootsHaradRobes	-	lotr:boots_harad_robes	ported	cosmetic (undamageable, 0 armor): dyeable via dyed_color + dyeable equipment layer, white undyed; dye recipe (LOTRRecipeHaradRobesDye) is Near Harad table
+helmetBone	-	lotr:helmet_bone	ported	repairs with any bone (old LOTR anvil bone ore dict)
+bodyBone	-	lotr:body_bone	ported	repairs with any bone (old LOTR anvil bone ore dict)
+legsBone	-	lotr:legs_bone	ported	repairs with any bone (old LOTR anvil bone ore dict)
+bootsBone	-	lotr:boots_bone	ported	repairs with any bone (old LOTR anvil bone ore dict)
+helmetGondolin	-	lotr:helmet_gondolin	ported	own equipment asset gondolin_helmet; custom LOTRModelGondolinHelmet 3D model not ported
+bodyGondolin	-	lotr:body_gondolin	ported	
+legsGondolin	-	lotr:legs_gondolin	ported	
+bootsGondolin	-	lotr:boots_gondolin	ported	
+helmetHithlain	-	lotr:helmet_hithlain	placeholder	full-set cloak (mobs >8 blocks away drop target, LOTREventHandler) not ported; armor stats only
+bodyHithlain	-	lotr:body_hithlain	placeholder	full-set cloak (mobs >8 blocks away drop target, LOTREventHandler) not ported; armor stats only
+legsHithlain	-	lotr:legs_hithlain	placeholder	full-set cloak (mobs >8 blocks away drop target, LOTREventHandler) not ported; armor stats only
+bootsHithlain	-	lotr:boots_hithlain	placeholder	full-set cloak (mobs >8 blocks away drop target, LOTREventHandler) not ported; armor stats only
+helmetGundabadUruk	-	lotr:helmet_gundabad_uruk	ported	own equipment asset gundabad_uruk_helmet; custom LOTRModelGundabadUrukHelmet 3D model not ported
+bodyGundabadUruk	-	lotr:body_gundabad_uruk	ported	
+legsGundabadUruk	-	lotr:legs_gundabad_uruk	ported	
+bootsGundabadUruk	-	lotr:boots_gundabad_uruk	ported	
+helmetDale	-	lotr:helmet_dale	ported	
+bodyDale	-	lotr:body_dale	ported	
+legsDale	-	lotr:legs_dale	ported	
+bootsDale	-	lotr:boots_dale	ported	
+helmetDorwinion	-	lotr:helmet_dorwinion	ported	
+bodyDorwinion	-	lotr:body_dorwinion	ported	
+legsDorwinion	-	lotr:legs_dorwinion	ported	
+bootsDorwinion	-	lotr:boots_dorwinion	ported	
+helmetDorwinionElf	-	lotr:helmet_dorwinion_elf	ported	own equipment asset dorwinion_elf_helmet; custom LOTRModelDorwinionElfHelmet 3D model not ported
+bodyDorwinionElf	-	lotr:body_dorwinion_elf	ported	
+legsDorwinionElf	-	lotr:legs_dorwinion_elf	ported	
+bootsDorwinionElf	-	lotr:boots_dorwinion_elf	ported	
+helmetLossarnach	-	lotr:helmet_lossarnach	ported	
+bodyLossarnach	-	lotr:body_lossarnach	ported	
+legsLossarnach	-	lotr:legs_lossarnach	ported	
+bootsLossarnach	-	lotr:boots_lossarnach	ported	
+helmetBlackroot	-	lotr:helmet_blackroot	ported	
+bodyBlackroot	-	lotr:body_blackroot	ported	
+legsBlackroot	-	lotr:legs_blackroot	ported	
+bootsBlackroot	-	lotr:boots_blackroot	ported	
+bodyDolAmrothGambeson	-	lotr:body_dol_amroth_gambeson	ported	LOTRMaterial.GAMBESON (gambeson_dolAmroth texture)
+legsDolAmrothGambeson	-	lotr:legs_dol_amroth_gambeson	ported	LOTRMaterial.GAMBESON (gambeson_dolAmrothLegs texture)
+bodyGondorGambeson	-	lotr:body_gondor_gambeson	ported	LOTRMaterial.GAMBESON (gambeson_gondor texture)
+bodyLebenninGambeson	-	lotr:body_lebennin_gambeson	ported	LOTRMaterial.GAMBESON (gambeson_lebennin texture)
+helmetLamedon	-	lotr:helmet_lamedon	ported	
+bodyLamedon	-	lotr:body_lamedon	ported	
+legsLamedon	-	lotr:legs_lamedon	ported	
+bootsLamedon	-	lotr:boots_lamedon	ported	
+bodyLamedonJacket	-	lotr:body_lamedon_jacket	ported	LOTRMaterial.JACKET (jacket_lamedon texture), repairs with leather
+bodyDaleGambeson	-	lotr:body_dale_gambeson	ported	LOTRMaterial.GAMBESON (gambeson_dale texture)
+helmetArnor	-	lotr:helmet_arnor	ported	own equipment asset arnor_helmet; custom LOTRModelArnorHelmet 3D model not ported
+bodyArnor	-	lotr:body_arnor	ported	
+legsArnor	-	lotr:legs_arnor	ported	
+bootsArnor	-	lotr:boots_arnor	ported	
+bodyKaftan	-	lotr:body_kaftan	ported	cosmetic (undamageable, 0 armor): dyeable via dyed_color, dyeable layer + undyed overlay like leather; dye recipe is Rhun table
+legsKaftan	-	lotr:legs_kaftan	ported	cosmetic (undamageable, 0 armor): dyeable via dyed_color, dyeable layer + undyed overlay like leather; dye recipe is Rhun table
+helmetGulfHarad	-	lotr:helmet_gulf_harad	ported	
+bodyGulfHarad	-	lotr:body_gulf_harad	ported	own equipment asset gulf_harad_body; custom LOTRModelGulfChestplate 3D model not ported
+legsGulfHarad	-	lotr:legs_gulf_harad	ported	
+bootsGulfHarad	-	lotr:boots_gulf_harad	ported	
+helmetCorsair	-	lotr:helmet_corsair	ported	
+bodyCorsair	-	lotr:body_corsair	ported	
+legsCorsair	-	lotr:legs_corsair	ported	
+bootsCorsair	-	lotr:boots_corsair	ported	
+helmetHarnedor	-	lotr:helmet_harnedor	ported	own equipment asset harnedor_helmet; custom LOTRModelHarnedorHelmet 3D model not ported
+bodyHarnedor	-	lotr:body_harnedor	ported	own equipment asset harnedor_body; custom LOTRModelHarnedorChestplate 3D model not ported
+legsHarnedor	-	lotr:legs_harnedor	ported	
+bootsHarnedor	-	lotr:boots_harnedor	ported	
+helmetBlackNumenorean	-	lotr:helmet_black_numenorean	ported	own equipment asset black_numenorean_helmet; custom LOTRModelBlackNumenoreanHelmet 3D model not ported
+bodyBlackNumenorean	-	lotr:body_black_numenorean	ported	
+legsBlackNumenorean	-	lotr:legs_black_numenorean	ported	
+bootsBlackNumenorean	-	lotr:boots_black_numenorean	ported	
