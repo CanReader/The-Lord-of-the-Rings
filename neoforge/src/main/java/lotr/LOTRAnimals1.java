@@ -96,7 +96,7 @@ import org.jspecify.annotations.Nullable;
  * Land mammals of the 1.7.10 mod (lotr.common.entity.animal): entity types, attributes, AI, sounds, spawn eggs and
  * spawn placement rules. Every LOTREntityHorse subclass becomes an AbstractHorse so it can be tamed, saddled and ridden.
  * Renderers and models: {@link LOTRAnimals1Client}. Drops: data/lotr/loot_table/entities/*.json.
- * shortcut: no biome spawns yet (only placement rules), add the old per-biome spawn lists when the biome spawn port lands.
+ * The per-biome spawn lists are the natural_mob_spawns attribute of data/lotr/worldgen/biome/*.json.
  */
 @Mod(LOTR.MODID)
 public class LOTRAnimals1 {
@@ -219,7 +219,8 @@ public class LOTRAnimals1 {
             e.register(animal, SpawnPlacementTypes.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, Animal::checkAnimalSpawnRules,
                     RegisterSpawnPlacementsEvent.Operation.REPLACE);
         }
-        // shortcut: bears also needed >= 1 tree per chunk in the biome variant, and rabbits no LOTR farmhand within 16 blocks; add with the biomes/NPCs
+        // shortcut: bears also needed >= 1 tree per chunk in the biome variant (42 of their 61 biomes have 0 trees without the forest
+        // variants, which the dimension lacks), and rabbits no LOTR farmhand within 16 blocks; add with the biome variants/NPCs
         e.register(DIK_DIK.get(), SpawnPlacementTypes.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, LOTRAnimals1::plantsNearby,
                 RegisterSpawnPlacementsEvent.Operation.REPLACE);
         e.register(RABBIT.get(), SpawnPlacementTypes.ON_GROUND, Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, LOTRAnimals1::plantsNearby,

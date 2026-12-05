@@ -12,6 +12,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
 import net.minecraft.network.syncher.SynchedEntityData;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
@@ -73,6 +74,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.ServerLevelAccessor;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.AbstractSkullBlock;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.CropBlock;
@@ -96,6 +98,7 @@ import org.jspecify.annotations.Nullable;
  */
 public final class LOTRAnimals2Entities {
     static final TagKey<Item> MAGPIE_VALUABLES = TagKey.create(Registries.ITEM, LOTRAnimals2.id("magpie_valuables"));
+    static final ResourceKey<Biome> FAR_HARAD_SWAMP = ResourceKey.create(Registries.BIOME, LOTRAnimals2.id("far_harad_swamp"));
 
     private LOTRAnimals2Entities() {
     }
@@ -132,10 +135,11 @@ public final class LOTRAnimals2Entities {
         return false;
     }
 
-    // shortcut: the old "block below == biome.topBlock" is approximated by dirt/grass or sand, upgrade once the LOTR biomes (and their top blocks) exist
+    // shortcut: the old "block below == biome.topBlock" is approximated by grass/dirt or sand (26.3 #dirt has no grass_block); exact per
+    // biome once the Middle-earth surface top blocks are exposed to code
     static boolean onTopBlock(LevelAccessor level, BlockPos pos) {
         BlockState below = level.getBlockState(pos.below());
-        return below.is(BlockTags.DIRT) || below.is(BlockTags.SAND);
+        return below.is(BlockTags.GRASS_BLOCKS) || below.is(BlockTags.DIRT) || below.is(BlockTags.SAND);
     }
 
     static final Predicate<BlockState> LEAVES = s -> s.is(BlockTags.LEAVES);
@@ -1482,8 +1486,9 @@ public final class LOTRAnimals2Entities {
 
         static boolean checkCrocodileSpawnRules(EntityType<Crocodile> type, ServerLevelAccessor level, EntitySpawnReason reason, BlockPos pos,
                 RandomSource random) {
-            // shortcut: in the Far Harad swamp the old crocodile ignored the light level, add once the LOTR biomes exist
-            if (!Monster.checkMonsterSpawnRules(type, level, reason, pos, random)
+            // old isValidLightLevel: any light in the Far Harad swamp
+            boolean anyLight = level.getBiome(pos).is(FAR_HARAD_SWAMP);
+            if (!(anyLight ? Monster.checkAnyLightMonsterSpawnRules(type, level, reason, pos, random) : Monster.checkMonsterSpawnRules(type, level, reason, pos, random))
                     || level.getEntitiesOfClass(Crocodile.class, type.getSpawnAABB(pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5).inflate(24.0, 12.0, 24.0)).size() > 3) {
                 return false;
             }
