@@ -1,0 +1,172 @@
+old_field	meta	new_id	status	note
+fence	0	lotr:shire_pine_fence	ported	vanilla FenceBlock
+fenceGateShirePine	-	lotr:shire_pine_fence_gate	ported	vanilla FenceGateBlock
+doorShirePine	-	lotr:shire_pine_door	ported	vanilla DoorBlock
+trapdoorShirePine	-	lotr:shire_pine_trapdoor	ported	vanilla TrapDoorBlock
+fence	1	lotr:mallorn_fence	ported	vanilla FenceBlock; mallorn recipe needs elven crafting table (skipped)
+fenceGateMallorn	-	lotr:mallorn_fence_gate	ported	vanilla FenceGateBlock; mallorn recipe needs elven crafting table (skipped)
+doorMallorn	-	lotr:mallorn_door	ported	vanilla DoorBlock; mallorn recipe needs elven crafting table (skipped)
+trapdoorMallorn	-	lotr:mallorn_trapdoor	ported	vanilla TrapDoorBlock; mallorn recipe needs elven crafting table (skipped)
+fence	2	lotr:mirk_oak_fence	ported	vanilla FenceBlock
+fenceGateMirkOak	-	lotr:mirk_oak_fence_gate	ported	vanilla FenceGateBlock
+doorMirkOak	-	lotr:mirk_oak_door	ported	vanilla DoorBlock
+trapdoorMirkOak	-	lotr:mirk_oak_trapdoor	ported	vanilla TrapDoorBlock
+fence	3	lotr:charred_fence	ported	vanilla FenceBlock
+fenceGateCharred	-	lotr:charred_fence_gate	ported	vanilla FenceGateBlock
+doorCharred	-	lotr:charred_door	ported	vanilla DoorBlock
+trapdoorCharred	-	lotr:charred_trapdoor	ported	vanilla TrapDoorBlock
+fence	4	lotr:apple_fence	ported	vanilla FenceBlock
+fenceGateApple	-	lotr:apple_fence_gate	ported	vanilla FenceGateBlock
+doorApple	-	lotr:apple_door	ported	vanilla DoorBlock
+trapdoorApple	-	lotr:apple_trapdoor	ported	vanilla TrapDoorBlock
+fence	5	lotr:pear_fence	ported	vanilla FenceBlock
+fenceGatePear	-	lotr:pear_fence_gate	ported	vanilla FenceGateBlock
+doorPear	-	lotr:pear_door	ported	vanilla DoorBlock
+trapdoorPear	-	lotr:pear_trapdoor	ported	vanilla TrapDoorBlock
+fence	6	lotr:cherry_fence	ported	vanilla FenceBlock
+fenceGateCherry	-	lotr:cherry_fence_gate	ported	vanilla FenceGateBlock
+doorCherry	-	lotr:cherry_door	ported	vanilla DoorBlock
+trapdoorCherry	-	lotr:cherry_trapdoor	ported	vanilla TrapDoorBlock
+fence	7	lotr:mango_fence	ported	vanilla FenceBlock
+fenceGateMango	-	lotr:mango_fence_gate	ported	vanilla FenceGateBlock
+doorMango	-	lotr:mango_door	ported	vanilla DoorBlock
+trapdoorMango	-	lotr:mango_trapdoor	ported	vanilla TrapDoorBlock
+fence	8	lotr:lebethron_fence	ported	vanilla FenceBlock
+fenceGateLebethron	-	lotr:lebethron_fence_gate	ported	vanilla FenceGateBlock
+doorLebethron	-	lotr:lebethron_door	ported	vanilla DoorBlock
+trapdoorLebethron	-	lotr:lebethron_trapdoor	ported	vanilla TrapDoorBlock
+fence	9	lotr:beech_fence	ported	vanilla FenceBlock
+fenceGateBeech	-	lotr:beech_fence_gate	ported	vanilla FenceGateBlock
+doorBeech	-	lotr:beech_door	ported	vanilla DoorBlock
+trapdoorBeech	-	lotr:beech_trapdoor	ported	vanilla TrapDoorBlock
+fence	10	lotr:holly_fence	ported	vanilla FenceBlock
+fenceGateHolly	-	lotr:holly_fence_gate	ported	vanilla FenceGateBlock
+doorHolly	-	lotr:holly_door	ported	vanilla DoorBlock
+trapdoorHolly	-	lotr:holly_trapdoor	ported	vanilla TrapDoorBlock
+fence	11	lotr:banana_fence	ported	vanilla FenceBlock
+fenceGateBanana	-	lotr:banana_fence_gate	ported	vanilla FenceGateBlock
+doorBanana	-	lotr:banana_door	ported	vanilla DoorBlock
+trapdoorBanana	-	lotr:banana_trapdoor	ported	vanilla TrapDoorBlock
+fence	12	lotr:maple_fence	ported	vanilla FenceBlock
+fenceGateMaple	-	lotr:maple_fence_gate	ported	vanilla FenceGateBlock
+doorMaple	-	lotr:maple_door	ported	vanilla DoorBlock
+trapdoorMaple	-	lotr:maple_trapdoor	ported	vanilla TrapDoorBlock
+fence	13	lotr:larch_fence	ported	vanilla FenceBlock
+fenceGateLarch	-	lotr:larch_fence_gate	ported	vanilla FenceGateBlock
+doorLarch	-	lotr:larch_door	ported	vanilla DoorBlock
+trapdoorLarch	-	lotr:larch_trapdoor	ported	vanilla TrapDoorBlock
+fence	14	lotr:date_palm_fence	ported	vanilla FenceBlock
+fenceGateDatePalm	-	lotr:date_palm_fence_gate	ported	vanilla FenceGateBlock
+doorDatePalm	-	lotr:date_palm_door	ported	vanilla DoorBlock
+trapdoorDatePalm	-	lotr:date_palm_trapdoor	ported	vanilla TrapDoorBlock
+fence	15	lotr:mangrove_fence	ported	vanilla FenceBlock
+fenceGateMangrove	-	lotr:mangrove_fence_gate	ported	vanilla FenceGateBlock
+doorMangrove	-	lotr:mangrove_door	ported	vanilla DoorBlock
+trapdoorMangrove	-	lotr:mangrove_trapdoor	ported	vanilla TrapDoorBlock
+fence2	0	lotr:chestnut_fence	ported	vanilla FenceBlock
+fenceGateChestnut	-	lotr:chestnut_fence_gate	ported	vanilla FenceGateBlock
+doorChestnut	-	lotr:chestnut_door	ported	vanilla DoorBlock
+trapdoorChestnut	-	lotr:chestnut_trapdoor	ported	vanilla TrapDoorBlock
+fence2	1	lotr:baobab_fence	ported	vanilla FenceBlock
+fenceGateBaobab	-	lotr:baobab_fence_gate	ported	vanilla FenceGateBlock
+doorBaobab	-	lotr:baobab_door	ported	vanilla DoorBlock
+trapdoorBaobab	-	lotr:baobab_trapdoor	ported	vanilla TrapDoorBlock
+fence2	2	lotr:cedar_fence	ported	vanilla FenceBlock
+fenceGateCedar	-	lotr:cedar_fence_gate	ported	vanilla FenceGateBlock
+doorCedar	-	lotr:cedar_door	ported	vanilla DoorBlock
+trapdoorCedar	-	lotr:cedar_trapdoor	ported	vanilla TrapDoorBlock
+fence2	3	lotr:fir_fence	ported	vanilla FenceBlock
+fenceGateFir	-	lotr:fir_fence_gate	ported	vanilla FenceGateBlock
+doorFir	-	lotr:fir_door	ported	vanilla DoorBlock
+trapdoorFir	-	lotr:fir_trapdoor	ported	vanilla TrapDoorBlock
+fence2	4	lotr:pine_fence	ported	vanilla FenceBlock
+fenceGatePine	-	lotr:pine_fence_gate	ported	vanilla FenceGateBlock
+doorPine	-	lotr:pine_door	ported	vanilla DoorBlock
+trapdoorPine	-	lotr:pine_trapdoor	ported	vanilla TrapDoorBlock
+fence2	5	lotr:lemon_fence	ported	vanilla FenceBlock
+fenceGateLemon	-	lotr:lemon_fence_gate	ported	vanilla FenceGateBlock
+doorLemon	-	lotr:lemon_door	ported	vanilla DoorBlock
+trapdoorLemon	-	lotr:lemon_trapdoor	ported	vanilla TrapDoorBlock
+fence2	6	lotr:orange_fence	ported	vanilla FenceBlock
+fenceGateOrange	-	lotr:orange_fence_gate	ported	vanilla FenceGateBlock
+doorOrange	-	lotr:orange_door	ported	vanilla DoorBlock
+trapdoorOrange	-	lotr:orange_trapdoor	ported	vanilla TrapDoorBlock
+fence2	7	lotr:lime_fence	ported	vanilla FenceBlock
+fenceGateLime	-	lotr:lime_fence_gate	ported	vanilla FenceGateBlock
+doorLime	-	lotr:lime_door	ported	vanilla DoorBlock
+trapdoorLime	-	lotr:lime_trapdoor	ported	vanilla TrapDoorBlock
+fence2	8	lotr:mahogany_fence	ported	vanilla FenceBlock
+fenceGateMahogany	-	lotr:mahogany_fence_gate	ported	vanilla FenceGateBlock
+doorMahogany	-	lotr:mahogany_door	ported	vanilla DoorBlock
+trapdoorMahogany	-	lotr:mahogany_trapdoor	ported	vanilla TrapDoorBlock
+fence2	9	lotr:willow_fence	ported	vanilla FenceBlock
+fenceGateWillow	-	lotr:willow_fence_gate	ported	vanilla FenceGateBlock
+doorWillow	-	lotr:willow_door	ported	vanilla DoorBlock
+trapdoorWillow	-	lotr:willow_trapdoor	ported	vanilla TrapDoorBlock
+fence2	10	lotr:cypress_fence	ported	vanilla FenceBlock
+fenceGateCypress	-	lotr:cypress_fence_gate	ported	vanilla FenceGateBlock
+doorCypress	-	lotr:cypress_door	ported	vanilla DoorBlock
+trapdoorCypress	-	lotr:cypress_trapdoor	ported	vanilla TrapDoorBlock
+fence2	11	lotr:olive_fence	ported	vanilla FenceBlock
+fenceGateOlive	-	lotr:olive_fence_gate	ported	vanilla FenceGateBlock
+doorOlive	-	lotr:olive_door	ported	vanilla DoorBlock
+trapdoorOlive	-	lotr:olive_trapdoor	ported	vanilla TrapDoorBlock
+fence2	12	lotr:aspen_fence	ported	vanilla FenceBlock
+fenceGateAspen	-	lotr:aspen_fence_gate	ported	vanilla FenceGateBlock
+doorAspen	-	lotr:aspen_door	ported	vanilla DoorBlock
+trapdoorAspen	-	lotr:aspen_trapdoor	ported	vanilla TrapDoorBlock
+fence2	13	lotr:green_oak_fence	ported	vanilla FenceBlock
+fenceGateGreenOak	-	lotr:green_oak_fence_gate	ported	vanilla FenceGateBlock
+doorGreenOak	-	lotr:green_oak_door	ported	vanilla DoorBlock
+trapdoorGreenOak	-	lotr:green_oak_trapdoor	ported	vanilla TrapDoorBlock
+fence2	14	lotr:lairelosse_fence	ported	vanilla FenceBlock
+fenceGateLairelosse	-	lotr:lairelosse_fence_gate	ported	vanilla FenceGateBlock
+doorLairelosse	-	lotr:lairelosse_door	ported	vanilla DoorBlock
+trapdoorLairelosse	-	lotr:lairelosse_trapdoor	ported	vanilla TrapDoorBlock
+fence2	15	lotr:almond_fence	ported	vanilla FenceBlock
+fenceGateAlmond	-	lotr:almond_fence_gate	ported	vanilla FenceGateBlock
+doorAlmond	-	lotr:almond_door	ported	vanilla DoorBlock
+trapdoorAlmond	-	lotr:almond_trapdoor	ported	vanilla TrapDoorBlock
+fenceRotten	0	lotr:rotten_fence	ported	vanilla FenceBlock; recipe uses lotr:rotten_planks (not yet registered, owned by b4_wood)
+fenceGateRotten	-	lotr:rotten_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:rotten_planks (not yet registered, owned by b4_wood)
+doorRotten	-	lotr:rotten_door	ported	vanilla DoorBlock; recipe uses lotr:rotten_planks (not yet registered, owned by b4_wood)
+trapdoorRotten	-	lotr:rotten_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:rotten_planks (not yet registered, owned by b4_wood)
+fence3	0	lotr:plum_fence	ported	vanilla FenceBlock; recipe uses lotr:plum_planks (not yet registered, owned by b4_wood)
+fenceGatePlum	-	lotr:plum_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:plum_planks (not yet registered, owned by b4_wood)
+doorPlum	-	lotr:plum_door	ported	vanilla DoorBlock; recipe uses lotr:plum_planks (not yet registered, owned by b4_wood)
+trapdoorPlum	-	lotr:plum_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:plum_planks (not yet registered, owned by b4_wood)
+fence3	1	lotr:redwood_fence	ported	vanilla FenceBlock; recipe uses lotr:redwood_planks (not yet registered, owned by b4_wood)
+fenceGateRedwood	-	lotr:redwood_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:redwood_planks (not yet registered, owned by b4_wood)
+doorRedwood	-	lotr:redwood_door	ported	vanilla DoorBlock; recipe uses lotr:redwood_planks (not yet registered, owned by b4_wood)
+trapdoorRedwood	-	lotr:redwood_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:redwood_planks (not yet registered, owned by b4_wood)
+fence3	2	lotr:pomegranate_fence	ported	vanilla FenceBlock; recipe uses lotr:pomegranate_planks (not yet registered, owned by b4_wood)
+fenceGatePomegranate	-	lotr:pomegranate_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:pomegranate_planks (not yet registered, owned by b4_wood)
+doorPomegranate	-	lotr:pomegranate_door	ported	vanilla DoorBlock; recipe uses lotr:pomegranate_planks (not yet registered, owned by b4_wood)
+trapdoorPomegranate	-	lotr:pomegranate_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:pomegranate_planks (not yet registered, owned by b4_wood)
+fence3	3	lotr:palm_fence	ported	vanilla FenceBlock; recipe uses lotr:palm_planks (not yet registered, owned by b4_wood)
+fenceGatePalm	-	lotr:palm_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:palm_planks (not yet registered, owned by b4_wood)
+doorPalm	-	lotr:palm_door	ported	vanilla DoorBlock; recipe uses lotr:palm_planks (not yet registered, owned by b4_wood)
+trapdoorPalm	-	lotr:palm_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:palm_planks (not yet registered, owned by b4_wood)
+fence3	4	lotr:dragonblood_fence	ported	vanilla FenceBlock; recipe uses lotr:dragonblood_planks (not yet registered, owned by b4_wood)
+fenceGateDragon	-	lotr:dragonblood_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:dragonblood_planks (not yet registered, owned by b4_wood)
+doorDragon	-	lotr:dragonblood_door	ported	vanilla DoorBlock; recipe uses lotr:dragonblood_planks (not yet registered, owned by b4_wood)
+trapdoorDragon	-	lotr:dragonblood_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:dragonblood_planks (not yet registered, owned by b4_wood)
+fence3	5	lotr:kanuka_fence	ported	vanilla FenceBlock; recipe uses lotr:kanuka_planks (not yet registered, owned by b4_wood)
+fenceGateKanuka	-	lotr:kanuka_fence_gate	ported	vanilla FenceGateBlock; recipe uses lotr:kanuka_planks (not yet registered, owned by b4_wood)
+doorKanuka	-	lotr:kanuka_door	ported	vanilla DoorBlock; recipe uses lotr:kanuka_planks (not yet registered, owned by b4_wood)
+trapdoorKanuka	-	lotr:kanuka_trapdoor	ported	vanilla TrapDoorBlock; recipe uses lotr:kanuka_planks (not yet registered, owned by b4_wood)
+fenceGateSpruce	-	minecraft:spruce_fence_gate	vanilla	1.7.10 lacked spruce fence gates; modern vanilla has them
+doorSpruce	-	minecraft:spruce_door	vanilla	1.7.10 lacked spruce doors; modern vanilla has them
+trapdoorSpruce	-	minecraft:spruce_trapdoor	vanilla	1.7.10 lacked spruce trapdoors; modern vanilla has them
+fenceGateBirch	-	minecraft:birch_fence_gate	vanilla	1.7.10 lacked birch fence gates; modern vanilla has them
+doorBirch	-	minecraft:birch_door	vanilla	1.7.10 lacked birch doors; modern vanilla has them
+trapdoorBirch	-	minecraft:birch_trapdoor	vanilla	1.7.10 lacked birch trapdoors; modern vanilla has them
+fenceGateJungle	-	minecraft:jungle_fence_gate	vanilla	1.7.10 lacked jungle fence gates; modern vanilla has them
+doorJungle	-	minecraft:jungle_door	vanilla	1.7.10 lacked jungle doors; modern vanilla has them
+trapdoorJungle	-	minecraft:jungle_trapdoor	vanilla	1.7.10 lacked jungle trapdoors; modern vanilla has them
+fenceGateAcacia	-	minecraft:acacia_fence_gate	vanilla	1.7.10 lacked acacia fence gates; modern vanilla has them
+doorAcacia	-	minecraft:acacia_door	vanilla	1.7.10 lacked acacia doors; modern vanilla has them
+trapdoorAcacia	-	minecraft:acacia_trapdoor	vanilla	1.7.10 lacked acacia trapdoors; modern vanilla has them
+fenceGateDarkOak	-	minecraft:dark_oak_fence_gate	vanilla	1.7.10 lacked dark_oak fence gates; modern vanilla has them
+doorDarkOak	-	minecraft:dark_oak_door	vanilla	1.7.10 lacked dark_oak doors; modern vanilla has them
+trapdoorDarkOak	-	minecraft:dark_oak_trapdoor	vanilla	1.7.10 lacked dark_oak trapdoors; modern vanilla has them
