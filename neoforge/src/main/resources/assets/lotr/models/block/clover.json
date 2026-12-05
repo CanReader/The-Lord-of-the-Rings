@@ -1,0 +1,232 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "lotr:block/clover_petal",
+    "stem": "lotr:block/clover_stem",
+    "petal": "lotr:block/clover_petal"
+  },
+  "elements": [
+    {
+      "from": [
+        4.4,
+        0,
+        8
+      ],
+      "to": [
+        11.6,
+        8,
+        8
+      ],
+      "shade_direction_override": "up",
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45,
+        "rescale": true
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#stem",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#stem",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        0,
+        4.4
+      ],
+      "to": [
+        8,
+        8,
+        11.6
+      ],
+      "shade_direction_override": "up",
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45,
+        "rescale": true
+      },
+      "faces": {
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#stem",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#stem",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4.0,
+        4
+      ],
+      "to": [
+        12,
+        4.0,
+        12
+      ],
+      "shade_direction_override": "up",
+      "rotation": {
+        "origin": [
+          8,
+          4.0,
+          8
+        ],
+        "axis": "y",
+        "angle": 0.0
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#petal",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#petal",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4.04,
+        4
+      ],
+      "to": [
+        12,
+        4.04,
+        12
+      ],
+      "shade_direction_override": "up",
+      "rotation": {
+        "origin": [
+          8,
+          4.04,
+          8
+        ],
+        "axis": "y",
+        "angle": 120.0
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#petal",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#petal",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4.08,
+        4
+      ],
+      "to": [
+        12,
+        4.08,
+        12
+      ],
+      "shade_direction_override": "up",
+      "rotation": {
+        "origin": [
+          8,
+          4.08,
+          8
+        ],
+        "axis": "y",
+        "angle": 240.0
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#petal",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#petal",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

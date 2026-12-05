@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "lotr:block/mud_grass_top",
+    "side": "lotr:block/mud_grass_side",
+    "bottom": "lotr:block/mud"
+  }
+}

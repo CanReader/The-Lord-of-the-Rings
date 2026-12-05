@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "lotr:block/banana"
+    },
+    "facing=east": {
+      "model": "lotr:block/banana",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "lotr:block/banana",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lotr:block/banana",
+      "y": 270
+    }
+  }
+}
