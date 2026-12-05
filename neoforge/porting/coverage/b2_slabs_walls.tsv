@@ -1,0 +1,494 @@
+old_field	meta	new_id	status	note
+woodSlabSingle	0	lotr:shire_pine_slab	existing	Shire Pine Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble	0	lotr:shire_pine_slab	merged	double slab -> type=double state of shire_pine_slab
+woodSlabSingle	1	lotr:mallorn_slab	existing	Mallorn Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble	1	lotr:mallorn_slab	merged	double slab -> type=double state of mallorn_slab
+woodSlabSingle	2	lotr:mirk_oak_slab	existing	Mirk-oak Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble	2	lotr:mirk_oak_slab	merged	double slab -> type=double state of mirk_oak_slab
+woodSlabSingle	3	lotr:charred_slab	existing	Charred Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble	3	lotr:charred_slab	merged	double slab -> type=double state of charred_slab
+woodSlabSingle	4	lotr:apple_slab	existing	Apple Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble	4	lotr:apple_slab	merged	double slab -> type=double state of apple_slab
+woodSlabSingle	5	lotr:pear_slab	existing	Pear Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble	5	lotr:pear_slab	merged	double slab -> type=double state of pear_slab
+woodSlabSingle	6	lotr:cherry_slab	existing	Cherry Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble	6	lotr:cherry_slab	merged	double slab -> type=double state of cherry_slab
+woodSlabSingle	7	lotr:mango_slab	existing	Mango Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble	7	lotr:mango_slab	merged	double slab -> type=double state of mango_slab
+woodSlabSingle2	0	lotr:lebethron_slab	existing	Lebethron Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble2	0	lotr:lebethron_slab	merged	double slab -> type=double state of lebethron_slab
+woodSlabSingle2	1	lotr:beech_slab	existing	Beech Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble2	1	lotr:beech_slab	merged	double slab -> type=double state of beech_slab
+woodSlabSingle2	2	lotr:holly_slab	existing	Holly Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble2	2	lotr:holly_slab	merged	double slab -> type=double state of holly_slab
+woodSlabSingle2	3	lotr:banana_slab	existing	Banana Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble2	3	lotr:banana_slab	merged	double slab -> type=double state of banana_slab
+woodSlabSingle2	4	lotr:maple_slab	existing	Maple Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble2	4	lotr:maple_slab	merged	double slab -> type=double state of maple_slab
+woodSlabSingle2	5	lotr:larch_slab	existing	Larch Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble2	5	lotr:larch_slab	merged	double slab -> type=double state of larch_slab
+woodSlabSingle2	6	lotr:date_palm_slab	existing	Date Palm Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble2	6	lotr:date_palm_slab	merged	double slab -> type=double state of date_palm_slab
+woodSlabSingle2	7	lotr:mangrove_slab	existing	Mangrove Wood Slab; registered by LOTRShapedBlocks
+woodSlabDouble2	7	lotr:mangrove_slab	merged	double slab -> type=double state of mangrove_slab
+woodSlabSingle3	0	lotr:chestnut_slab	ported	Chestnut Wood Slab
+woodSlabDouble3	0	lotr:chestnut_slab	merged	double slab -> type=double state of lotr:chestnut_slab
+woodSlabSingle3	1	lotr:baobab_slab	ported	Baobab Wood Slab
+woodSlabDouble3	1	lotr:baobab_slab	merged	double slab -> type=double state of lotr:baobab_slab
+woodSlabSingle3	2	lotr:cedar_slab	ported	Cedar Wood Slab
+woodSlabDouble3	2	lotr:cedar_slab	merged	double slab -> type=double state of lotr:cedar_slab
+woodSlabSingle3	3	lotr:fir_slab	ported	Fir Wood Slab
+woodSlabDouble3	3	lotr:fir_slab	merged	double slab -> type=double state of lotr:fir_slab
+woodSlabSingle3	4	lotr:pine_slab	ported	Pine Wood Slab
+woodSlabDouble3	4	lotr:pine_slab	merged	double slab -> type=double state of lotr:pine_slab
+woodSlabSingle3	5	lotr:lemon_slab	ported	Lemon Wood Slab
+woodSlabDouble3	5	lotr:lemon_slab	merged	double slab -> type=double state of lotr:lemon_slab
+woodSlabSingle3	6	lotr:orange_slab	ported	Orange Wood Slab
+woodSlabDouble3	6	lotr:orange_slab	merged	double slab -> type=double state of lotr:orange_slab
+woodSlabSingle3	7	lotr:lime_slab	ported	Lime Wood Slab
+woodSlabDouble3	7	lotr:lime_slab	merged	double slab -> type=double state of lotr:lime_slab
+woodSlabSingle4	0	lotr:mahogany_slab	ported	Mahogany Wood Slab
+woodSlabDouble4	0	lotr:mahogany_slab	merged	double slab -> type=double state of lotr:mahogany_slab
+woodSlabSingle4	1	lotr:willow_slab	ported	Willow Wood Slab
+woodSlabDouble4	1	lotr:willow_slab	merged	double slab -> type=double state of lotr:willow_slab
+woodSlabSingle4	2	lotr:cypress_slab	ported	Cypress Wood Slab
+woodSlabDouble4	2	lotr:cypress_slab	merged	double slab -> type=double state of lotr:cypress_slab
+woodSlabSingle4	3	lotr:olive_slab	ported	Olive Wood Slab
+woodSlabDouble4	3	lotr:olive_slab	merged	double slab -> type=double state of lotr:olive_slab
+woodSlabSingle4	4	lotr:aspen_slab	ported	Aspen Wood Slab
+woodSlabDouble4	4	lotr:aspen_slab	merged	double slab -> type=double state of lotr:aspen_slab
+woodSlabSingle4	5	lotr:green_oak_slab	ported	Green-oak Wood Slab
+woodSlabDouble4	5	lotr:green_oak_slab	merged	double slab -> type=double state of lotr:green_oak_slab
+woodSlabSingle4	6	lotr:lairelosse_slab	ported	Lairelossë Wood Slab
+woodSlabDouble4	6	lotr:lairelosse_slab	merged	double slab -> type=double state of lotr:lairelosse_slab
+woodSlabSingle4	7	lotr:almond_slab	ported	Almond Wood Slab
+woodSlabDouble4	7	lotr:almond_slab	merged	double slab -> type=double state of lotr:almond_slab
+woodSlabSingle5	0	lotr:plum_slab	ported	Plum Wood Slab
+woodSlabDouble5	0	lotr:plum_slab	merged	double slab -> type=double state of lotr:plum_slab
+woodSlabSingle5	1	lotr:redwood_slab	ported	Redwood Wood Slab
+woodSlabDouble5	1	lotr:redwood_slab	merged	double slab -> type=double state of lotr:redwood_slab
+woodSlabSingle5	2	lotr:pomegranate_slab	ported	Pomegranate Wood Slab
+woodSlabDouble5	2	lotr:pomegranate_slab	merged	double slab -> type=double state of lotr:pomegranate_slab
+woodSlabSingle5	3	lotr:palm_slab	ported	Palm Wood Slab
+woodSlabDouble5	3	lotr:palm_slab	merged	double slab -> type=double state of lotr:palm_slab
+woodSlabSingle5	4	lotr:dragonblood_slab	ported	Dragonblood Wood Slab
+woodSlabDouble5	4	lotr:dragonblood_slab	merged	double slab -> type=double state of lotr:dragonblood_slab
+woodSlabSingle5	5	lotr:kanuka_slab	ported	Kanuka Wood Slab
+woodSlabDouble5	5	lotr:kanuka_slab	merged	double slab -> type=double state of lotr:kanuka_slab
+rottenSlabSingle	0	lotr:rotten_slab	ported	Rotten Wood Slab
+rottenSlabDouble	0	lotr:rotten_slab	merged	double slab -> type=double state of lotr:rotten_slab
+slabSingle	0	lotr:smooth_mordor_rock_slab	ported	Smooth Mordor Rock Slab
+slabDouble	0	lotr:smooth_mordor_rock_slab	merged	double slab -> type=double state of lotr:smooth_mordor_rock_slab
+slabSingle	1	lotr:mordor_brick_slab	existing	Mordor Brick Slab; registered by LOTRShapedBlocks
+slabDouble	1	lotr:mordor_brick_slab	merged	double slab -> type=double state of mordor_brick_slab
+slabSingle	2	lotr:smooth_gondor_rock_slab	ported	Smooth Gondor Rock Slab
+slabDouble	2	lotr:smooth_gondor_rock_slab	merged	double slab -> type=double state of lotr:smooth_gondor_rock_slab
+slabSingle	3	lotr:gondor_brick_slab	existing	Gondor Brick Slab; registered by LOTRShapedBlocks
+slabDouble	3	lotr:gondor_brick_slab	merged	double slab -> type=double state of gondor_brick_slab
+slabSingle	4	lotr:gondor_brick_mossy_slab	existing	Mossy Gondor Brick Slab; registered by LOTRShapedBlocks
+slabDouble	4	lotr:gondor_brick_mossy_slab	merged	double slab -> type=double state of gondor_brick_mossy_slab
+slabSingle	5	lotr:gondor_brick_cracked_slab	existing	Cracked Gondor Brick Slab; registered by LOTRShapedBlocks
+slabDouble	5	lotr:gondor_brick_cracked_slab	merged	double slab -> type=double state of gondor_brick_cracked_slab
+slabSingle	6	lotr:rohan_brick_slab	existing	Rohan Brick Slab; registered by LOTRShapedBlocks
+slabDouble	6	lotr:rohan_brick_slab	merged	double slab -> type=double state of rohan_brick_slab
+slabSingle	7	lotr:dwarven_brick_slab	existing	Dwarven Brick Slab; registered by LOTRShapedBlocks
+slabDouble	7	lotr:dwarven_brick_slab	merged	double slab -> type=double state of dwarven_brick_slab
+slabSingle2	0	lotr:dwarven_pillar_slab	ported	Dwarven Pillar Slab
+slabDouble2	0	lotr:dwarven_pillar_slab	merged	double slab -> type=double state of lotr:dwarven_pillar_slab
+slabSingle2	1	lotr:smooth_rohan_rock_slab	ported	Smooth Rohan Rock Slab
+slabDouble2	1	lotr:smooth_rohan_rock_slab	merged	double slab -> type=double state of lotr:smooth_rohan_rock_slab
+slabSingle2	2	lotr:mordor_brick_cracked_slab	existing	Cracked Mordor Brick Slab; registered by LOTRShapedBlocks
+slabDouble2	2	lotr:mordor_brick_cracked_slab	merged	double slab -> type=double state of mordor_brick_cracked_slab
+slabSingle2	3	lotr:galadhrim_brick_slab	ported	Galadhrim Brick Slab
+slabDouble2	3	lotr:galadhrim_brick_slab	merged	double slab -> type=double state of lotr:galadhrim_brick_slab
+slabSingle2	4	lotr:galadhrim_brick_mossy_slab	ported	Mossy Galadhrim Brick Slab
+slabDouble2	4	lotr:galadhrim_brick_mossy_slab	merged	double slab -> type=double state of lotr:galadhrim_brick_mossy_slab
+slabSingle2	5	lotr:galadhrim_brick_cracked_slab	ported	Cracked Galadhrim Brick Slab
+slabDouble2	5	lotr:galadhrim_brick_cracked_slab	merged	double slab -> type=double state of lotr:galadhrim_brick_cracked_slab
+slabSingle2	6	lotr:galadhrim_pillar_slab	ported	Galadhrim Pillar Slab
+slabDouble2	6	lotr:galadhrim_pillar_slab	merged	double slab -> type=double state of lotr:galadhrim_pillar_slab
+slabSingle2	7	lotr:galadhrim_cracked_pillar_slab	ported	Cracked Galadhrim Pillar Slab
+slabDouble2	7	lotr:galadhrim_cracked_pillar_slab	merged	double slab -> type=double state of lotr:galadhrim_cracked_pillar_slab
+slabSingle3	0	lotr:smooth_blue_rock_slab	ported	Smooth Luigon Slab
+slabDouble3	0	lotr:smooth_blue_rock_slab	merged	double slab -> type=double state of lotr:smooth_blue_rock_slab
+slabSingle3	1	lotr:blue_rock_brick_slab	ported	Luigon Brick Slab
+slabDouble3	1	lotr:blue_rock_brick_slab	merged	double slab -> type=double state of lotr:blue_rock_brick_slab
+slabSingle3	2	lotr:blue_rock_pillar_slab	ported	Luigon Pillar Slab
+slabDouble3	2	lotr:blue_rock_pillar_slab	merged	double slab -> type=double state of lotr:blue_rock_pillar_slab
+slabSingle3	3	lotr:angmar_brick_slab	ported	Angmar Brick Slab
+slabDouble3	3	lotr:angmar_brick_slab	merged	double slab -> type=double state of lotr:angmar_brick_slab
+slabSingle3	4	lotr:angmar_brick_cracked_slab	ported	Cracked Angmar Brick Slab
+slabDouble3	4	lotr:angmar_brick_cracked_slab	merged	double slab -> type=double state of lotr:angmar_brick_cracked_slab
+slabSingle3	5	lotr:smooth_red_rock_slab	ported	Smooth Cargon Slab
+slabDouble3	5	lotr:smooth_red_rock_slab	merged	double slab -> type=double state of lotr:smooth_red_rock_slab
+slabSingle3	6	lotr:red_rock_brick_slab	ported	Cargon Brick Slab
+slabDouble3	6	lotr:red_rock_brick_slab	merged	double slab -> type=double state of lotr:red_rock_brick_slab
+slabSingle3	7	lotr:red_rock_pillar_slab	ported	Cargon Pillar Slab
+slabDouble3	7	lotr:red_rock_pillar_slab	merged	double slab -> type=double state of lotr:red_rock_pillar_slab
+slabSingle4	0	lotr:near_harad_brick_slab	ported	Haradric Brick Slab
+slabDouble4	0	lotr:near_harad_brick_slab	merged	double slab -> type=double state of lotr:near_harad_brick_slab
+slabSingle4	1	lotr:arnor_brick_slab	ported	Arnor Brick Slab
+slabDouble4	1	lotr:arnor_brick_slab	merged	double slab -> type=double state of lotr:arnor_brick_slab
+slabSingle4	2	lotr:arnor_brick_mossy_slab	ported	Mossy Arnor Brick Slab
+slabDouble4	2	lotr:arnor_brick_mossy_slab	merged	double slab -> type=double state of lotr:arnor_brick_mossy_slab
+slabSingle4	3	lotr:arnor_brick_cracked_slab	ported	Cracked Arnor Brick Slab
+slabDouble4	3	lotr:arnor_brick_cracked_slab	merged	double slab -> type=double state of lotr:arnor_brick_cracked_slab
+slabSingle4	4	lotr:uruk_brick_slab	ported	Uruk Brick Slab
+slabDouble4	4	lotr:uruk_brick_slab	merged	double slab -> type=double state of lotr:uruk_brick_slab
+slabSingle4	5	lotr:dol_guldur_brick_slab	ported	Dol Guldur Brick Slab
+slabDouble4	5	lotr:dol_guldur_brick_slab	merged	double slab -> type=double state of lotr:dol_guldur_brick_slab
+slabSingle4	6	lotr:dol_guldur_brick_cracked_slab	ported	Cracked Dol Guldur Brick Slab
+slabDouble4	6	lotr:dol_guldur_brick_cracked_slab	merged	double slab -> type=double state of lotr:dol_guldur_brick_cracked_slab
+slabSingle4	7	lotr:near_harad_pillar_slab	ported	Haradric Pillar Slab
+slabDouble4	7	lotr:near_harad_pillar_slab	merged	double slab -> type=double state of lotr:near_harad_pillar_slab
+slabSingle5	0	lotr:gondor_pillar_slab	ported	Gondor Pillar Slab
+slabDouble5	0	lotr:gondor_pillar_slab	merged	double slab -> type=double state of lotr:gondor_pillar_slab
+slabSingle5	1	lotr:mordor_pillar_slab	ported	Mordor Pillar Slab
+slabDouble5	1	lotr:mordor_pillar_slab	merged	double slab -> type=double state of lotr:mordor_pillar_slab
+slabSingle5	2	lotr:rohan_pillar_slab	ported	Rohan Pillar Slab
+slabDouble5	2	lotr:rohan_pillar_slab	merged	double slab -> type=double state of lotr:rohan_pillar_slab
+slabSingle5	3	lotr:numenorean_brick_slab	ported	Númenórean Brick Slab
+slabDouble5	3	lotr:numenorean_brick_slab	merged	double slab -> type=double state of lotr:numenorean_brick_slab
+slabSingle5	4	lotr:numenorean_pillar_slab	ported	Númenórean Pillar Slab
+slabDouble5	4	lotr:numenorean_pillar_slab	merged	double slab -> type=double state of lotr:numenorean_pillar_slab
+slabSingle5	5	lotr:high_elven_brick_slab	ported	High Elven Brick Slab
+slabDouble5	5	lotr:high_elven_brick_slab	merged	double slab -> type=double state of lotr:high_elven_brick_slab
+slabSingle5	6	lotr:high_elven_brick_mossy_slab	ported	Mossy High Elven Brick Slab
+slabDouble5	6	lotr:high_elven_brick_mossy_slab	merged	double slab -> type=double state of lotr:high_elven_brick_mossy_slab
+slabSingle5	7	lotr:high_elven_brick_cracked_slab	ported	Cracked High Elven Brick Slab
+slabDouble5	7	lotr:high_elven_brick_cracked_slab	merged	double slab -> type=double state of lotr:high_elven_brick_cracked_slab
+slabSingle6	0	lotr:high_elven_pillar_slab	ported	High Elven Pillar Slab
+slabDouble6	0	lotr:high_elven_pillar_slab	merged	double slab -> type=double state of lotr:high_elven_pillar_slab
+slabSingle6	1	lotr:high_elven_cracked_pillar_slab	ported	Cracked High Elven Pillar Slab
+slabDouble6	1	lotr:high_elven_cracked_pillar_slab	merged	double slab -> type=double state of lotr:high_elven_cracked_pillar_slab
+slabSingle6	2	lotr:wood_elven_brick_slab	ported	Wood-elven Brick Slab
+slabDouble6	2	lotr:wood_elven_brick_slab	merged	double slab -> type=double state of lotr:wood_elven_brick_slab
+slabSingle6	3	lotr:wood_elven_brick_mossy_slab	ported	Mossy Wood-elven Brick Slab
+slabDouble6	3	lotr:wood_elven_brick_mossy_slab	merged	double slab -> type=double state of lotr:wood_elven_brick_mossy_slab
+slabSingle6	4	lotr:wood_elven_brick_cracked_slab	ported	Cracked Wood-elven Brick Slab
+slabDouble6	4	lotr:wood_elven_brick_cracked_slab	merged	double slab -> type=double state of lotr:wood_elven_brick_cracked_slab
+slabSingle6	5	lotr:wood_elven_pillar_slab	ported	Wood-elven Pillar Slab
+slabDouble6	5	lotr:wood_elven_pillar_slab	merged	double slab -> type=double state of lotr:wood_elven_pillar_slab
+slabSingle6	6	lotr:wood_elven_cracked_pillar_slab	ported	Cracked Wood-elven Pillar Slab
+slabDouble6	6	lotr:wood_elven_cracked_pillar_slab	merged	double slab -> type=double state of lotr:wood_elven_cracked_pillar_slab
+slabSingle6	7	lotr:dol_amroth_brick_slab	ported	Dol Amroth Brick Slab
+slabDouble6	7	lotr:dol_amroth_brick_slab	merged	double slab -> type=double state of lotr:dol_amroth_brick_slab
+slabSingle7	0	lotr:morwaith_brick_slab	ported	Morwaith Brick Slab
+slabDouble7	0	lotr:morwaith_brick_slab	merged	double slab -> type=double state of lotr:morwaith_brick_slab
+slabSingle7	1	lotr:near_harad_brick_cracked_slab	ported	Cracked Haradric Brick Slab
+slabDouble7	1	lotr:near_harad_brick_cracked_slab	merged	double slab -> type=double state of lotr:near_harad_brick_cracked_slab
+slabSingle7	2	lotr:near_harad_brick_red_slab	ported	Red Haradric Brick Slab
+slabDouble7	2	lotr:near_harad_brick_red_slab	merged	double slab -> type=double state of lotr:near_harad_brick_red_slab
+slabSingle7	3	lotr:near_harad_brick_red_cracked_slab	ported	Cracked Red Haradric Brick Slab
+slabDouble7	3	lotr:near_harad_brick_red_cracked_slab	merged	double slab -> type=double state of lotr:near_harad_brick_red_cracked_slab
+slabSingle7	4	lotr:near_harad_red_pillar_slab	ported	Red Haradric Pillar Slab
+slabDouble7	4	lotr:near_harad_red_pillar_slab	merged	double slab -> type=double state of lotr:near_harad_red_pillar_slab
+slabSingle7	5	minecraft:red_sandstone_slab	vanilla	Red Sandstone Slab; replaced by vanilla
+slabDouble7	5	minecraft:red_sandstone_slab	vanilla	double slab -> type=double state of minecraft:red_sandstone_slab
+slabSingle7	6	lotr:dwarven_brick_cracked_slab	ported	Cracked Dwarven Brick Slab
+slabDouble7	6	lotr:dwarven_brick_cracked_slab	merged	double slab -> type=double state of lotr:dwarven_brick_cracked_slab
+slabSingle7	7	lotr:dwarven_cracked_pillar_slab	ported	Cracked Dwarven Pillar Slab
+slabDouble7	7	lotr:dwarven_cracked_pillar_slab	merged	double slab -> type=double state of lotr:dwarven_cracked_pillar_slab
+slabSingle8	0	lotr:tauredain_brick_slab	ported	Taurethrim Brick Slab
+slabDouble8	0	lotr:tauredain_brick_slab	merged	double slab -> type=double state of lotr:tauredain_brick_slab
+slabSingle8	1	lotr:tauredain_brick_mossy_slab	ported	Mossy Taurethrim Brick Slab
+slabDouble8	1	lotr:tauredain_brick_mossy_slab	merged	double slab -> type=double state of lotr:tauredain_brick_mossy_slab
+slabSingle8	2	lotr:tauredain_brick_cracked_slab	ported	Cracked Taurethrim Brick Slab
+slabDouble8	2	lotr:tauredain_brick_cracked_slab	merged	double slab -> type=double state of lotr:tauredain_brick_cracked_slab
+slabSingle8	3	lotr:tauredain_brick_gold_slab	ported	Golden Taurethrim Brick Slab
+slabDouble8	3	lotr:tauredain_brick_gold_slab	merged	double slab -> type=double state of lotr:tauredain_brick_gold_slab
+slabSingle8	4	lotr:tauredain_brick_obsidian_slab	ported	Obsidian Taurethrim Brick Slab
+slabDouble8	4	lotr:tauredain_brick_obsidian_slab	merged	double slab -> type=double state of lotr:tauredain_brick_obsidian_slab
+slabSingle8	5	lotr:tauredain_pillar_slab	ported	Taurethrim Pillar Slab
+slabDouble8	5	lotr:tauredain_pillar_slab	merged	double slab -> type=double state of lotr:tauredain_pillar_slab
+slabSingle8	6	lotr:dwarven_brick_obsidian_slab	ported	Obsidian Dwarven Brick Slab
+slabDouble8	6	lotr:dwarven_brick_obsidian_slab	merged	double slab -> type=double state of lotr:dwarven_brick_obsidian_slab
+slabSingle8	7	lotr:smooth_chalk_slab	ported	Smooth Chalk Slab
+slabDouble8	7	lotr:smooth_chalk_slab	merged	double slab -> type=double state of lotr:smooth_chalk_slab
+slabSingle9	0	lotr:chalk_brick_slab	ported	Chalk Brick Slab
+slabDouble9	0	lotr:chalk_brick_slab	merged	double slab -> type=double state of lotr:chalk_brick_slab
+slabSingle9	1	lotr:chalk_pillar_slab	ported	Chalk Pillar Slab
+slabDouble9	1	lotr:chalk_pillar_slab	merged	double slab -> type=double state of lotr:chalk_pillar_slab
+slabSingle9	2	lotr:stone_pillar_slab	ported	Stone Pillar Slab
+slabDouble9	2	lotr:stone_pillar_slab	merged	double slab -> type=double state of lotr:stone_pillar_slab
+slabSingle9	3	lotr:brick_pillar_slab	ported	Brick Pillar Slab
+slabDouble9	3	lotr:brick_pillar_slab	merged	double slab -> type=double state of lotr:brick_pillar_slab
+slabSingle9	4	lotr:angmar_pillar_slab	ported	Angmar Pillar Slab
+slabDouble9	4	lotr:angmar_pillar_slab	merged	double slab -> type=double state of lotr:angmar_pillar_slab
+slabSingle9	5	lotr:mud_brick_slab	ported	Mud Brick Slab
+slabDouble9	5	lotr:mud_brick_slab	merged	double slab -> type=double state of lotr:mud_brick_slab
+slabSingle9	6	lotr:dale_brick_slab	ported	Dalish Brick Slab
+slabDouble9	6	lotr:dale_brick_slab	merged	double slab -> type=double state of lotr:dale_brick_slab
+slabSingle9	7	lotr:dorwinion_brick_slab	ported	Dorwinion Brick Slab
+slabDouble9	7	lotr:dorwinion_brick_slab	merged	double slab -> type=double state of lotr:dorwinion_brick_slab
+slabSingleV	0	minecraft:mossy_stone_brick_slab	vanilla	Mossy Stone Brick Slab; replaced by vanilla
+slabDoubleV	0	minecraft:mossy_stone_brick_slab	vanilla	double slab -> type=double state of minecraft:mossy_stone_brick_slab
+slabSingleV	1	lotr:cracked_stone_brick_slab	ported	Cracked Stone Brick Slab
+slabDoubleV	1	lotr:cracked_stone_brick_slab	merged	double slab -> type=double state of lotr:cracked_stone_brick_slab
+slabSingleV	2	lotr:mossy_brick_slab	ported	Mossy Bricks Slab
+slabDoubleV	2	lotr:mossy_brick_slab	merged	double slab -> type=double state of lotr:mossy_brick_slab
+slabSingleV	3	lotr:cracked_brick_slab	ported	Cracked Bricks Slab
+slabDoubleV	3	lotr:cracked_brick_slab	merged	double slab -> type=double state of lotr:cracked_brick_slab
+slabSingleV	4	minecraft:mossy_cobblestone_slab	vanilla	Mossy Cobblestone Slab; replaced by vanilla
+slabDoubleV	4	minecraft:mossy_cobblestone_slab	vanilla	double slab -> type=double state of minecraft:mossy_cobblestone_slab
+slabSingleV	5	minecraft:stone_slab	vanilla	Stone Slab; replaced by vanilla
+slabDoubleV	5	minecraft:stone_slab	vanilla	double slab -> type=double state of minecraft:stone_slab
+slabSingle10	0	lotr:dale_pillar_slab	ported	Dalish Pillar Slab
+slabDouble10	0	lotr:dale_pillar_slab	merged	double slab -> type=double state of lotr:dale_pillar_slab
+slabSingle10	1	lotr:dorwinion_brick_mossy_slab	ported	Mossy Dorwinion Brick Slab
+slabDouble10	1	lotr:dorwinion_brick_mossy_slab	merged	double slab -> type=double state of lotr:dorwinion_brick_mossy_slab
+slabSingle10	2	lotr:dorwinion_brick_cracked_slab	ported	Cracked Dorwinion Brick Slab
+slabDouble10	2	lotr:dorwinion_brick_cracked_slab	merged	double slab -> type=double state of lotr:dorwinion_brick_cracked_slab
+slabSingle10	3	lotr:dorwinion_brick_flowers_slab	ported	Flowery Dorwinion Brick Slab
+slabDouble10	3	lotr:dorwinion_brick_flowers_slab	merged	double slab -> type=double state of lotr:dorwinion_brick_flowers_slab
+slabSingle10	4	lotr:dorwinion_pillar_slab	ported	Dorwinion Pillar Slab
+slabDouble10	4	lotr:dorwinion_pillar_slab	merged	double slab -> type=double state of lotr:dorwinion_pillar_slab
+slabSingle10	5	lotr:dorwinion_mossy_pillar_slab	ported	Mossy Dorwinion Pillar Slab
+slabDouble10	5	lotr:dorwinion_mossy_pillar_slab	merged	double slab -> type=double state of lotr:dorwinion_mossy_pillar_slab
+slabSingle10	6	lotr:white_sandstone_slab	ported	White Sandstone Slab
+slabDouble10	6	lotr:white_sandstone_slab	merged	double slab -> type=double state of lotr:white_sandstone_slab
+slabSingle10	7	lotr:mordor_rock_slab	existing	Mordor Rock Slab; registered by LOTRShapedBlocks
+slabDouble10	7	lotr:mordor_rock_slab	merged	double slab -> type=double state of mordor_rock_slab
+slabSingle11	0	lotr:gondor_cobblebrick_slab	ported	Gondor Cobblebrick Slab
+slabDouble11	0	lotr:gondor_cobblebrick_slab	merged	double slab -> type=double state of lotr:gondor_cobblebrick_slab
+slabSingle11	1	lotr:gondor_cobblebrick_mossy_slab	ported	Mossy Gondor Cobblebrick Slab
+slabDouble11	1	lotr:gondor_cobblebrick_mossy_slab	merged	double slab -> type=double state of lotr:gondor_cobblebrick_mossy_slab
+slabSingle11	2	lotr:gondor_cobblebrick_cracked_slab	ported	Cracked Gondor Cobblebrick Slab
+slabDouble11	2	lotr:gondor_cobblebrick_cracked_slab	merged	double slab -> type=double state of lotr:gondor_cobblebrick_cracked_slab
+slabSingle11	3	lotr:gondor_rock_slab	existing	Gondor Rock Slab; registered by LOTRShapedBlocks
+slabDouble11	3	lotr:gondor_rock_slab	merged	double slab -> type=double state of gondor_rock_slab
+slabSingle11	4	lotr:rohan_rock_slab	existing	Rohan Rock Slab; registered by LOTRShapedBlocks
+slabDouble11	4	lotr:rohan_rock_slab	merged	double slab -> type=double state of rohan_rock_slab
+slabSingle11	5	lotr:blue_rock_slab	existing	Luigon Slab; registered by LOTRShapedBlocks
+slabDouble11	5	lotr:blue_rock_slab	merged	double slab -> type=double state of blue_rock_slab
+slabSingle11	6	lotr:red_rock_slab	existing	Cargon Slab; registered by LOTRShapedBlocks
+slabDouble11	6	lotr:red_rock_slab	merged	double slab -> type=double state of red_rock_slab
+slabSingle11	7	lotr:chalk_slab	existing	Chalk Slab; registered by LOTRShapedBlocks
+slabDouble11	7	lotr:chalk_slab	merged	double slab -> type=double state of chalk_slab
+slabSingle12	0	lotr:rhun_brick_slab	ported	Rhûnic Brick Slab
+slabDouble12	0	lotr:rhun_brick_slab	merged	double slab -> type=double state of lotr:rhun_brick_slab
+slabSingle12	1	lotr:rhun_brick_mossy_slab	ported	Mossy Rhûnic Brick Slab
+slabDouble12	1	lotr:rhun_brick_mossy_slab	merged	double slab -> type=double state of lotr:rhun_brick_mossy_slab
+slabSingle12	2	lotr:rhun_brick_cracked_slab	ported	Cracked Rhûnic Brick Slab
+slabDouble12	2	lotr:rhun_brick_cracked_slab	merged	double slab -> type=double state of lotr:rhun_brick_cracked_slab
+slabSingle12	3	lotr:rhun_brick_flowers_slab	ported	Flowery Rhûnic Brick Slab
+slabDouble12	3	lotr:rhun_brick_flowers_slab	merged	double slab -> type=double state of lotr:rhun_brick_flowers_slab
+slabSingle12	4	lotr:rhun_pillar_slab	ported	Rhûnic Pillar Slab
+slabDouble12	4	lotr:rhun_pillar_slab	merged	double slab -> type=double state of lotr:rhun_pillar_slab
+slabSingle12	5	lotr:rhun_brick_red_slab	ported	Red Rhûnic Brick Slab
+slabDouble12	5	lotr:rhun_brick_red_slab	merged	double slab -> type=double state of lotr:rhun_brick_red_slab
+slabSingle12	6	lotr:rhun_red_pillar_slab	ported	Red Rhûnic Pillar Slab
+slabDouble12	6	lotr:rhun_red_pillar_slab	merged	double slab -> type=double state of lotr:rhun_red_pillar_slab
+slabSingle12	7	lotr:angmar_brick_snow_slab	ported	Snowy Angmar Brick Slab
+slabDouble12	7	lotr:angmar_brick_snow_slab	merged	double slab -> type=double state of lotr:angmar_brick_snow_slab
+slabSingle13	0	lotr:dale_brick_mossy_slab	ported	Mossy Dalish Brick Slab
+slabDouble13	0	lotr:dale_brick_mossy_slab	merged	double slab -> type=double state of lotr:dale_brick_mossy_slab
+slabSingle13	1	lotr:dale_brick_cracked_slab	ported	Cracked Dalish Brick Slab
+slabDouble13	1	lotr:dale_brick_cracked_slab	merged	double slab -> type=double state of lotr:dale_brick_cracked_slab
+slabSingle13	2	lotr:umbar_brick_slab	ported	Umbar Brick Slab
+slabDouble13	2	lotr:umbar_brick_slab	merged	double slab -> type=double state of lotr:umbar_brick_slab
+slabSingle13	3	lotr:umbar_brick_cracked_slab	ported	Cracked Umbar Brick Slab
+slabDouble13	3	lotr:umbar_brick_cracked_slab	merged	double slab -> type=double state of lotr:umbar_brick_cracked_slab
+slabSingle13	4	lotr:umbar_pillar_slab	ported	Umbar Pillar Slab
+slabDouble13	4	lotr:umbar_pillar_slab	merged	double slab -> type=double state of lotr:umbar_pillar_slab
+slabSingle13	5	lotr:tauredain_gold_pillar_slab	ported	Golden Taurethrim Pillar Slab
+slabDouble13	5	lotr:tauredain_gold_pillar_slab	merged	double slab -> type=double state of lotr:tauredain_gold_pillar_slab
+slabSingle13	6	lotr:tauredain_obsidian_pillar_slab	ported	Obsidian Taurethrim Pillar Slab
+slabDouble13	6	lotr:tauredain_obsidian_pillar_slab	merged	double slab -> type=double state of lotr:tauredain_obsidian_pillar_slab
+slabSingle13	7	lotr:arnor_pillar_slab	ported	Arnor Pillar Slab
+slabDouble13	7	lotr:arnor_pillar_slab	merged	double slab -> type=double state of lotr:arnor_pillar_slab
+slabSingle14	0	lotr:arnor_cracked_pillar_slab	ported	Cracked Arnor Pillar Slab
+slabDouble14	0	lotr:arnor_cracked_pillar_slab	merged	double slab -> type=double state of lotr:arnor_cracked_pillar_slab
+slabSingle14	1	lotr:dol_guldur_brick_mossy_slab	ported	Mossy Dol Guldur Brick Slab
+slabDouble14	1	lotr:dol_guldur_brick_mossy_slab	merged	double slab -> type=double state of lotr:dol_guldur_brick_mossy_slab
+slabSingle14	2	lotr:morwaith_brick_cracked_slab	ported	Cracked Morwaith Brick Slab
+slabDouble14	2	lotr:morwaith_brick_cracked_slab	merged	double slab -> type=double state of lotr:morwaith_brick_cracked_slab
+slabSingle14	3	lotr:uruk_pillar_slab	ported	Uruk Pillar Slab
+slabDouble14	3	lotr:uruk_pillar_slab	merged	double slab -> type=double state of lotr:uruk_pillar_slab
+slabSingle14	4	lotr:dol_guldur_pillar_slab	ported	Dol Guldur Pillar Slab
+slabDouble14	4	lotr:dol_guldur_pillar_slab	merged	double slab -> type=double state of lotr:dol_guldur_pillar_slab
+scorchedSlabSingle	0	lotr:scorched_stone_slab	ported	Scorched Stone Slab
+scorchedSlabDouble	0	lotr:scorched_stone_slab	merged	double slab -> type=double state of lotr:scorched_stone_slab
+slabSingleThatch	0	lotr:thatch_slab	ported	Thatch Slab
+slabDoubleThatch	0	lotr:thatch_slab	merged	double slab -> type=double state of lotr:thatch_slab
+slabSingleThatch	1	lotr:reed_thatch_slab	ported	Reed Slab
+slabDoubleThatch	1	lotr:reed_thatch_slab	merged	double slab -> type=double state of lotr:reed_thatch_slab
+slabClayTileSingle	0	lotr:clay_tile_slab	ported	Clay Tiling Slab
+slabClayTileDouble	0	lotr:clay_tile_slab	merged	double slab -> type=double state of lotr:clay_tile_slab
+slabClayTileDyedSingle	0	lotr:white_clay_tile_slab	ported	White Clay Tiling Slab
+slabClayTileDyedDouble	0	lotr:white_clay_tile_slab	merged	double slab -> type=double state of lotr:white_clay_tile_slab
+slabClayTileDyedSingle	1	lotr:orange_clay_tile_slab	ported	Orange Clay Tiling Slab
+slabClayTileDyedDouble	1	lotr:orange_clay_tile_slab	merged	double slab -> type=double state of lotr:orange_clay_tile_slab
+slabClayTileDyedSingle	2	lotr:magenta_clay_tile_slab	ported	Magenta Clay Tiling Slab
+slabClayTileDyedDouble	2	lotr:magenta_clay_tile_slab	merged	double slab -> type=double state of lotr:magenta_clay_tile_slab
+slabClayTileDyedSingle	3	lotr:light_blue_clay_tile_slab	ported	Light Blue Clay Tiling Slab
+slabClayTileDyedDouble	3	lotr:light_blue_clay_tile_slab	merged	double slab -> type=double state of lotr:light_blue_clay_tile_slab
+slabClayTileDyedSingle	4	lotr:yellow_clay_tile_slab	ported	Yellow Clay Tiling Slab
+slabClayTileDyedDouble	4	lotr:yellow_clay_tile_slab	merged	double slab -> type=double state of lotr:yellow_clay_tile_slab
+slabClayTileDyedSingle	5	lotr:lime_clay_tile_slab	ported	Lime Clay Tiling Slab
+slabClayTileDyedDouble	5	lotr:lime_clay_tile_slab	merged	double slab -> type=double state of lotr:lime_clay_tile_slab
+slabClayTileDyedSingle	6	lotr:pink_clay_tile_slab	ported	Pink Clay Tiling Slab
+slabClayTileDyedDouble	6	lotr:pink_clay_tile_slab	merged	double slab -> type=double state of lotr:pink_clay_tile_slab
+slabClayTileDyedSingle	7	lotr:gray_clay_tile_slab	ported	Gray Clay Tiling Slab
+slabClayTileDyedDouble	7	lotr:gray_clay_tile_slab	merged	double slab -> type=double state of lotr:gray_clay_tile_slab
+slabClayTileDyedSingle2	0	lotr:light_gray_clay_tile_slab	ported	Light Gray Clay Tiling Slab
+slabClayTileDyedDouble2	0	lotr:light_gray_clay_tile_slab	merged	double slab -> type=double state of lotr:light_gray_clay_tile_slab
+slabClayTileDyedSingle2	1	lotr:cyan_clay_tile_slab	ported	Cyan Clay Tiling Slab
+slabClayTileDyedDouble2	1	lotr:cyan_clay_tile_slab	merged	double slab -> type=double state of lotr:cyan_clay_tile_slab
+slabClayTileDyedSingle2	2	lotr:purple_clay_tile_slab	ported	Purple Clay Tiling Slab
+slabClayTileDyedDouble2	2	lotr:purple_clay_tile_slab	merged	double slab -> type=double state of lotr:purple_clay_tile_slab
+slabClayTileDyedSingle2	3	lotr:blue_clay_tile_slab	ported	Blue Clay Tiling Slab
+slabClayTileDyedDouble2	3	lotr:blue_clay_tile_slab	merged	double slab -> type=double state of lotr:blue_clay_tile_slab
+slabClayTileDyedSingle2	4	lotr:brown_clay_tile_slab	ported	Brown Clay Tiling Slab
+slabClayTileDyedDouble2	4	lotr:brown_clay_tile_slab	merged	double slab -> type=double state of lotr:brown_clay_tile_slab
+slabClayTileDyedSingle2	5	lotr:green_clay_tile_slab	ported	Green Clay Tiling Slab
+slabClayTileDyedDouble2	5	lotr:green_clay_tile_slab	merged	double slab -> type=double state of lotr:green_clay_tile_slab
+slabClayTileDyedSingle2	6	lotr:red_clay_tile_slab	ported	Red Clay Tiling Slab
+slabClayTileDyedDouble2	6	lotr:red_clay_tile_slab	merged	double slab -> type=double state of lotr:red_clay_tile_slab
+slabClayTileDyedSingle2	7	lotr:black_clay_tile_slab	ported	Black Clay Tiling Slab
+slabClayTileDyedDouble2	7	lotr:black_clay_tile_slab	merged	double slab -> type=double state of lotr:black_clay_tile_slab
+slabUtumnoSingle	0	lotr:utumno_brick_fire_slab	ported	Fire Utumno Brick Slab
+slabUtumnoDouble	0	lotr:utumno_brick_fire_slab	merged	double slab -> type=double state of lotr:utumno_brick_fire_slab
+slabUtumnoSingle	1	lotr:utumno_brick_ice_slab	ported	Ice Utumno Brick Slab
+slabUtumnoDouble	1	lotr:utumno_brick_ice_slab	merged	double slab -> type=double state of lotr:utumno_brick_ice_slab
+slabUtumnoSingle	2	lotr:utumno_brick_obsidian_slab	ported	Obsidian Utumno Brick Slab
+slabUtumnoDouble	2	lotr:utumno_brick_obsidian_slab	merged	double slab -> type=double state of lotr:utumno_brick_obsidian_slab
+slabUtumnoSingle	3	lotr:utumno_pillar_fire_slab	ported	Fire Utumno Pillar Slab
+slabUtumnoDouble	3	lotr:utumno_pillar_fire_slab	merged	double slab -> type=double state of lotr:utumno_pillar_fire_slab
+slabUtumnoSingle	4	lotr:utumno_pillar_ice_slab	ported	Ice Utumno Pillar Slab
+slabUtumnoDouble	4	lotr:utumno_pillar_ice_slab	merged	double slab -> type=double state of lotr:utumno_pillar_ice_slab
+slabUtumnoSingle	5	lotr:utumno_pillar_obsidian_slab	ported	Obsidian Utumno Pillar Slab
+slabUtumnoDouble	5	lotr:utumno_pillar_obsidian_slab	merged	double slab -> type=double state of lotr:utumno_pillar_obsidian_slab
+slabUtumnoSingle2	0	lotr:utumno_brick_ice_tile_slab	ported	Ice Utumno Tiling Slab
+slabUtumnoDouble2	0	lotr:utumno_brick_ice_tile_slab	merged	double slab -> type=double state of lotr:utumno_brick_ice_tile_slab
+slabUtumnoSingle2	1	lotr:utumno_brick_obsidian_tile_slab	ported	Obsidian Utumno Tiling Slab
+slabUtumnoDouble2	1	lotr:utumno_brick_obsidian_tile_slab	merged	double slab -> type=double state of lotr:utumno_brick_obsidian_tile_slab
+slabUtumnoSingle2	2	lotr:utumno_brick_fire_tile_slab	ported	Fire Utumno Tiling Slab
+slabUtumnoDouble2	2	lotr:utumno_brick_fire_tile_slab	merged	double slab -> type=double state of lotr:utumno_brick_fire_tile_slab
+slabSingleDirt	0	lotr:dirt_slab	ported	Dirt Slab
+slabDoubleDirt	0	lotr:dirt_slab	merged	double slab -> type=double state of lotr:dirt_slab
+slabSingleDirt	1	lotr:dirt_path_slab	ported	Dirt Path Slab
+slabDoubleDirt	1	lotr:dirt_path_slab	merged	double slab -> type=double state of lotr:dirt_path_slab
+slabSingleDirt	2	lotr:mud_slab	ported	Jungle Mud Slab
+slabDoubleDirt	2	lotr:mud_slab	merged	double slab -> type=double state of lotr:mud_slab
+slabSingleDirt	3	lotr:mordor_dirt_slab	ported	Mordor Dirt Slab
+slabDoubleDirt	3	lotr:mordor_dirt_slab	merged	double slab -> type=double state of lotr:mordor_dirt_slab
+slabSingleDirt	4	lotr:mud_path_slab	ported	Jungle Mud Path Slab
+slabDoubleDirt	4	lotr:mud_path_slab	merged	double slab -> type=double state of lotr:mud_path_slab
+slabSingleSand	0	lotr:sand_slab	ported	Sand Slab; falls like sand (gravity slab)
+slabDoubleSand	0	lotr:sand_slab	merged	double slab -> type=double state of lotr:sand_slab
+slabSingleSand	1	lotr:red_sand_slab	ported	Red Sand Slab; falls like sand (gravity slab)
+slabDoubleSand	1	lotr:red_sand_slab	merged	double slab -> type=double state of lotr:red_sand_slab
+slabSingleSand	2	lotr:white_sand_slab	ported	White Sand Slab; falls like sand (gravity slab)
+slabDoubleSand	2	lotr:white_sand_slab	merged	double slab -> type=double state of lotr:white_sand_slab
+slabSingleGravel	0	lotr:gravel_slab	ported	Gravel Slab; falls like sand (gravity slab)
+slabDoubleGravel	0	lotr:gravel_slab	merged	double slab -> type=double state of lotr:gravel_slab
+slabSingleGravel	1	lotr:mordor_gravel_slab	ported	Mordor Gravel Slab; falls like sand (gravity slab)
+slabDoubleGravel	1	lotr:mordor_gravel_slab	merged	double slab -> type=double state of lotr:mordor_gravel_slab
+slabSingleGravel	2	lotr:obsidian_gravel_slab	ported	Obsidian Gravel Slab; falls like sand (gravity slab)
+slabDoubleGravel	2	lotr:obsidian_gravel_slab	merged	double slab -> type=double state of lotr:obsidian_gravel_slab
+slabBoneSingle	0	lotr:bone_slab	ported	Bone Slab
+slabBoneDouble	0	lotr:bone_slab	merged	double slab -> type=double state of lotr:bone_slab
+wall	0	lotr:mordor_rock_wall	existing	Mordor Rock Wall; registered by LOTRShapedBlocks
+wall	1	lotr:mordor_brick_wall	existing	Mordor Brick Wall; registered by LOTRShapedBlocks
+wall	2	lotr:gondor_rock_wall	existing	Gondor Rock Wall; registered by LOTRShapedBlocks
+wall	3	lotr:gondor_brick_wall	existing	Gondor Brick Wall; registered by LOTRShapedBlocks
+wall	4	lotr:gondor_brick_mossy_wall	existing	Mossy Gondor Brick Wall; registered by LOTRShapedBlocks
+wall	5	lotr:gondor_brick_cracked_wall	existing	Cracked Gondor Brick Wall; registered by LOTRShapedBlocks
+wall	6	lotr:rohan_brick_wall	existing	Rohan Brick Wall; registered by LOTRShapedBlocks
+wall	7	lotr:dwarven_brick_wall	existing	Dwarven Brick Wall; registered by LOTRShapedBlocks
+wall	8	lotr:rohan_rock_wall	existing	Rohan Rock Wall; registered by LOTRShapedBlocks
+wall	9	lotr:mordor_brick_cracked_wall	existing	Cracked Mordor Brick Wall; registered by LOTRShapedBlocks
+wall	10	lotr:galadhrim_brick_wall	ported	Galadhrim Brick Wall
+wall	11	lotr:galadhrim_brick_mossy_wall	ported	Mossy Galadhrim Brick Wall
+wall	12	lotr:galadhrim_brick_cracked_wall	ported	Cracked Galadhrim Brick Wall
+wall	13	lotr:blue_rock_wall	existing	Luigon Wall; registered by LOTRShapedBlocks
+wall	14	lotr:blue_rock_brick_wall	ported	Luigon Brick Wall
+wall	15	lotr:near_harad_brick_wall	ported	Haradric Brick Wall
+wall2	0	lotr:angmar_brick_wall	ported	Angmar Brick Wall
+wall2	1	lotr:angmar_brick_cracked_wall	ported	Cracked Angmar Brick Wall
+wall2	2	lotr:red_rock_wall	existing	Cargon Wall; registered by LOTRShapedBlocks
+wall2	3	lotr:red_rock_brick_wall	ported	Cargon Brick Wall
+wall2	4	lotr:arnor_brick_wall	ported	Arnor Brick Wall
+wall2	5	lotr:arnor_brick_mossy_wall	ported	Mossy Arnor Brick Wall
+wall2	6	lotr:arnor_brick_cracked_wall	ported	Cracked Arnor Brick Wall
+wall2	7	lotr:uruk_brick_wall	ported	Uruk Brick Wall
+wall2	8	lotr:dol_guldur_brick_wall	ported	Dol Guldur Brick Wall
+wall2	9	lotr:dol_guldur_brick_cracked_wall	ported	Cracked Dol Guldur Brick Wall
+wall2	10	lotr:numenorean_brick_wall	ported	Númenórean Brick Wall
+wall2	11	lotr:high_elven_brick_wall	ported	High Elven Brick Wall
+wall2	12	lotr:high_elven_brick_mossy_wall	ported	Mossy High Elven Brick Wall
+wall2	13	lotr:high_elven_brick_cracked_wall	ported	Cracked High Elven Brick Wall
+wall2	14	lotr:dol_amroth_brick_wall	ported	Dol Amroth Brick Wall
+wall2	15	lotr:morwaith_brick_wall	ported	Morwaith Brick Wall
+wall3	0	lotr:wood_elven_brick_wall	ported	Wood-elven Brick Wall
+wall3	1	lotr:wood_elven_brick_mossy_wall	ported	Mossy Wood-elven Brick Wall
+wall3	2	lotr:wood_elven_brick_cracked_wall	ported	Cracked Wood-elven Brick Wall
+wall3	3	lotr:near_harad_brick_cracked_wall	ported	Cracked Haradric Brick Wall
+wall3	4	lotr:near_harad_brick_red_wall	ported	Red Haradric Brick Wall
+wall3	5	lotr:near_harad_brick_red_cracked_wall	ported	Cracked Red Haradric Brick Wall
+wall3	6	lotr:chalk_wall	existing	Chalk Wall; registered by LOTRShapedBlocks
+wall3	7	lotr:chalk_brick_wall	ported	Chalk Brick Wall
+wall3	8	lotr:mud_brick_wall	ported	Mud Brick Wall
+wall3	9	lotr:dale_brick_wall	ported	Dalish Brick Wall
+wall3	10	lotr:dorwinion_brick_wall	ported	Dorwinion Brick Wall
+wall3	11	lotr:dorwinion_brick_mossy_wall	ported	Mossy Dorwinion Brick Wall
+wall3	12	lotr:dorwinion_brick_cracked_wall	ported	Cracked Dorwinion Brick Wall
+wall3	13	lotr:dorwinion_brick_flowers_wall	ported	Flowery Dorwinion Brick Wall
+wall3	14	lotr:white_sandstone_wall	ported	White Sandstone Wall
+wall3	15	lotr:rhun_brick_wall	ported	Rhûnic Brick Wall
+wall4	0	lotr:tauredain_brick_wall	ported	Taurethrim Brick Wall
+wall4	1	lotr:tauredain_brick_mossy_wall	ported	Mossy Taurethrim Brick Wall
+wall4	2	lotr:tauredain_brick_cracked_wall	ported	Cracked Taurethrim Brick Wall
+wall4	3	lotr:tauredain_brick_gold_wall	ported	Golden Taurethrim Brick Wall
+wall4	4	lotr:tauredain_brick_obsidian_wall	ported	Obsidian Taurethrim Brick Wall
+wall4	5	lotr:dwarven_brick_cracked_wall	ported	Cracked Dwarven Brick Wall
+wall4	6	lotr:dwarven_brick_obsidian_wall	ported	Obsidian Dwarven Brick Wall
+wall4	7	lotr:gondor_cobblebrick_wall	ported	Gondor Cobblebrick Wall
+wall4	8	lotr:gondor_cobblebrick_mossy_wall	ported	Mossy Gondor Cobblebrick Wall
+wall4	9	lotr:gondor_cobblebrick_cracked_wall	ported	Cracked Gondor Cobblebrick Wall
+wall4	10	lotr:rhun_brick_mossy_wall	ported	Mossy Rhûnic Brick Wall
+wall4	11	lotr:rhun_brick_cracked_wall	ported	Cracked Rhûnic Brick Wall
+wall4	12	lotr:rhun_brick_flowers_wall	ported	Flowery Rhûnic Brick Wall
+wall4	13	lotr:rhun_brick_red_wall	ported	Red Rhûnic Brick Wall
+wall4	14	lotr:dale_brick_mossy_wall	ported	Mossy Dalish Brick Wall
+wall4	15	lotr:dale_brick_cracked_wall	ported	Cracked Dalish Brick Wall
+wall5	0	lotr:umbar_brick_wall	ported	Umbar Brick Wall
+wall5	1	lotr:umbar_brick_cracked_wall	ported	Cracked Umbar Brick Wall
+wall5	2	lotr:angmar_brick_snow_wall	ported	Snowy Angmar Brick Wall
+wall5	3	lotr:dol_guldur_brick_mossy_wall	ported	Mossy Dol Guldur Brick Wall
+wall5	4	lotr:morwaith_brick_cracked_wall	ported	Cracked Morwaith Brick Wall
+wallStoneV	0	lotr:stone_wall	ported	Stone Wall
+wallStoneV	1	minecraft:stone_brick_wall	vanilla	Stone Brick Wall; replaced by vanilla
+wallStoneV	2	minecraft:mossy_stone_brick_wall	vanilla	Mossy Stone Brick Wall; replaced by vanilla
+wallStoneV	3	lotr:cracked_stone_brick_wall	ported	Cracked Stone Brick Wall
+wallStoneV	4	minecraft:sandstone_wall	vanilla	Sandstone Wall; replaced by vanilla
+wallStoneV	5	minecraft:red_sandstone_wall	vanilla	Red Sandstone Wall; replaced by vanilla
+wallStoneV	6	minecraft:brick_wall	vanilla	Brick Wall; replaced by vanilla
+wallStoneV	7	lotr:mossy_brick_wall	ported	Mossy Brick Wall
+wallStoneV	8	lotr:cracked_brick_wall	ported	Cracked Brick Wall
+wallUtumno	0	lotr:utumno_brick_fire_wall	ported	Fire Utumno Brick Wall
+wallUtumno	1	lotr:utumno_brick_ice_wall	ported	Ice Utumno Brick Wall
+wallUtumno	2	lotr:utumno_brick_obsidian_wall	ported	Obsidian Utumno Brick Wall
+wallUtumno	3	lotr:utumno_brick_ice_tile_wall	ported	Ice Utumno Tiling Wall
+wallUtumno	4	lotr:utumno_brick_obsidian_tile_wall	ported	Obsidian Utumno Tiling Wall
+wallUtumno	5	lotr:utumno_brick_fire_tile_wall	ported	Fire Utumno Tiling Wall
+wallClayTile	0	lotr:clay_tile_wall	ported	Clay Tiling Wall
+wallClayTileDyed	0	lotr:white_clay_tile_wall	ported	White Clay Tiling Wall
+wallClayTileDyed	1	lotr:orange_clay_tile_wall	ported	Orange Clay Tiling Wall
+wallClayTileDyed	2	lotr:magenta_clay_tile_wall	ported	Magenta Clay Tiling Wall
+wallClayTileDyed	3	lotr:light_blue_clay_tile_wall	ported	Light Blue Clay Tiling Wall
+wallClayTileDyed	4	lotr:yellow_clay_tile_wall	ported	Yellow Clay Tiling Wall
+wallClayTileDyed	5	lotr:lime_clay_tile_wall	ported	Lime Clay Tiling Wall
+wallClayTileDyed	6	lotr:pink_clay_tile_wall	ported	Pink Clay Tiling Wall
+wallClayTileDyed	7	lotr:gray_clay_tile_wall	ported	Gray Clay Tiling Wall
+wallClayTileDyed	8	lotr:light_gray_clay_tile_wall	ported	Light Gray Clay Tiling Wall
+wallClayTileDyed	9	lotr:cyan_clay_tile_wall	ported	Cyan Clay Tiling Wall
+wallClayTileDyed	10	lotr:purple_clay_tile_wall	ported	Purple Clay Tiling Wall
+wallClayTileDyed	11	lotr:blue_clay_tile_wall	ported	Blue Clay Tiling Wall
+wallClayTileDyed	12	lotr:brown_clay_tile_wall	ported	Brown Clay Tiling Wall
+wallClayTileDyed	13	lotr:green_clay_tile_wall	ported	Green Clay Tiling Wall
+wallClayTileDyed	14	lotr:red_clay_tile_wall	ported	Red Clay Tiling Wall
+wallClayTileDyed	15	lotr:black_clay_tile_wall	ported	Black Clay Tiling Wall
+scorchedWall	-	lotr:scorched_stone_wall	ported	Scorched Stone Wall
+wallBone	0	lotr:bone_wall	ported	Bone Wall

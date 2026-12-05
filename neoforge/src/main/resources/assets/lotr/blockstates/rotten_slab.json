@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/rotten_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/rotten_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/rotten_slab_top"
+    }
+  }
+}

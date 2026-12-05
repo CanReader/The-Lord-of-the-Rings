@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "lotr:block/utumno_pillar_obsidian_face",
+    "side": "lotr:block/utumno_pillar_obsidian_side",
+    "top": "lotr:block/utumno_pillar_obsidian_face"
+  }
+}
