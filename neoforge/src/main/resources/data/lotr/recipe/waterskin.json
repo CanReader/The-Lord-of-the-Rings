@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": [
+      "minecraft:leather",
+      "lotr:gemsbok_hide",
+      "lotr:lion_fur"
+    ],
+    "Y": "minecraft:string"
+  },
+  "pattern": [
+    " Y ",
+    "X X",
+    " X "
+  ],
+  "result": {
+    "count": 2,
+    "id": "lotr:waterskin"
+  }
+}

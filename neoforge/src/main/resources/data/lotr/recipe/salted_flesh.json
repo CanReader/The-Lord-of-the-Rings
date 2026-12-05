@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:rotten_flesh",
+    "lotr:salt"
+  ],
+  "result": {
+    "id": "lotr:salted_flesh"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:mug_water",
+    "lotr:lemon",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "lotr:mug_lemonade"
+  }
+}

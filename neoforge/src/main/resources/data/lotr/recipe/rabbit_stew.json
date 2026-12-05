@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bowl",
+    "lotr:rabbit_cooked",
+    "minecraft:potato",
+    "minecraft:potato"
+  ],
+  "result": {
+    "id": "lotr:rabbit_stew"
+  }
+}

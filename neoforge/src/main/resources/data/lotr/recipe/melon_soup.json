@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bowl",
+    "minecraft:melon_slice",
+    "minecraft:melon_slice",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "lotr:melon_soup"
+  }
+}

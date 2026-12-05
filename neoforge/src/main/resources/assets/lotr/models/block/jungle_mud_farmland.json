@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/template_cube_bottom_top_indented",
+  "textures": {
+    "bottom": "lotr:block/mud",
+    "side": "lotr:block/mud",
+    "top": "lotr:block/mud_farmland_dry"
+  }
+}

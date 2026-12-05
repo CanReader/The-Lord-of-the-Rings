@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:fangorns_beard"
+  ],
+  "result": {
+    "id": "lotr:dye_brown"
+  }
+}

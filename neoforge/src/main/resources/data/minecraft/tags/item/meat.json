@@ -1,0 +1,21 @@
+{
+  "values": [
+    "lotr:gammon",
+    "lotr:rabbit_raw",
+    "lotr:rabbit_cooked",
+    "lotr:mutton_raw",
+    "lotr:mutton_cooked",
+    "lotr:deer_raw",
+    "lotr:deer_cooked",
+    "lotr:lion_raw",
+    "lotr:lion_cooked",
+    "lotr:zebra_raw",
+    "lotr:zebra_cooked",
+    "lotr:rhino_raw",
+    "lotr:rhino_cooked",
+    "lotr:camel_raw",
+    "lotr:camel_cooked",
+    "lotr:man_flesh",
+    "lotr:salted_flesh"
+  ]
+}

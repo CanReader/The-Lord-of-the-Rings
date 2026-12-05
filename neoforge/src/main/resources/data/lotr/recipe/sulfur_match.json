@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "lotr:sulfur",
+    "Y": "minecraft:stick"
+  },
+  "pattern": [
+    "X",
+    "Y"
+  ],
+  "result": {
+    "id": "lotr:sulfur_match",
+    "count": 4
+  }
+}

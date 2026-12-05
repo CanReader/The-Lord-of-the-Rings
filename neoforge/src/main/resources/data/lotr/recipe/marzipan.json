@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:almond",
+    "lotr:almond",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "lotr:marzipan"
+  }
+}

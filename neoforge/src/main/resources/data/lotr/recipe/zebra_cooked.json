@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": "lotr:zebra_raw",
+  "result": {
+    "id": "lotr:zebra_cooked"
+  }
+}

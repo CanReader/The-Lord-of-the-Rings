@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "lotr:tin_ingot",
+    "Y": "#minecraft:planks"
+  },
+  "pattern": [
+    "X",
+    "Y",
+    "X"
+  ],
+  "result": {
+    "count": 2,
+    "id": "lotr:mug"
+  }
+}

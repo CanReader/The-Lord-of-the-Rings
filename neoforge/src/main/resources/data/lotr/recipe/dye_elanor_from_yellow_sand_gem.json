@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:yellow_sand_gem"
+  ],
+  "result": {
+    "id": "lotr:dye_elanor"
+  }
+}
