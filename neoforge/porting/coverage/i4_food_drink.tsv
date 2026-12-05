@@ -1,0 +1,207 @@
+old_field	meta	new_id	status	note
+mug	-	lotr:mug	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks return lotr:mug
+ceramicMug	-	lotr:ceramic_mug	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks do not return this vessel
+gobletGold	-	lotr:goblet_gold	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks do not return this vessel
+gobletSilver	-	lotr:goblet_silver	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks do not return this vessel
+gobletCopper	-	lotr:goblet_copper	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks do not return this vessel
+gobletWood	-	lotr:goblet_wood	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks do not return this vessel
+skullCup	-	lotr:skull_cup	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks do not return this vessel
+wineGlass	-	lotr:wine_glass	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks do not return this vessel
+waterskin	-	lotr:waterskin	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks do not return this vessel
+aleHorn	-	lotr:ale_horn	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks do not return this vessel
+aleHornGold	-	lotr:ale_horn_gold	placeholder	empty vessel item (crafting/remainder); right-click filling with water, milking cows and placing as a mug block not ported; drinks do not return this vessel
+mugWater	-	lotr:mug_water	ported	UseAnim DRINK, returns lotr:mug; always drinkable; no effect
+mugWater	vessels	lotr:mug_water	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugMilk	-	lotr:mug_milk	ported	UseAnim DRINK, returns lotr:mug; always drinkable; clears all effects
+mugMilk	vessels	lotr:mug_milk	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugAle	-	lotr:mug_ale	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugAle	vessels	lotr:mug_ale	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugAle	strengths	lotr:mug_ale	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugChocolate	-	lotr:mug_chocolate	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugChocolate	vessels	lotr:mug_chocolate	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugMiruvor	-	lotr:mug_miruvor	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugMiruvor	vessels	lotr:mug_miruvor	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugMiruvor	strengths	lotr:mug_miruvor	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugOrcDraught	-	lotr:mug_orc_draught	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported); 2 magic damage via LOTRFoodDrink.Drink
+mugOrcDraught	vessels	lotr:mug_orc_draught	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugOrcDraught	strengths	lotr:mug_orc_draught	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugMead	-	lotr:mug_mead	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugMead	vessels	lotr:mug_mead	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugMead	strengths	lotr:mug_mead	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugRedWine	-	lotr:mug_red_wine	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugRedWine	vessels	lotr:mug_red_wine	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugRedWine	strengths	lotr:mug_red_wine	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugCider	-	lotr:mug_cider	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugCider	vessels	lotr:mug_cider	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugCider	strengths	lotr:mug_cider	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugPerry	-	lotr:mug_perry	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugPerry	vessels	lotr:mug_perry	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugPerry	strengths	lotr:mug_perry	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugCherryLiqueur	-	lotr:mug_cherry_liqueur	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugCherryLiqueur	vessels	lotr:mug_cherry_liqueur	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugCherryLiqueur	strengths	lotr:mug_cherry_liqueur	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugRum	-	lotr:mug_rum	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugRum	vessels	lotr:mug_rum	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugRum	strengths	lotr:mug_rum	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugAthelasBrew	-	lotr:mug_athelas_brew	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported); also removes harmful effects
+mugAthelasBrew	vessels	lotr:mug_athelas_brew	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugAthelasBrew	strengths	lotr:mug_athelas_brew	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugDwarvenTonic	-	lotr:mug_dwarven_tonic	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugDwarvenTonic	vessels	lotr:mug_dwarven_tonic	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugDwarvenTonic	strengths	lotr:mug_dwarven_tonic	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugDwarvenAle	-	lotr:mug_dwarven_ale	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugDwarvenAle	vessels	lotr:mug_dwarven_ale	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugDwarvenAle	strengths	lotr:mug_dwarven_ale	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugVodka	-	lotr:mug_vodka	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugVodka	vessels	lotr:mug_vodka	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugVodka	strengths	lotr:mug_vodka	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugMangoJuice	-	lotr:mug_mango_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugMangoJuice	vessels	lotr:mug_mango_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugMapleBeer	-	lotr:mug_maple_beer	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugMapleBeer	vessels	lotr:mug_maple_beer	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugMapleBeer	strengths	lotr:mug_maple_beer	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugAraq	-	lotr:mug_araq	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugAraq	vessels	lotr:mug_araq	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugAraq	strengths	lotr:mug_araq	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugCarrotWine	-	lotr:mug_carrot_wine	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugCarrotWine	vessels	lotr:mug_carrot_wine	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugCarrotWine	strengths	lotr:mug_carrot_wine	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugBananaBeer	-	lotr:mug_banana_beer	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugBananaBeer	vessels	lotr:mug_banana_beer	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugBananaBeer	strengths	lotr:mug_banana_beer	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugMelonLiqueur	-	lotr:mug_melon_liqueur	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugMelonLiqueur	vessels	lotr:mug_melon_liqueur	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugMelonLiqueur	strengths	lotr:mug_melon_liqueur	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugCactusLiqueur	-	lotr:mug_cactus_liqueur	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugCactusLiqueur	vessels	lotr:mug_cactus_liqueur	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugCactusLiqueur	strengths	lotr:mug_cactus_liqueur	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugTorogDraught	-	lotr:mug_torog_draught	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugTorogDraught	vessels	lotr:mug_torog_draught	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugTorogDraught	strengths	lotr:mug_torog_draught	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugBlueberryJuice	-	lotr:mug_blueberry_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugBlueberryJuice	vessels	lotr:mug_blueberry_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugBlackberryJuice	-	lotr:mug_blackberry_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugBlackberryJuice	vessels	lotr:mug_blackberry_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugRaspberryJuice	-	lotr:mug_raspberry_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugRaspberryJuice	vessels	lotr:mug_raspberry_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugCranberryJuice	-	lotr:mug_cranberry_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugCranberryJuice	vessels	lotr:mug_cranberry_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugElderberryJuice	-	lotr:mug_elderberry_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugElderberryJuice	vessels	lotr:mug_elderberry_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugOrangeJuice	-	lotr:mug_orange_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugOrangeJuice	vessels	lotr:mug_orange_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugLemonLiqueur	-	lotr:mug_lemon_liqueur	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugLemonLiqueur	vessels	lotr:mug_lemon_liqueur	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugLemonLiqueur	strengths	lotr:mug_lemon_liqueur	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugLemonade	-	lotr:mug_lemonade	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugLemonade	vessels	lotr:mug_lemonade	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugLimeLiqueur	-	lotr:mug_lime_liqueur	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugLimeLiqueur	vessels	lotr:mug_lime_liqueur	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugLimeLiqueur	strengths	lotr:mug_lime_liqueur	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugTauredainCocoa	-	lotr:mug_tauredain_cocoa	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugTauredainCocoa	vessels	lotr:mug_tauredain_cocoa	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugTauredainCocoa	strengths	lotr:mug_tauredain_cocoa	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugTauredainCure	-	lotr:mug_tauredain_cure	ported	UseAnim DRINK, returns lotr:mug; always drinkable; removes harmful effects
+mugTauredainCure	vessels	lotr:mug_tauredain_cure	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugCornLiquor	-	lotr:mug_corn_liquor	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugCornLiquor	vessels	lotr:mug_corn_liquor	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugCornLiquor	strengths	lotr:mug_corn_liquor	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugAppleJuice	-	lotr:mug_apple_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugAppleJuice	vessels	lotr:mug_apple_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugWhiteWine	-	lotr:mug_white_wine	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugWhiteWine	vessels	lotr:mug_white_wine	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugWhiteWine	strengths	lotr:mug_white_wine	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugRedGrapeJuice	-	lotr:mug_red_grape_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugRedGrapeJuice	vessels	lotr:mug_red_grape_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugWhiteGrapeJuice	-	lotr:mug_white_grape_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugWhiteGrapeJuice	vessels	lotr:mug_white_grape_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugMorgulDraught	-	lotr:mug_morgul_draught	placeholder	drinkable (4/0.4, 3 magic damage) but faction alignment not ported (behaves as for an unaligned player): gives poison 5s instead of Mordor-aligned night vision 300s
+mugMorgulDraught	vessels	lotr:mug_morgul_draught	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugMorgulDraught	strengths	lotr:mug_morgul_draught	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugPlumKvass	-	lotr:mug_plum_kvass	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugPlumKvass	vessels	lotr:mug_plum_kvass	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugPlumKvass	strengths	lotr:mug_plum_kvass	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugTermiteTequila	-	lotr:mug_termite_tequila	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported); 1-in-6 explosion (power 3, no block damage) via LOTRFoodDrink.Drink
+mugTermiteTequila	vessels	lotr:mug_termite_tequila	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugTermiteTequila	strengths	lotr:mug_termite_tequila	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugSourMilk	-	lotr:mug_sour_milk	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugSourMilk	vessels	lotr:mug_sour_milk	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugSourMilk	strengths	lotr:mug_sour_milk	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+mugPomegranateJuice	-	lotr:mug_pomegranate_juice	ported	UseAnim DRINK, returns lotr:mug; needs hunger
+mugPomegranateJuice	vessels	lotr:mug_pomegranate_juice	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugPomegranateWine	-	lotr:mug_pomegranate_wine	ported	UseAnim DRINK, returns lotr:mug; moderate-strength values; alcohol nausea chance/duration from alcoholicity (tolerance not ported)
+mugPomegranateWine	vessels	lotr:mug_pomegranate_wine	placeholder	vessel variants not ported (ceramic mug, goblets, skull cup, wine glass, bottle, waterskin, ale horns)
+mugPomegranateWine	strengths	lotr:mug_pomegranate_wine	placeholder	brew strength variants (weak/light/strong/potent) not ported; moderate (x1.0) used
+maggotyBread	-	lotr:maggoty_bread	ported	FoodProperties from old values; hunger 20s at 40%
+lionRaw	-	lotr:lion_raw	ported	FoodProperties from old values
+lionCooked	-	lotr:lion_cooked	ported	FoodProperties from old values
+zebraRaw	-	lotr:zebra_raw	ported	FoodProperties from old values
+zebraCooked	-	lotr:zebra_cooked	ported	FoodProperties from old values
+rhinoRaw	-	lotr:rhino_raw	ported	FoodProperties from old values
+rhinoCooked	-	lotr:rhino_cooked	ported	FoodProperties from old values
+camelRaw	-	lotr:camel_raw	ported	FoodProperties from old values
+camelCooked	-	lotr:camel_cooked	ported	FoodProperties from old values
+hobbitPancakeMapleSyrup	-	lotr:hobbit_pancake_maple_syrup	ported	FoodProperties from old values
+grapeRed	-	lotr:grape_red	ported	FoodProperties from old values
+grapeWhite	-	lotr:grape_white	ported	FoodProperties from old values
+marzipanChocolate	-	lotr:marzipan_chocolate	ported	FoodProperties from old values
+pomegranate	-	lotr:pomegranate	ported	FoodProperties from old values
+saltedFlesh	-	lotr:salted_flesh	ported	FoodProperties from old values
+raisins	-	lotr:raisins	ported	FoodProperties from old values
+mushroomPie	-	lotr:mushroom_pie	ported	FoodProperties from old values
+rabbitStew	-	lotr:rabbit_stew	ported	FoodProperties from old values; stew, returns bowl
+mapleSyrup	-	lotr:maple_syrup	ported	FoodProperties from old values; stew, returns bowl
+torogStew	-	lotr:torog_stew	ported	FoodProperties from old values; stew, returns bowl
+leekSoup	-	lotr:leek_soup	ported	FoodProperties from old values; stew, returns bowl
+melonSoup	-	lotr:melon_soup	ported	FoodProperties from old values; stew, returns bowl
+lembas	-	lotr:lembas	existing	registered by LOTRFood
+gammon	-	lotr:gammon	existing	registered by LOTRFood
+appleGreen	-	lotr:apple_green	existing	registered by LOTRFood
+pear	-	lotr:pear	existing	registered by LOTRFood
+cherry	-	lotr:cherry	existing	registered by LOTRFood
+mallornNut	-	lotr:mallorn_nut	existing	registered by LOTRFood
+rabbitRaw	-	lotr:rabbit_raw	existing	registered by LOTRFood
+rabbitCooked	-	lotr:rabbit_cooked	existing	registered by LOTRFood
+hobbitPancake	-	lotr:hobbit_pancake	existing	registered by LOTRFood
+mango	-	lotr:mango	existing	registered by LOTRFood
+bananaBread	-	lotr:banana_bread	existing	registered by LOTRFood
+cram	-	lotr:cram	existing	registered by LOTRFood
+lemon	-	lotr:lemon	existing	registered by LOTRFood
+orange	-	lotr:orange	existing	registered by LOTRFood
+lime	-	lotr:lime	existing	registered by LOTRFood
+corn	-	lotr:corn	existing	registered by LOTRFood
+cornCooked	-	lotr:corn_cooked	existing	registered by LOTRFood
+cornBread	-	lotr:corn_bread	existing	registered by LOTRFood
+olive	-	lotr:olive	existing	registered by LOTRFood
+almond	-	lotr:almond	existing	registered by LOTRFood
+plum	-	lotr:plum	existing	registered by LOTRFood
+chestnutRoast	-	lotr:chestnut_roast	existing	registered by LOTRFood
+turnipCooked	-	lotr:turnip_cooked	existing	registered by LOTRFood
+marzipan	-	lotr:marzipan	existing	registered by LOTRFood
+yamRoast	-	lotr:yam_roast	existing	registered by LOTRFood
+muttonRaw	-	lotr:mutton_raw	existing	registered by LOTRFood
+muttonCooked	-	lotr:mutton_cooked	existing	registered by LOTRFood
+deerRaw	-	lotr:deer_raw	existing	registered by LOTRFood
+deerCooked	-	lotr:deer_cooked	existing	registered by LOTRFood
+oliveBread	-	lotr:olive_bread	existing	registered by LOTRFood
+entDraught	0	lotr:ent_draught_green	ported	UseAnim DRINK, returns bowl; Fangorn alignment<0 poison check not ported
+entDraught	1	lotr:ent_draught_brown	ported	UseAnim DRINK, returns bowl; Fangorn alignment<0 poison check not ported
+entDraught	2	lotr:ent_draught_gold	placeholder	drinkable (no effect), returns bowl; right-click on a sapling to summon a Huorn (entity + Fangorn alignment 500) not ported
+entDraught	3	lotr:ent_draught_yellow	ported	UseAnim DRINK, returns bowl; Fangorn alignment<0 poison check not ported
+entDraught	4	lotr:ent_draught_red	ported	UseAnim DRINK, returns bowl; Fangorn alignment<0 poison check not ported
+entDraught	5	lotr:ent_draught_silver	ported	UseAnim DRINK, returns bowl; Fangorn alignment<0 poison check not ported
+entDraught	6	lotr:ent_draught_blue	ported	UseAnim DRINK, returns bowl; Fangorn alignment<0 poison check not ported
+daleCracker	0	lotr:dale_cracker_red	placeholder	plain item; opening (40-tick use, gives DALE_CRACKER chest loot) not ported
+daleCracker	4096	lotr:dale_cracker_red	placeholder	unsealed (empty) state and custom-fill sealing GUI not ported; same item as sealed
+daleCracker	1	lotr:dale_cracker_blue	placeholder	plain item; opening (40-tick use, gives DALE_CRACKER chest loot) not ported
+daleCracker	4097	lotr:dale_cracker_blue	placeholder	unsealed (empty) state and custom-fill sealing GUI not ported; same item as sealed
+daleCracker	2	lotr:dale_cracker_green	placeholder	plain item; opening (40-tick use, gives DALE_CRACKER chest loot) not ported
+daleCracker	4098	lotr:dale_cracker_green	placeholder	unsealed (empty) state and custom-fill sealing GUI not ported; same item as sealed
+daleCracker	3	lotr:dale_cracker_silver	placeholder	plain item; opening (40-tick use, gives DALE_CRACKER chest loot) not ported
+daleCracker	4099	lotr:dale_cracker_silver	placeholder	unsealed (empty) state and custom-fill sealing GUI not ported; same item as sealed
+daleCracker	4	lotr:dale_cracker_gold	placeholder	plain item; opening (40-tick use, gives DALE_CRACKER chest loot) not ported
+daleCracker	4100	lotr:dale_cracker_gold	placeholder	unsealed (empty) state and custom-fill sealing GUI not ported; same item as sealed
+bottlePoison	-	lotr:bottle_poison	placeholder	drinkable, returns glass bottle; LOTR killing poison replaced by vanilla poison 15s (cannot kill); poisoning drinks/weapons not ported
+chestnut	-	lotr:chestnut	placeholder	plain item (stack 16), smelts to chestnut_roast; throwing as LOTREntityConker projectile + dispenser behaviour not ported
+manFlesh	-	lotr:man_flesh	placeholder	edible: hunger 30s, no nutrition (unaligned behaviour); orc/troll-aligned 6/0.6 food needs faction alignment, not ported
+salt	-	lotr:salt	placeholder	plain item; right-click salting of grass/dirt/farmland/mud into coarse dirt not ported

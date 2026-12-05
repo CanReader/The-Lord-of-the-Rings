@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": [
+      "lotr:rhino_horn",
+      "lotr:kine_araw_horn",
+      "lotr:horn"
+    ],
+    "Y": "minecraft:gold_ingot"
+  },
+  "pattern": [
+    "X",
+    "Y"
+  ],
+  "result": {
+    "id": "lotr:ale_horn_gold"
+  }
+}

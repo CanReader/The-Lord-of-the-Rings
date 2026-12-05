@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.3,
+  "ingredient": [
+    "lotr:grape_red",
+    "lotr:grape_white"
+  ],
+  "result": {
+    "id": "lotr:raisins"
+  }
+}
