@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "lotr:block/black_iris_bottom"
+    },
+    "half=upper": {
+      "model": "lotr:block/black_iris_top"
+    }
+  }
+}
