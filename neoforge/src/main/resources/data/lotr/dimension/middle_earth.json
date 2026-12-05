@@ -1,0 +1,10 @@
+{
+  "type": "lotr:middle_earth",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "lotr:middle_earth"
+    },
+    "settings": "lotr:middle_earth"
+  }
+}

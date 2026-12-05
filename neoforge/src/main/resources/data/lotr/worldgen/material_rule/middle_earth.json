@@ -1,0 +1,2056 @@
+{
+  "type": "minecraft:sequence",
+  "sequence": [
+    "minecraft:bedrock_floor",
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:angmar_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 116
+                },
+                "surface_depth_multiplier": 4
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:snow_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 96
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:blue_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 96
+                },
+                "surface_depth_multiplier": 4
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:snow_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 76
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "lotr:blue_rock"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:erebor"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 186
+                },
+                "surface_depth_multiplier": 4
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:snow_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 86
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:forodwaith_mountains",
+          "lotr:forodwaith_glacier"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 86
+                },
+                "surface_depth_multiplier": 4
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:snow_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 56
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:grey_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 136
+                },
+                "surface_depth_multiplier": 4
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:snow_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 96
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:mirkwood_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 136
+                },
+                "surface_depth_multiplier": 4
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:snow_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 106
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:misty_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 106
+                },
+                "surface_depth_multiplier": 4
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:snow_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 76
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:wind_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 136
+                },
+                "surface_depth_multiplier": 4
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:snow_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 96
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:far_harad_jungle_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 106
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:harad_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 86
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:tolfalas"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 76
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:white_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 86
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "lotr:gondor_rock"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:red_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 96
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "lotr:red_rock"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:y_above",
+              "add_stone_depth": false,
+              "anchor": {
+                "absolute": 90
+              },
+              "surface_depth_multiplier": 4
+            },
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:stone_depth",
+                "add_surface_depth": true,
+                "offset": 2,
+                "secondary_depth_range": 0,
+                "surface_type": "floor"
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:red_sand"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:river",
+          "lotr:rohan",
+          "lotr:misty_mountains",
+          "lotr:shire",
+          "lotr:shire_woodlands",
+          "lotr:gondor",
+          "lotr:white_mountains",
+          "lotr:lothlorien",
+          "lotr:celebrant",
+          "lotr:iron_hills",
+          "lotr:dead_marshes",
+          "lotr:trollshaws",
+          "lotr:woodland_realm",
+          "lotr:mirkwood_corrupted",
+          "lotr:rohan_uruk_highlands",
+          "lotr:emyn_muil",
+          "lotr:ithilien",
+          "lotr:pelargir",
+          "lotr:lone_lands",
+          "lotr:lone_lands_hills",
+          "lotr:dunland",
+          "lotr:fangorn",
+          "lotr:angle",
+          "lotr:ettenmoors",
+          "lotr:old_forest",
+          "lotr:harondor",
+          "lotr:eriador",
+          "lotr:eriador_downs",
+          "lotr:eryn_vorn",
+          "lotr:grey_mountains",
+          "lotr:midgewater",
+          "lotr:brown_lands",
+          "lotr:ocean",
+          "lotr:anduin_hills",
+          "lotr:meneltarma",
+          "lotr:gladden_fields",
+          "lotr:lothlorien_edge",
+          "lotr:forodwaith",
+          "lotr:enedwaith",
+          "lotr:angmar",
+          "lotr:eregion",
+          "lotr:lindon",
+          "lotr:lindon_woodlands",
+          "lotr:east_bight",
+          "lotr:blue_mountains",
+          "lotr:mirkwood_mountains",
+          "lotr:wilderland",
+          "lotr:dagorlad",
+          "lotr:nurn",
+          "lotr:nurnen",
+          "lotr:nurn_marshes",
+          "lotr:adornland",
+          "lotr:angmar_mountains",
+          "lotr:anduin_mouth",
+          "lotr:entwash_mouth",
+          "lotr:dor_en_ernil",
+          "lotr:dor_en_ernil_hills",
+          "lotr:fangorn_wasteland",
+          "lotr:rohan_woodlands",
+          "lotr:gondor_woodlands",
+          "lotr:lake",
+          "lotr:lindon_coast",
+          "lotr:barrow_downs",
+          "lotr:long_marshes",
+          "lotr:fangorn_clearing",
+          "lotr:ithilien_hills",
+          "lotr:ithilien_wasteland",
+          "lotr:nindalf",
+          "lotr:coldfells",
+          "lotr:nan_curunir",
+          "lotr:white_downs",
+          "lotr:swanfleet",
+          "lotr:pelennor",
+          "lotr:minhiriath",
+          "lotr:erebor",
+          "lotr:mirkwood_north",
+          "lotr:woodland_realm_hills",
+          "lotr:pinnath_gelin",
+          "lotr:island",
+          "lotr:forodwaith_mountains",
+          "lotr:misty_mountains_foothills",
+          "lotr:grey_mountains_foothills",
+          "lotr:blue_mountains_foothills",
+          "lotr:tundra",
+          "lotr:taiga",
+          "lotr:breeland",
+          "lotr:chetwood",
+          "lotr:forodwaith_glacier",
+          "lotr:white_mountains_foothills",
+          "lotr:beach",
+          "lotr:beach_gravel",
+          "lotr:near_harad",
+          "lotr:far_harad",
+          "lotr:harad_mountains",
+          "lotr:umbar",
+          "lotr:far_harad_jungle",
+          "lotr:umbar_hills",
+          "lotr:near_harad_hills",
+          "lotr:far_harad_jungle_lake",
+          "lotr:lostladen",
+          "lotr:far_harad_forest",
+          "lotr:near_harad_fertile",
+          "lotr:pertorogwaith",
+          "lotr:umbar_forest",
+          "lotr:far_harad_jungle_edge",
+          "lotr:tauredain_clearing",
+          "lotr:gulf_harad",
+          "lotr:dorwinion_hills",
+          "lotr:tolfalas",
+          "lotr:lebennin",
+          "lotr:rhun",
+          "lotr:rhun_forest",
+          "lotr:red_mountains",
+          "lotr:red_mountains_foothills",
+          "lotr:dol_guldur",
+          "lotr:near_harad_semi_desert",
+          "lotr:far_harad_arid",
+          "lotr:far_harad_arid_hills",
+          "lotr:far_harad_swamp",
+          "lotr:far_harad_cloud_forest",
+          "lotr:far_harad_bushland",
+          "lotr:far_harad_bushland_hills",
+          "lotr:far_harad_mangrove",
+          "lotr:near_harad_fertile_forest",
+          "lotr:anduin_vale",
+          "lotr:wold",
+          "lotr:shire_moors",
+          "lotr:shire_marshes",
+          "lotr:near_harad_red_desert",
+          "lotr:far_harad_volcano",
+          "lotr:morgul_vale",
+          "lotr:dale",
+          "lotr:dorwinion",
+          "lotr:tower_hills",
+          "lotr:gulf_harad_forest",
+          "lotr:wilderland_north",
+          "lotr:forodwaith_coast",
+          "lotr:far_harad_coast",
+          "lotr:near_harad_riverbank",
+          "lotr:lossarnach",
+          "lotr:imloth_melui",
+          "lotr:near_harad_oasis",
+          "lotr:beach_white",
+          "lotr:harnedor",
+          "lotr:lamedon",
+          "lotr:lamedon_hills",
+          "lotr:blackroot_vale",
+          "lotr:andrast",
+          "lotr:pukel",
+          "lotr:rhun_land",
+          "lotr:rhun_land_steppe",
+          "lotr:rhun_land_hills",
+          "lotr:rhun_red_forest",
+          "lotr:rhun_island",
+          "lotr:rhun_island_forest",
+          "lotr:last_desert",
+          "lotr:wind_mountains",
+          "lotr:wind_mountains_foothills",
+          "lotr:rivendell",
+          "lotr:rivendell_hills",
+          "lotr:far_harad_jungle_mountains",
+          "lotr:half_troll_forest",
+          "lotr:far_harad_kanuka"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:condition",
+        "if_true": {
+          "type": "minecraft:stone_depth",
+          "add_surface_depth": true,
+          "offset": 2,
+          "secondary_depth_range": 0,
+          "surface_type": "floor"
+        },
+        "then_run": {
+          "type": "minecraft:sequence",
+          "sequence": [
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 150
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "minecraft:surface",
+                  "min_threshold": 0.0,
+                  "max_threshold": 10.0
+                },
+                "then_run": {
+                  "type": "minecraft:block",
+                  "result_state": "minecraft:stone"
+                }
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 140
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "minecraft:surface",
+                  "min_threshold": 0.1,
+                  "max_threshold": 10.0
+                },
+                "then_run": {
+                  "type": "minecraft:block",
+                  "result_state": "minecraft:stone"
+                }
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 130
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "minecraft:surface",
+                  "min_threshold": 0.2,
+                  "max_threshold": 10.0
+                },
+                "then_run": {
+                  "type": "minecraft:block",
+                  "result_state": "minecraft:stone"
+                }
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 120
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "minecraft:surface",
+                  "min_threshold": 0.3,
+                  "max_threshold": 10.0
+                },
+                "then_run": {
+                  "type": "minecraft:block",
+                  "result_state": "minecraft:stone"
+                }
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 110
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "minecraft:surface",
+                  "min_threshold": 0.4,
+                  "max_threshold": 10.0
+                },
+                "then_run": {
+                  "type": "minecraft:block",
+                  "result_state": "minecraft:stone"
+                }
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 100
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "minecraft:surface",
+                  "min_threshold": 0.5,
+                  "max_threshold": 10.0
+                },
+                "then_run": {
+                  "type": "minecraft:block",
+                  "result_state": "minecraft:stone"
+                }
+              }
+            },
+            {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 90
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "minecraft:surface",
+                  "min_threshold": 0.6,
+                  "max_threshold": 10.0
+                },
+                "then_run": {
+                  "type": "minecraft:block",
+                  "result_state": "minecraft:stone"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:river",
+          "lotr:misty_mountains",
+          "lotr:shire",
+          "lotr:shire_woodlands",
+          "lotr:lothlorien",
+          "lotr:celebrant",
+          "lotr:iron_hills",
+          "lotr:dead_marshes",
+          "lotr:trollshaws",
+          "lotr:woodland_realm",
+          "lotr:mirkwood_corrupted",
+          "lotr:lone_lands",
+          "lotr:lone_lands_hills",
+          "lotr:dunland",
+          "lotr:fangorn",
+          "lotr:angle",
+          "lotr:ettenmoors",
+          "lotr:old_forest",
+          "lotr:harondor",
+          "lotr:eriador",
+          "lotr:eriador_downs",
+          "lotr:eryn_vorn",
+          "lotr:grey_mountains",
+          "lotr:midgewater",
+          "lotr:brown_lands",
+          "lotr:ocean",
+          "lotr:anduin_hills",
+          "lotr:meneltarma",
+          "lotr:gladden_fields",
+          "lotr:lothlorien_edge",
+          "lotr:enedwaith",
+          "lotr:angmar",
+          "lotr:eregion",
+          "lotr:lindon",
+          "lotr:lindon_woodlands",
+          "lotr:east_bight",
+          "lotr:blue_mountains",
+          "lotr:mirkwood_mountains",
+          "lotr:wilderland",
+          "lotr:nurn",
+          "lotr:nurnen",
+          "lotr:nurn_marshes",
+          "lotr:angmar_mountains",
+          "lotr:fangorn_wasteland",
+          "lotr:lake",
+          "lotr:barrow_downs",
+          "lotr:long_marshes",
+          "lotr:fangorn_clearing",
+          "lotr:nindalf",
+          "lotr:coldfells",
+          "lotr:nan_curunir",
+          "lotr:swanfleet",
+          "lotr:minhiriath",
+          "lotr:erebor",
+          "lotr:mirkwood_north",
+          "lotr:woodland_realm_hills",
+          "lotr:island",
+          "lotr:misty_mountains_foothills",
+          "lotr:grey_mountains_foothills",
+          "lotr:blue_mountains_foothills",
+          "lotr:tundra",
+          "lotr:taiga",
+          "lotr:breeland",
+          "lotr:chetwood",
+          "lotr:far_harad",
+          "lotr:harad_mountains",
+          "lotr:umbar",
+          "lotr:umbar_hills",
+          "lotr:lostladen",
+          "lotr:far_harad_forest",
+          "lotr:near_harad_fertile",
+          "lotr:pertorogwaith",
+          "lotr:umbar_forest",
+          "lotr:far_harad_jungle_edge",
+          "lotr:gulf_harad",
+          "lotr:tolfalas",
+          "lotr:rhun",
+          "lotr:rhun_forest",
+          "lotr:red_mountains",
+          "lotr:red_mountains_foothills",
+          "lotr:dol_guldur",
+          "lotr:far_harad_arid",
+          "lotr:far_harad_arid_hills",
+          "lotr:far_harad_swamp",
+          "lotr:far_harad_cloud_forest",
+          "lotr:far_harad_bushland",
+          "lotr:far_harad_bushland_hills",
+          "lotr:near_harad_fertile_forest",
+          "lotr:anduin_vale",
+          "lotr:shire_moors",
+          "lotr:shire_marshes",
+          "lotr:morgul_vale",
+          "lotr:dale",
+          "lotr:tower_hills",
+          "lotr:gulf_harad_forest",
+          "lotr:wilderland_north",
+          "lotr:near_harad_riverbank",
+          "lotr:near_harad_oasis",
+          "lotr:harnedor",
+          "lotr:pukel",
+          "lotr:rhun_land",
+          "lotr:rhun_land_steppe",
+          "lotr:rhun_land_hills",
+          "lotr:rhun_red_forest",
+          "lotr:rhun_island",
+          "lotr:rhun_island_forest",
+          "lotr:wind_mountains",
+          "lotr:wind_mountains_foothills",
+          "lotr:rivendell",
+          "lotr:half_troll_forest",
+          "lotr:far_harad_kanuka"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:grass_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:dirt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:rohan",
+          "lotr:rohan_uruk_highlands",
+          "lotr:adornland",
+          "lotr:rohan_woodlands",
+          "lotr:wold"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:grass_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:dirt"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 11,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "lotr:rohan_rock"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:mordor",
+          "lotr:mordor_mountains",
+          "lotr:nan_ungol",
+          "lotr:udun",
+          "lotr:gorgoroth"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "lotr:mordor_rock"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "lotr:mordor_rock"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:gondor",
+          "lotr:white_mountains",
+          "lotr:ithilien",
+          "lotr:pelargir",
+          "lotr:anduin_mouth",
+          "lotr:entwash_mouth",
+          "lotr:dor_en_ernil",
+          "lotr:dor_en_ernil_hills",
+          "lotr:gondor_woodlands",
+          "lotr:ithilien_hills",
+          "lotr:ithilien_wasteland",
+          "lotr:pelennor",
+          "lotr:pinnath_gelin",
+          "lotr:white_mountains_foothills",
+          "lotr:lebennin",
+          "lotr:lossarnach",
+          "lotr:imloth_melui",
+          "lotr:lamedon",
+          "lotr:lamedon_hills",
+          "lotr:blackroot_vale",
+          "lotr:andrast"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:grass_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:dirt"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 11,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "lotr:gondor_rock"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:emyn_muil",
+          "lotr:lindon_coast",
+          "lotr:far_harad_volcano",
+          "lotr:forodwaith_coast",
+          "lotr:far_harad_coast"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:stone"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:stone"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:forodwaith",
+          "lotr:forodwaith_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:snow_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:dirt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:dagorlad",
+          "lotr:eastern_desolation"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "lotr:mordor_dirt"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "lotr:mordor_dirt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:white_downs",
+          "lotr:dorwinion_hills",
+          "lotr:rivendell_hills"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:grass_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "lotr:chalk"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:forodwaith_glacier"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:ice"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:ice"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:beach",
+          "lotr:near_harad",
+          "lotr:near_harad_hills",
+          "lotr:near_harad_semi_desert",
+          "lotr:last_desert"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:sand"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:sand"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 13,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:sandstone"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:beach_gravel"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:gravel"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:gravel"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:far_harad_jungle",
+          "lotr:far_harad_jungle_lake",
+          "lotr:tauredain_clearing",
+          "lotr:far_harad_jungle_mountains"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "lotr:jungle_grass"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "lotr:jungle_mud"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:far_harad_mangrove"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:sand"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:dirt"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:near_harad_red_desert"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:red_sand"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:red_sand"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 13,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:red_sandstone"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:dorwinion"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "minecraft:grass_block"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "minecraft:dirt"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 9,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "lotr:chalk"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:beach_white"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": "minecraft:on_floor",
+            "then_run": {
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:y_above",
+                "add_stone_depth": false,
+                "anchor": {
+                  "absolute": 62
+                },
+                "surface_depth_multiplier": 0
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "lotr:white_sand"
+              }
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 2,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "lotr:white_sand"
+            }
+          },
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:stone_depth",
+              "add_surface_depth": true,
+              "offset": 13,
+              "secondary_depth_range": 0,
+              "surface_type": "floor"
+            },
+            "then_run": {
+              "type": "minecraft:block",
+              "result_state": "lotr:white_sandstone"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": [
+          "lotr:mordor",
+          "lotr:mordor_mountains",
+          "lotr:nurn",
+          "lotr:nurnen",
+          "lotr:nurn_marshes",
+          "lotr:nan_ungol",
+          "lotr:udun",
+          "lotr:gorgoroth",
+          "lotr:morgul_vale",
+          "lotr:eastern_desolation"
+        ]
+      },
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": "lotr:mordor_rock"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "attributes": {
+    "minecraft:visual/sky_color": "#78a8ff"
+  },
+  "carvers": [],
+  "downfall": 0.9,
+  "effects": {
+    "water_color": "#2c90ac"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "lotr:ore_amber",
+      "lotr:ore_amethyst",
+      "lotr:ore_copper",
+      "lotr:ore_diamond",
+      "lotr:ore_emerald",
+      "lotr:ore_opal",
+      "lotr:ore_ruby",
+      "lotr:ore_salt",
+      "lotr:ore_saltpeter",
+      "lotr:ore_sapphire",
+      "lotr:ore_silver",
+      "lotr:ore_sulfur",
+      "lotr:ore_tin",
+      "lotr:ore_topaz"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": true,
+  "temperature": 0.9
+}
