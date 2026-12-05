@@ -1,0 +1,19 @@
+{
+  "type": "lotr:alloy_forge",
+  "forges": [
+    "lotr:orc_forge"
+  ],
+  "input": [
+    "minecraft:iron_ore",
+    "minecraft:deepslate_iron_ore",
+    "minecraft:raw_iron",
+    "minecraft:iron_ingot"
+  ],
+  "alloy": [
+    "minecraft:coal",
+    "minecraft:charcoal"
+  ],
+  "result": {
+    "id": "lotr:uruk_steel_ingot"
+  }
+}

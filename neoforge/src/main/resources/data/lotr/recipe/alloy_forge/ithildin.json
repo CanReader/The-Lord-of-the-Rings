@@ -1,0 +1,14 @@
+{
+  "type": "lotr:alloy_forge",
+  "forges": [
+    "lotr:elven_forge"
+  ],
+  "input": [
+    "lotr:ore_silver",
+    "lotr:silver_ingot"
+  ],
+  "alloy": "lotr:mithril_nugget",
+  "result": {
+    "id": "lotr:ithildin"
+  }
+}

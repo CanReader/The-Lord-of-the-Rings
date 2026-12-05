@@ -1,0 +1,16 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:unsmeltery",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "lotr:legs_tauredain_gold"
+  }
+}

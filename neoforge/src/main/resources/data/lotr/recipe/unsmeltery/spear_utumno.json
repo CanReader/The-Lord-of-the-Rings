@@ -1,0 +1,17 @@
+{
+  "type": "lotr:faction_shaped",
+  "table": "lotr:unsmeltery",
+  "category": "equipment",
+  "pattern": [
+    "  X",
+    " Y ",
+    "Y  "
+  ],
+  "key": {
+    "X": "lotr:orc_steel_ingot",
+    "Y": "minecraft:stick"
+  },
+  "result": {
+    "id": "lotr:spear_utumno"
+  }
+}

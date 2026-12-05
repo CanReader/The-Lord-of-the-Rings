@@ -1,0 +1,15 @@
+{
+  "type": "lotr:alloy_forge",
+  "forges": [
+    "lotr:orc_forge"
+  ],
+  "input": [
+    "lotr:ore_morgul_iron",
+    "lotr:ore_morgul_iron_mordor",
+    "lotr:orc_steel_ingot"
+  ],
+  "alloy": "lotr:naurite",
+  "result": {
+    "id": "lotr:black_uruk_steel_ingot"
+  }
+}
