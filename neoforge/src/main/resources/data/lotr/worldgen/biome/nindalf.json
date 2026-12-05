@@ -1,0 +1,44 @@
+{
+  "attributes": {
+    "minecraft:visual/sky_color": "#898758",
+    "minecraft:visual/fog_color": "#4b5558",
+    "minecraft:visual/cloud_color": "#cc7d7d64"
+  },
+  "carvers": [],
+  "downfall": 1.0,
+  "effects": {
+    "water_color": "#303526",
+    "grass_color": "#6c704b",
+    "foliage_color": "#6b7045"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "lotr:ore_amber",
+      "lotr:ore_amethyst",
+      "lotr:ore_copper",
+      "lotr:ore_diamond",
+      "lotr:ore_emerald",
+      "lotr:ore_opal",
+      "lotr:ore_ruby",
+      "lotr:ore_salt",
+      "lotr:ore_saltpeter",
+      "lotr:ore_sapphire",
+      "lotr:ore_silver",
+      "lotr:ore_sulfur",
+      "lotr:ore_tin",
+      "lotr:ore_topaz"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": true,
+  "temperature": 0.4
+}
