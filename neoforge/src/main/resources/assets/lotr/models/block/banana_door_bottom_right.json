@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_right",
+  "textures": {
+    "bottom": "lotr:block/door_banana_lower",
+    "top": "lotr:block/door_banana_upper"
+  }
+}
