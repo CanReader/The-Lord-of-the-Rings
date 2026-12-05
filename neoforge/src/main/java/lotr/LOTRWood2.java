@@ -4,18 +4,12 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.function.Function;
 import java.util.function.UnaryOperator;
-import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.Identifier;
-import net.minecraft.resources.ResourceKey;
-import net.minecraft.util.random.WeightedList;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.BushBlock;
 import net.minecraft.world.level.block.CarpetBlock;
 import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
-import net.minecraft.world.level.block.SaplingBlock;
 import net.minecraft.world.level.block.SoundType;
-import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.sounds.AmbientLeavesBlockSoundPlayer;
 import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 import net.minecraft.world.level.material.PushReaction;
@@ -45,10 +39,7 @@ public class LOTRWood2 {
             block(n + "_leaves", p -> new LeavesBlock(AmbientLeavesBlockSoundPlayer.noAmbientSound(), p),
                     p -> p.strength(0.2f).sound(SoundType.GRASS).noOcclusion().isSuffocating((s, l, pos) -> false)
                             .isViewBlocking((s, l, pos, a) -> false).ignitedByLava().pushReaction(PushReaction.POPPED));
-            var key = ResourceKey.create(Registries.FEATURE, Identifier.fromNamespaceAndPath(LOTR.MODID, n + "_tree"));
-            // grower names are one global map and vanilla already uses "cherry" and "mangrove"
-            var grower = new TreeGrower("lotr_" + n, WeightedList.of(key), WeightedList.of(), WeightedList.of(), key);
-            block(n + "_sapling", p -> new SaplingBlock(grower, p) {},
+            block(n + "_sapling", p -> new LOTRTreesSapling(n, p),
                     p -> p.noCollision().randomTicks().instabreak().sound(SoundType.GRASS).pushReaction(PushReaction.POPPED));
             fallen(n);
         }

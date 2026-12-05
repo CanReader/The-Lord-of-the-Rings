@@ -1,14 +1,8 @@
 package lotr;
 
-import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.Identifier;
-import net.minecraft.resources.ResourceKey;
-import net.minecraft.util.random.WeightedList;
 import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
-import net.minecraft.world.level.block.SaplingBlock;
 import net.minecraft.world.level.block.SoundType;
-import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.sounds.AmbientLeavesBlockSoundPlayer;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.PushReaction;
@@ -35,9 +29,7 @@ public class LOTRWood {
                     p -> p.strength(0.2f).sound(SoundType.GRASS).noOcclusion().isSuffocating((s, l, pos) -> false)
                             .isViewBlocking((s, l, pos, a) -> false).ignitedByLava().pushReaction(PushReaction.POPPED));
             ITEMS.registerSimpleBlockItem(n + "_leaves", leaves);
-            var key = ResourceKey.create(Registries.FEATURE, Identifier.fromNamespaceAndPath(LOTR.MODID, n + "_tree"));
-            var grower = new TreeGrower(n, WeightedList.of(key), WeightedList.of(), WeightedList.of(), key);
-            var sapling = BLOCKS.registerBlock(n + "_sapling", p -> new SaplingBlock(grower, p) {},
+            var sapling = BLOCKS.registerBlock(n + "_sapling", p -> new LOTRTreesSapling(n, p),
                     p -> p.noCollision().randomTicks().instabreak().sound(SoundType.GRASS).pushReaction(PushReaction.POPPED));
             ITEMS.registerSimpleBlockItem(n + "_sapling", sapling);
         }

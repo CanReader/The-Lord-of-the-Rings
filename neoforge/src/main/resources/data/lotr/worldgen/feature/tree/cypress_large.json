@@ -1,0 +1,6 @@
+{
+  "type": "lotr:cypress",
+  "options": [
+    "large"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "type": "lotr:fangorn",
+  "wood": "lotr:mahogany_log",
+  "leaves": "lotr:mahogany_leaves",
+  "height_factor": 1.5
+}

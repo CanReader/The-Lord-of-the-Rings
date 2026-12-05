@@ -1,0 +1,10 @@
+{
+  "type": "lotr:palm",
+  "wood": "lotr:date_palm_log",
+  "leaves": "lotr:date_palm_leaves",
+  "min_height": 5,
+  "max_height": 8,
+  "options": [
+    "dates"
+  ]
+}

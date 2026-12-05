@@ -1,0 +1,6 @@
+{
+  "type": "lotr:olive",
+  "min_height": 5,
+  "max_height": 8,
+  "extra_trunk_width": 1
+}

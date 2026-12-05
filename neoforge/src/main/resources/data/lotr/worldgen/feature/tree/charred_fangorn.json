@@ -1,0 +1,8 @@
+{
+  "type": "lotr:fangorn",
+  "wood": "lotr:charred_log",
+  "leaves": "minecraft:air",
+  "options": [
+    "no_leaves"
+  ]
+}
