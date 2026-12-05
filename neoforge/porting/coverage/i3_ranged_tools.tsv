@@ -1,0 +1,96 @@
+old_field	meta	new_id	status	note
+shovelBronze	-	shovel_bronze	ported	recipe ported
+pickaxeBronze	-	pickaxe_bronze	ported	recipe ported
+axeBronze	-	axe_bronze	ported	recipe ported
+hoeBronze	-	hoe_bronze	ported	recipe ported
+shovelMallorn	-	shovel_mallorn	ported	recipe skipped: faction crafting table; old mallorn material had no repair item (empty lotr:repairs_mallorn tag)
+pickaxeMallorn	-	pickaxe_mallorn	ported	recipe skipped: faction crafting table; old mallorn material had no repair item (empty lotr:repairs_mallorn tag)
+axeMallorn	-	axe_mallorn	ported	recipe skipped: faction crafting table; old mallorn material had no repair item (empty lotr:repairs_mallorn tag)
+hoeMallorn	-	hoe_mallorn	ported	recipe skipped: faction crafting table; old mallorn material had no repair item (empty lotr:repairs_mallorn tag)
+shovelElven	-	shovel_elven	ported	recipe skipped: faction crafting table
+pickaxeElven	-	pickaxe_elven	ported	recipe skipped: faction crafting table
+axeElven	-	axe_elven	ported	recipe skipped: faction crafting table
+hoeElven	-	hoe_elven	ported	recipe skipped: faction crafting table
+shovelDwarven	-	shovel_dwarven	ported	recipe skipped: faction crafting table
+pickaxeDwarven	-	pickaxe_dwarven	ported	recipe skipped: faction crafting table
+axeDwarven	-	axe_dwarven	ported	recipe skipped: faction crafting table
+hoeDwarven	-	hoe_dwarven	ported	recipe skipped: faction crafting table
+shovelOrc	-	shovel_orc	ported	recipe skipped: faction crafting table
+pickaxeOrc	-	pickaxe_orc	ported	recipe skipped: faction crafting table
+axeOrc	-	axe_orc	ported	recipe skipped: faction crafting table
+hoeOrc	-	hoe_orc	ported	recipe skipped: faction crafting table
+shovelUruk	-	shovel_uruk	ported	recipe skipped: faction crafting table
+pickaxeUruk	-	pickaxe_uruk	ported	recipe skipped: faction crafting table
+axeUruk	-	axe_uruk	ported	recipe skipped: faction crafting table
+hoeUruk	-	hoe_uruk	ported	recipe skipped: faction crafting table
+shovelWoodElven	-	shovel_wood_elven	ported	recipe skipped: faction crafting table
+pickaxeWoodElven	-	pickaxe_wood_elven	ported	recipe skipped: faction crafting table
+axeWoodElven	-	axe_wood_elven	ported	recipe skipped: faction crafting table
+hoeWoodElven	-	hoe_wood_elven	ported	recipe skipped: faction crafting table
+shovelAngmar	-	shovel_angmar	ported	recipe skipped: faction crafting table
+pickaxeAngmar	-	pickaxe_angmar	ported	recipe skipped: faction crafting table
+axeAngmar	-	axe_angmar	ported	recipe skipped: faction crafting table
+hoeAngmar	-	hoe_angmar	ported	recipe skipped: faction crafting table
+shovelHighElven	-	shovel_high_elven	ported	recipe skipped: faction crafting table
+pickaxeHighElven	-	pickaxe_high_elven	ported	recipe skipped: faction crafting table
+axeHighElven	-	axe_high_elven	ported	recipe skipped: faction crafting table
+hoeHighElven	-	hoe_high_elven	ported	recipe skipped: faction crafting table
+shovelBlueDwarven	-	shovel_blue_dwarven	ported	recipe skipped: faction crafting table
+pickaxeBlueDwarven	-	pickaxe_blue_dwarven	ported	recipe skipped: faction crafting table
+axeBlueDwarven	-	axe_blue_dwarven	ported	recipe skipped: faction crafting table
+hoeBlueDwarven	-	hoe_blue_dwarven	ported	recipe skipped: faction crafting table
+shovelDolGuldur	-	shovel_dol_guldur	ported	recipe skipped: faction crafting table
+pickaxeDolGuldur	-	pickaxe_dol_guldur	ported	recipe skipped: faction crafting table
+axeDolGuldur	-	axe_dol_guldur	ported	recipe skipped: faction crafting table
+hoeDolGuldur	-	hoe_dol_guldur	ported	recipe skipped: faction crafting table
+shovelTauredain	-	shovel_tauredain	ported	recipe skipped: faction crafting table
+pickaxeTauredain	-	pickaxe_tauredain	ported	recipe skipped: faction crafting table
+axeTauredain	-	axe_tauredain	ported	recipe skipped: faction crafting table
+hoeTauredain	-	hoe_tauredain	ported	recipe skipped: faction crafting table
+shovelRivendell	-	shovel_rivendell	ported	recipe skipped: faction crafting table
+pickaxeRivendell	-	pickaxe_rivendell	ported	recipe skipped: faction crafting table
+axeRivendell	-	axe_rivendell	ported	recipe skipped: faction crafting table
+hoeRivendell	-	hoe_rivendell	ported	recipe skipped: faction crafting table
+shovelMithril	-	shovel_mithril	existing	registered by LOTRTools
+pickaxeMithril	-	pickaxe_mithril	existing	registered by LOTRTools
+axeMithril	-	axe_mithril	existing	registered by LOTRTools
+hoeMithril	-	hoe_mithril	existing	registered by LOTRTools
+utumnoPickaxe	-	utumno_pickaxe	ported	durability 80; Utumno-dimension mining permission (only tool that can break Utumno blocks) missing; uncraftable in old mod too
+mallornBow	-	mallorn_bow	ported	BowItem subclass, old draw time 20 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+elvenBow	-	elven_bow	ported	BowItem subclass, old draw time 16 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+orcBow	-	orc_bow	ported	BowItem subclass, old draw time 20 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+mirkwoodBow	-	mirkwood_bow	ported	BowItem subclass, old draw time 14 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+nearHaradBow	-	near_harad_bow	ported	BowItem subclass, old draw time 25 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+blackUrukBow	-	black_uruk_bow	ported	BowItem subclass, old draw time 30 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+utumnoBow	-	utumno_bow	ported	BowItem subclass, old draw time 20 ticks + launch-speed factor; string repair only; recipe skipped: uncraftable in old mod
+rohanBow	-	rohan_bow	ported	BowItem subclass, old draw time 20 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+gondorBow	-	gondor_bow	ported	BowItem subclass, old draw time 20 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+highElvenBow	-	high_elven_bow	ported	BowItem subclass, old draw time 16 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+daleBow	-	dale_bow	ported	BowItem subclass, old draw time 30 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+gundabadUrukBow	-	gundabad_uruk_bow	ported	BowItem subclass, old draw time 30 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+blackrootBow	-	blackroot_bow	ported	BowItem subclass, old draw time 16 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+rangerBow	-	ranger_bow	ported	BowItem subclass, old draw time 20 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+rhunBow	-	rhun_bow	ported	BowItem subclass, old draw time 16 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+dorwinionElfBow	-	dorwinion_elf_bow	ported	BowItem subclass, old draw time 20 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+rivendellBow	-	rivendell_bow	ported	BowItem subclass, old draw time 16 ticks + launch-speed factor; string repair only; recipe skipped: faction crafting table
+urukCrossbow	-	uruk_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor; vanilla 1.25 s charge (old 2.5 s); recipe skipped: faction crafting table
+ironCrossbow	-	iron_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor; vanilla 1.25 s charge (old 2.5 s); recipe ported
+mithrilCrossbow	-	mithril_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor; vanilla 1.25 s charge (old 2.5 s); recipe ported
+bronzeCrossbow	-	bronze_crossbow	ported	CrossbowItem subclass firing lotr bolts only, old durability + speed factor; vanilla 1.25 s charge (old 2.5 s); recipe ported
+crossbowBolt	-	crossbow_bolt	ported	ArrowItem ammo for lotr crossbows; flies as the vanilla arrow entity (no own bolt entity/renderer, old bolt damage x2 formula missing); recipe ported
+crossbowBoltPoisoned	-	crossbow_bolt_poisoned	ported	bolt + potion_contents Poison I 7 s (vanilla tipped-arrow effect path); recipe skipped: orc/near harad crafting table
+arrowPoisoned	-	arrow_poisoned	ported	ArrowItem + potion_contents Poison I 7 s (old: 5-9 s by difficulty), in #minecraft:arrows; recipe skipped: orc/near harad crafting table
+throwingAxeDwarven	-	throwing_axe_dwarven	placeholder	projectile entity missing (throwing); recipe skipped: dwarven crafting table
+throwingAxeBlueDwarven	-	throwing_axe_blue_dwarven	placeholder	projectile entity missing (throwing); recipe skipped: blue mountains crafting table
+throwingAxeBronze	-	throwing_axe_bronze	placeholder	projectile entity missing (throwing); recipe ported
+throwingAxeIron	-	throwing_axe_iron	placeholder	projectile entity missing (throwing); recipe ported
+throwingAxeLossarnach	-	throwing_axe_lossarnach	placeholder	projectile entity missing (throwing); recipe skipped: gondor crafting table
+tauredainBlowgun	-	tauredain_blowgun	placeholder	projectile entity missing (dart shooting); recipe skipped: tauredain crafting table
+tauredainDart	-	tauredain_dart	placeholder	projectile entity missing (dart, blowgun ammo); recipe skipped: tauredain crafting table
+tauredainDartPoisoned	-	tauredain_dart_poisoned	placeholder	projectile entity missing (poisoned dart); recipe skipped: tauredain crafting table
+sling	-	sling	placeholder	projectile entity missing (slinging pebbles); recipe ported
+pebble	-	pebble	placeholder	projectile entity missing (thrown pebble); recipe ported
+rhunFirePot	-	rhun_fire_pot	placeholder	projectile entity missing (thrown fire pot); recipe skipped: rhun crafting table
+chisel	-	chisel	placeholder	sign-carving mechanic missing (carved sign blocks); recipe ported
+chiselIthildin	-	chisel_ithildin	placeholder	ithildin sign-carving mechanic missing; recipe skipped: dwarf/elf crafting table (chisel + ithildin)
+brandingIron	-	branding_iron	placeholder	heating + NPC-branding mechanic missing (hot texture unused); recipes ported

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow",
+  "textures": {
+    "layer0": "lotr:item/large/dorwinion_elf_bow_pull_2"
+  }
+}
