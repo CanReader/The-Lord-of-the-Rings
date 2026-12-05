@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_bars_side",
+  "textures": {
+    "bars": "lotr:block/galadhrim_wood_bars",
+    "edge": "lotr:block/galadhrim_wood_bars"
+  }
+}

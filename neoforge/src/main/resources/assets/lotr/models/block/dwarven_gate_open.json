@@ -1,0 +1,6 @@
+{
+  "parent": "lotr:block/template_gate_open",
+  "textures": {
+    "texture": "lotr:block/gate_dwarven"
+  }
+}

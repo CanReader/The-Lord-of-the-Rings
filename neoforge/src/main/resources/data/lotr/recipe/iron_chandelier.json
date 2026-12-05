@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "minecraft:stick",
+    "Y": "minecraft:torch",
+    "Z": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    " X ",
+    "YZY"
+  ],
+  "result": {
+    "count": 2,
+    "id": "lotr:iron_chandelier"
+  }
+}
