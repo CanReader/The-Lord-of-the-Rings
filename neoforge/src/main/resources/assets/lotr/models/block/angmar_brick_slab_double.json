@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "lotr:block/brick2_angmar",
+    "side": "lotr:block/brick2_angmar",
+    "top": "lotr:block/brick2_angmar"
+  }
+}

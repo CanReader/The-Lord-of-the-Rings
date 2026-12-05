@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "lotr:block/wood_beam1_mirk_oak_top",
+    "side": "lotr:block/wood_beam1_mirk_oak_side"
+  }
+}

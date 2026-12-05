@@ -1,0 +1,6 @@
+{
+  "parent": "lotr:block/template_rope",
+  "textures": {
+    "rope": "lotr:block/hithlain_ladder"
+  }
+}

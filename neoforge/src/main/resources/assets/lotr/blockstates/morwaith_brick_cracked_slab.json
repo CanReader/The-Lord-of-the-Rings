@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/morwaith_brick_cracked_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/morwaith_brick_cracked_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/morwaith_brick_cracked_slab_top"
+    }
+  }
+}

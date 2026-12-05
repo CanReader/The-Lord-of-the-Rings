@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lotr:block/angmar_brick_snow_slab"
+    },
+    "type=double": {
+      "model": "lotr:block/angmar_brick_snow_slab_double"
+    },
+    "type=top": {
+      "model": "lotr:block/angmar_brick_snow_slab_top"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "lotr:block/pillar_red_rock_face",
+    "side": "lotr:block/pillar_red_rock_side",
+    "top": "lotr:block/pillar_red_rock_face"
+  }
+}
