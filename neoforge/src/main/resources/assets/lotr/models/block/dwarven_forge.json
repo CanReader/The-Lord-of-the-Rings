@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "lotr:block/dwarven_forge_top",
+    "front": "lotr:block/dwarven_forge_front",
+    "side": "lotr:block/dwarven_forge_side"
+  }
+}

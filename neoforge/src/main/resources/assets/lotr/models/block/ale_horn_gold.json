@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "particle": "minecraft:block/white_terracotta",
+    "white_terracotta": "minecraft:block/white_terracotta"
+  },
+  "elements": [
+    {
+      "from": [
+        4.25,
+        0,
+        4.25
+      ],
+      "to": [
+        11.75,
+        9.0,
+        11.75
+      ],
+      "faces": {
+        "down": {
+          "texture": "#white_terracotta"
+        },
+        "up": {
+          "texture": "#white_terracotta"
+        },
+        "north": {
+          "texture": "#white_terracotta"
+        },
+        "south": {
+          "texture": "#white_terracotta"
+        },
+        "west": {
+          "texture": "#white_terracotta"
+        },
+        "east": {
+          "texture": "#white_terracotta"
+        }
+      }
+    }
+  ]
+}

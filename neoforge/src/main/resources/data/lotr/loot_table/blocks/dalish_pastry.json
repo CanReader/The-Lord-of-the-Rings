@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lotr:dalish_pastry",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "lotr:dalish_pastry",
+            "state": {
+              "bites": "0"
+            }
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "lotr:blocks/dalish_pastry"
+}

@@ -1,0 +1,176 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "lotr:red_grape_seeds",
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "lotr:red_grapevine",
+                    "state": {
+                      "age": "0"
+                    }
+                  },
+                  {
+                    "type": "minecraft:random_chance",
+                    "chance": 0.06666666666666667
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "lotr:red_grape_seeds",
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "lotr:red_grapevine",
+                    "state": {
+                      "age": "1"
+                    }
+                  },
+                  {
+                    "type": "minecraft:random_chance",
+                    "chance": 0.13333333333333333
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "lotr:red_grape_seeds",
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "lotr:red_grapevine",
+                    "state": {
+                      "age": "2"
+                    }
+                  },
+                  {
+                    "type": "minecraft:random_chance",
+                    "chance": 0.2
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "lotr:red_grape_seeds",
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "lotr:red_grapevine",
+                    "state": {
+                      "age": "3"
+                    }
+                  },
+                  {
+                    "type": "minecraft:random_chance",
+                    "chance": 0.26666666666666666
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "lotr:red_grape_seeds",
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "lotr:red_grapevine",
+                    "state": {
+                      "age": "4"
+                    }
+                  },
+                  {
+                    "type": "minecraft:random_chance",
+                    "chance": 0.3333333333333333
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "lotr:red_grape_seeds",
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "lotr:red_grapevine",
+                    "state": {
+                      "age": "5"
+                    }
+                  },
+                  {
+                    "type": "minecraft:random_chance",
+                    "chance": 0.4
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "lotr:red_grape_seeds",
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "lotr:red_grapevine",
+                    "state": {
+                      "age": "6"
+                    }
+                  },
+                  {
+                    "type": "minecraft:random_chance",
+                    "chance": 0.4666666666666667
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "lotr:red_grape_seeds",
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:match_block",
+                    "blocks": "lotr:red_grapevine",
+                    "state": {
+                      "age": "7"
+                    }
+                  },
+                  {
+                    "type": "minecraft:random_chance",
+                    "chance": 0.5333333333333333
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "rolls": 3
+    }
+  ],
+  "random_sequence": "lotr:blocks/red_grapevine"
+}

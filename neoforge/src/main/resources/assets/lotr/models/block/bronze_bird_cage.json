@@ -1,0 +1,71 @@
+{
+  "textures": {
+    "particle": "lotr:block/bird_cage_bronze_side",
+    "bird_cage_bronze_base": "lotr:block/bird_cage_bronze_base",
+    "bird_cage_bronze_top": "lotr:block/bird_cage_bronze_top",
+    "bird_cage_bronze_side": "lotr:block/bird_cage_bronze_side"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        1,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bird_cage_bronze_base"
+        },
+        "up": {
+          "texture": "#bird_cage_bronze_base"
+        },
+        "north": {
+          "texture": "#bird_cage_bronze_base"
+        },
+        "south": {
+          "texture": "#bird_cage_bronze_base"
+        },
+        "west": {
+          "texture": "#bird_cage_bronze_base"
+        },
+        "east": {
+          "texture": "#bird_cage_bronze_base"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        1,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#bird_cage_bronze_top"
+        },
+        "north": {
+          "texture": "#bird_cage_bronze_side"
+        },
+        "south": {
+          "texture": "#bird_cage_bronze_side"
+        },
+        "west": {
+          "texture": "#bird_cage_bronze_side"
+        },
+        "east": {
+          "texture": "#bird_cage_bronze_side"
+        }
+      }
+    }
+  ]
+}

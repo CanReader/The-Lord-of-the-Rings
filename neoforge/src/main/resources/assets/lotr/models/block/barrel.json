@@ -1,0 +1,97 @@
+{
+  "textures": {
+    "particle": "lotr:block/barrel_side",
+    "barrel_top": "lotr:block/barrel_top",
+    "barrel_side": "lotr:block/barrel_side",
+    "barrel_tap": "lotr:block/barrel_tap"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        13,
+        14
+      ],
+      "faces": {
+        "down": {
+          "texture": "#barrel_top"
+        },
+        "up": {
+          "texture": "#barrel_top"
+        },
+        "north": {
+          "texture": "#barrel_side"
+        },
+        "south": {
+          "texture": "#barrel_side"
+        },
+        "west": {
+          "texture": "#barrel_side"
+        },
+        "east": {
+          "texture": "#barrel_side"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        4,
+        0
+      ],
+      "to": [
+        9,
+        6,
+        2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#barrel_tap"
+        },
+        "up": {
+          "texture": "#barrel_tap"
+        },
+        "north": {
+          "texture": "#barrel_tap"
+        },
+        "west": {
+          "texture": "#barrel_tap"
+        },
+        "east": {
+          "texture": "#barrel_tap"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        2,
+        0
+      ],
+      "to": [
+        8.5,
+        4,
+        1
+      ],
+      "faces": {
+        "down": {
+          "texture": "#barrel_tap"
+        },
+        "north": {
+          "texture": "#barrel_tap"
+        },
+        "west": {
+          "texture": "#barrel_tap"
+        },
+        "east": {
+          "texture": "#barrel_tap"
+        }
+      }
+    }
+  ]
+}

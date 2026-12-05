@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "particle": "minecraft:block/terracotta",
+    "terracotta": "minecraft:block/terracotta"
+  },
+  "elements": [
+    {
+      "from": [
+        5.75,
+        0,
+        5.75
+      ],
+      "to": [
+        10.25,
+        6.0,
+        10.25
+      ],
+      "faces": {
+        "down": {
+          "texture": "#terracotta"
+        },
+        "up": {
+          "texture": "#terracotta"
+        },
+        "north": {
+          "texture": "#terracotta"
+        },
+        "south": {
+          "texture": "#terracotta"
+        },
+        "west": {
+          "texture": "#terracotta"
+        },
+        "east": {
+          "texture": "#terracotta"
+        }
+      }
+    }
+  ]
+}

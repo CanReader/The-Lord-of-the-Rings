@@ -1,0 +1,41 @@
+{
+  "textures": {
+    "particle": "lotr:block/ent_jar_side",
+    "ent_jar_top": "lotr:block/ent_jar_top",
+    "ent_jar_side": "lotr:block/ent_jar_side"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        14,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#ent_jar_top"
+        },
+        "up": {
+          "texture": "#ent_jar_top"
+        },
+        "north": {
+          "texture": "#ent_jar_side"
+        },
+        "south": {
+          "texture": "#ent_jar_side"
+        },
+        "west": {
+          "texture": "#ent_jar_side"
+        },
+        "east": {
+          "texture": "#ent_jar_side"
+        }
+      }
+    }
+  ]
+}

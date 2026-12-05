@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/wood_elven_crafting_table_side",
+    "down": "lotr:block/planks_mirk_oak",
+    "up": "lotr:block/wood_elven_crafting_table_top",
+    "north": "lotr:block/wood_elven_crafting_table_side",
+    "south": "lotr:block/wood_elven_crafting_table_side",
+    "east": "lotr:block/wood_elven_crafting_table_side",
+    "west": "lotr:block/wood_elven_crafting_table_side"
+  }
+}

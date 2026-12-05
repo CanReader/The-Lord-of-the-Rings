@@ -1,0 +1,134 @@
+old_field	meta	new_id	status	note
+morgulTable	-	lotr:morgul_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+elvenTable	-	lotr:galadhrim_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+dwarvenTable	-	lotr:dwarven_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+urukTable	-	lotr:uruk_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+woodElvenTable	-	lotr:wood_elven_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+gondorianTable	-	lotr:gondorian_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+rohirricTable	-	lotr:rohirric_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+dunlendingTable	-	lotr:dunlending_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+angmarTable	-	lotr:angmar_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+nearHaradTable	-	lotr:haradric_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+highElvenTable	-	lotr:lindon_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+blueDwarvenTable	-	lotr:blue_mountains_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+rangerTable	-	lotr:ranger_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+dolGuldurTable	-	lotr:dol_guldur_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+gundabadTable	-	lotr:gundabad_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+halfTrollTable	-	lotr:half_troll_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+dolAmrothTable	-	lotr:dol_amroth_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+moredainTable	-	lotr:morwaith_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+tauredainTable	-	lotr:taurethrim_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+daleTable	-	lotr:dalish_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+dorwinionTable	-	lotr:dorwinion_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+hobbitTable	-	lotr:hobbit_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+rhunTable	-	lotr:rhunic_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+rivendellTable	-	lotr:rivendell_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+umbarTable	-	lotr:umbaric_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+gulfTable	-	lotr:gulfen_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+breeTable	-	lotr:bree_land_crafting_table	placeholder	vanilla CraftingTableBlock opening the vanilla 3x3 grid; faction recipes and faction alignment check missing
+dwarvenForge	-	lotr:dwarven_forge	placeholder	vanilla FurnaceBlock + furnace block entity/menu (vanilla smelting); 4-slot forge menu and alloy recipes missing
+orcForge	-	lotr:orc_forge	placeholder	vanilla FurnaceBlock + furnace block entity/menu (vanilla smelting); 4-slot forge menu and alloy recipes missing
+elvenForge	-	lotr:elven_forge	placeholder	vanilla FurnaceBlock + furnace block entity/menu (vanilla smelting); 4-slot forge menu and alloy recipes missing
+alloyForge	-	lotr:alloy_forge	placeholder	vanilla FurnaceBlock + furnace block entity/menu (vanilla smelting); 4-slot forge menu and alloy recipes missing
+hobbitOven	-	lotr:hobbit_oven	placeholder	vanilla SmokerBlock + smoker block entity/menu (food only); 9-slot oven menu missing
+chestStone	-	lotr:stone_chest	placeholder	vanilla ChestBlock/chest block entity; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
+chestLebethron	-	lotr:lebethron_casket	placeholder	vanilla ChestBlock/chest block entity; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
+chestBasket	-	lotr:reed_basket	placeholder	vanilla ChestBlock/chest block entity; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
+chestMallorn	-	lotr:mallorn_box	placeholder	vanilla ChestBlock/chest block entity; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
+chestAncientHarad	-	lotr:ancient_haradric_chest	placeholder	vanilla ChestBlock/chest block entity; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
+spawnerChest	-	lotr:spawner_chest	placeholder	worldgen-only chest (no item, like old creative tab null), drops minecraft:chest; spawning a mob on first open (LOTRTileEntitySpawnerChest) missing; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
+spawnerChestStone	-	lotr:stone_spawner_chest	placeholder	worldgen-only chest (no item, like old creative tab null), drops lotr:stone_chest; spawning a mob on first open (LOTRTileEntitySpawnerChest) missing; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
+spawnerChestAncientHarad	-	lotr:ancient_haradric_spawner_chest	placeholder	worldgen-only chest (no item, like old creative tab null), drops lotr:ancient_haradric_chest; spawning a mob on first open (LOTRTileEntitySpawnerChest) missing; renders with the vanilla oak chest texture (custom LOTR chest textures need a client renderer); old chests could not double
+barrel	-	lotr:barrel	placeholder	vanilla BarrelBlock + barrel block entity (27-slot storage, faces sideways only); drink brewing missing
+elvenBed	-	lotr:galadhrim_bed	ported	vanilla BedBlock, old textures on 26.3 block-model beds
+elvenBedItem	-	lotr:galadhrim_bed	ported	bed BlockItem (stack 1)
+woodElvenBed	-	lotr:wood_elven_bed	ported	vanilla BedBlock, old textures on 26.3 block-model beds
+woodElvenBedItem	-	lotr:wood_elven_bed	ported	bed BlockItem (stack 1)
+dwarvenBed	-	lotr:dwarven_bed	ported	vanilla BedBlock, old textures on 26.3 block-model beds
+dwarvenBedItem	-	lotr:dwarven_bed	ported	bed BlockItem (stack 1)
+orcBed	-	lotr:orc_bed	ported	vanilla BedBlock, old textures on 26.3 block-model beds
+orcBedItem	-	lotr:orc_bed	ported	bed BlockItem (stack 1)
+lionBed	-	lotr:lion_fur_bed	ported	vanilla BedBlock, old textures on 26.3 block-model beds
+lionBedItem	-	lotr:lion_fur_bed	ported	bed BlockItem (stack 1)
+highElvenBed	-	lotr:high_elven_bed	ported	vanilla BedBlock, old textures on 26.3 block-model beds
+highElvenBedItem	-	lotr:high_elven_bed	ported	bed BlockItem (stack 1)
+strawBed	-	lotr:straw_bed	ported	vanilla BedBlock, old textures on 26.3 block-model beds
+strawBedItem	-	lotr:straw_bed	ported	bed BlockItem (stack 1)
+furBed	-	lotr:fur_bed	ported	vanilla BedBlock, old textures on 26.3 block-model beds
+furBedItem	-	lotr:fur_bed	ported	bed BlockItem (stack 1)
+mobSpawner	-	lotr:mob_spawner	placeholder	vanilla SpawnerBlock + spawner block entity (empty, set with a spawn egg); LOTR spawner settings/GUI and LOTR mobs missing
+orcBomb	0	lotr:orc_bomb	ported	TntBlock priming a PrimedTnt with old LOTREntityOrcBomb numbers (power 4, fuse 40); old strength tint not kept (needs a block color handler); also ignites like vanilla TNT (flint and steel), old orc-torch ignition missing
+orcBomb	1	lotr:double_strength_orc_bomb	ported	TntBlock priming a PrimedTnt with old LOTREntityOrcBomb numbers (power 8, fuse 60); old strength tint not kept (needs a block color handler); also ignites like vanilla TNT (flint and steel), old orc-torch ignition missing
+orcBomb	2	lotr:triple_strength_orc_bomb	ported	TntBlock priming a PrimedTnt with old LOTREntityOrcBomb numbers (power 12, fuse 80); old strength tint not kept (needs a block color handler); also ignites like vanilla TNT (flint and steel), old orc-torch ignition missing
+orcBomb	8	lotr:fire_orc_bomb	ported	TntBlock priming a PrimedTnt with old LOTREntityOrcBomb numbers (power 4, fuse 40, fire); old strength tint not kept (needs a block color handler); also ignites like vanilla TNT (flint and steel), old orc-torch ignition missing
+orcBomb	9	lotr:double_strength_fire_orc_bomb	ported	TntBlock priming a PrimedTnt with old LOTREntityOrcBomb numbers (power 8, fuse 60, fire); old strength tint not kept (needs a block color handler); also ignites like vanilla TNT (flint and steel), old orc-torch ignition missing
+orcBomb	10	lotr:triple_strength_fire_orc_bomb	ported	TntBlock priming a PrimedTnt with old LOTREntityOrcBomb numbers (power 12, fuse 80, fire); old strength tint not kept (needs a block color handler); also ignites like vanilla TNT (flint and steel), old orc-torch ignition missing
+elvenPortal	-	lotr:elven_portal	placeholder	unbreakable light-emitting block, nether-portal texture, no item; Lothlórien/High-elf faction teleport (LOTRTeleporterElvenPortal) and portal frame check and portal renderer missing
+morgulPortal	-	lotr:morgul_portal	placeholder	unbreakable light-emitting block, nether-portal texture, no item; Mordor/Angmar/Dol Guldur faction teleport (LOTRTeleporterMorgulPortal) and portal frame check and portal renderer missing
+utumnoPortal	-	lotr:utumno_portal	placeholder	unbreakable light-emitting block, nether-portal texture, no item; teleport to the Utumno dimension and portal renderer missing
+utumnoReturnPortal	-	lotr:utumno_return_portal	placeholder	unbreakable light-emitting block, nether-portal texture, no item; teleport back from Utumno and portal renderer missing
+utumnoReturnPortalBase	-	lotr:utumno_return_portal_base	placeholder	unbreakable 1px base, no item; sacrifice-to-grow and return-portal activation missing
+rhunFire	-	lotr:rhun_fire	ported	vanilla FireBlock (vanilla spread/flammability, light 15) with the old Rhûn fire textures; old instant TNT detonation missing
+appleCrumble	-	lotr:apple_crumble	ported	cake-like block with the old 6 slices, 2 / 0.1 food per slice; drops itself only when uneaten
+appleCrumbleItem	-	lotr:apple_crumble	ported	BlockItem of the placeable food (stack 1)
+cherryPie	-	lotr:cherry_pie	ported	cake-like block with the old 6 slices, 2 / 0.1 food per slice; drops itself only when uneaten
+cherryPieItem	-	lotr:cherry_pie	ported	BlockItem of the placeable food (stack 1)
+bananaCake	-	lotr:banana_cake	ported	cake-like block with the old 6 slices, 2 / 0.1 food per slice; drops itself only when uneaten
+bananaCakeItem	-	lotr:banana_cake	ported	BlockItem of the placeable food (stack 1)
+dalishPastry	-	lotr:dalish_pastry	ported	cake-like block with the old 6 slices, 2 / 0.1 food per slice; drops itself only when uneaten
+dalishPastryItem	-	lotr:dalish_pastry	ported	BlockItem of the placeable food (stack 1)
+berryPie	-	lotr:berry_pie	ported	cake-like block with the old 6 slices, 2 / 0.1 food per slice; drops itself only when uneaten
+berryPieItem	-	lotr:berry_pie	ported	BlockItem of the placeable food (stack 1)
+lemonCake	-	lotr:lemon_cake	ported	cake-like block with the old 6 slices, 2 / 0.1 food per slice; drops itself only when uneaten
+lemonCakeItem	-	lotr:lemon_cake	ported	BlockItem of the placeable food (stack 1)
+marzipanBlock	-	lotr:marzipan_block	ported	cake-like block with the old 6 slices, 3 / 0.3 food per slice; drops itself only when uneaten
+plateBlock	-	lotr:fine_plate	placeholder	plate-shaped block; holding and serving food (LOTRTileEntityPlate) missing
+plate	-	lotr:fine_plate	ported	BlockItem placing the plate
+woodPlateBlock	-	lotr:wooden_plate	placeholder	plate-shaped block; holding and serving food (LOTRTileEntityPlate) missing
+woodPlate	-	lotr:wooden_plate	ported	BlockItem placing the plate
+ceramicPlateBlock	-	lotr:stoneware_plate	placeholder	plate-shaped block; holding and serving food (LOTRTileEntityPlate) missing
+ceramicPlate	-	lotr:stoneware_plate	ported	BlockItem placing the plate
+mugBlock	-	lotr:mug	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:mug vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+ceramicMugBlock	-	lotr:ceramic_mug	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:ceramic_mug vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+gobletGoldBlock	-	lotr:goblet_gold	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:goblet_gold vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+gobletSilverBlock	-	lotr:goblet_silver	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:goblet_silver vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+gobletCopperBlock	-	lotr:goblet_copper	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:goblet_copper vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+gobletWoodBlock	-	lotr:goblet_wood	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:goblet_wood vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+skullCupBlock	-	lotr:skull_cup	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:skull_cup vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+wineGlassBlock	-	lotr:wine_glass	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:wine_glass vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+glassBottleBlock	-	lotr:glass_bottle	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by vanilla minecraft:glass_bottle once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+aleHornBlock	-	lotr:ale_horn	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:ale_horn vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+aleHornGoldBlock	-	lotr:ale_horn_gold	placeholder	placed-vessel block with the old bounds, no item and no drops: should be placed by the lotr:ale_horn_gold vessel item (LOTRFoodDrink) once it places blocks; stored drink (LOTRTileEntityMug) and drinking from it missing
+hearth	-	lotr:hearth	ported	plain block in minecraft:infiniburn_overworld (old isFireSource UP); chimney smoke particles omitted
+kebabBlock	-	lotr:kebab_block	ported	plain block, hardness 0.5
+kebab	-	lotr:kebab	ported	food 8 / 0.8, in minecraft:meat (wolves eat it); 1% "good kebab" chat message omitted
+shishKebab	-	lotr:shish_kebab	ported	food 8 / 0.8, handheld model
+flowerPot	-	minecraft:flower_pot	ported	vanilla flower pot + one FlowerPotBlock per LOTR flower (lotr:potted_<flower>) for the 15 flowers registered so far; flowers from other buckets still need their potted_ block
+beacon	-	lotr:beacon_of_gondor	placeholder	decorative block with the old bounds and planks texture; lighting and chain-lighting of nearby beacons (LOTRTileEntityBeacon) missing
+weaponRack	-	lotr:weapon_rack	placeholder	decorative block with the old floor bounds; holding/displaying a weapon (TE + renderer) and wall placement missing
+entJar	-	lotr:ent_jar	placeholder	decorative jar with the old bounds; storing and filling Ent-draughts (LOTRTileEntityEntJar) missing
+butterflyJar	-	lotr:butterfly_jar	placeholder	decorative jar; catching/holding a butterfly (LOTRItemAnimalJar + TE) missing
+trollTotem	0	lotr:troll_totem_head	placeholder	stone placeholder cube; totem model renderer and the troll-summoning ritual (LOTRTileEntityTrollTotem) missing
+trollTotem	1	lotr:troll_totem_body	placeholder	stone placeholder cube; totem model renderer and the troll-summoning ritual (LOTRTileEntityTrollTotem) missing
+trollTotem	2	lotr:troll_totem_base	placeholder	stone placeholder cube; totem model renderer and the troll-summoning ritual (LOTRTileEntityTrollTotem) missing
+birdCage	0	lotr:bronze_bird_cage	placeholder	decorative cage; catching/holding a bird (LOTRItemAnimalJar + TE) and stacked-cage connection missing
+birdCage	1	lotr:iron_bird_cage	placeholder	decorative cage; catching/holding a bird (LOTRItemAnimalJar + TE) and stacked-cage connection missing
+birdCage	2	lotr:silver_bird_cage	placeholder	decorative cage; catching/holding a bird (LOTRItemAnimalJar + TE) and stacked-cage connection missing
+birdCage	3	lotr:golden_bird_cage	placeholder	decorative cage; catching/holding a bird (LOTRItemAnimalJar + TE) and stacked-cage connection missing
+birdCageWood	0	lotr:wooden_bird_cage	placeholder	decorative cage; catching/holding a bird (LOTRItemAnimalJar + TE) and stacked-cage connection missing
+signCarved	-	lotr:carved_sign	placeholder	thin stone plate on a wall, no item (made with the chisel); sign text, chisel placement and copying the carved block texture missing
+signCarvedIthildin	-	lotr:carved_ithildin_sign	placeholder	thin stone plate on a wall, no item (made with the chisel); sign text, chisel placement and copying the carved block texture missing
+kebabStand	-	lotr:kebab_stand	placeholder	stand model (base + posts); roasting meat on the spit (LOTRTileEntityKebabStand + renderer) missing
+kebabStandSand	-	lotr:sandstone_kebab_stand	placeholder	stand model (base + posts); roasting meat on the spit (LOTRTileEntityKebabStand + renderer) missing
+tauredainDartTrap	-	lotr:taurethrim_dart_trap	placeholder	orientable brick block with the dart-trap face; firing darts at nearby players (LOTRTileEntityDartTrap) missing
+tauredainDartTrapGold	-	lotr:golden_taurethrim_dart_trap	placeholder	orientable brick block with the dart-trap face; firing darts at nearby players (LOTRTileEntityDartTrap) missing
+tauredainDartTrapObsidian	-	lotr:obsidian_taurethrim_dart_trap	placeholder	orientable brick block with the dart-trap face; firing darts at nearby players (LOTRTileEntityDartTrap) missing
+commandTable	-	lotr:table_of_command	placeholder	plain cube with the old top/side textures; map renderer and conquest/command menu missing
+unsmeltery	-	lotr:unsmeltery	placeholder	cobblestone placeholder cube; un-smelting tools/armour back into materials (TE, menu, renderer) missing
+millstone	-	lotr:millstone	placeholder	plain cube with the old (inactive) textures; grinding (TE, menu) missing
+rhunFireJar	-	lotr:khamuls_fire	placeholder	falling jar model from the old renderer bounds; bursting into Rhûnic fire when it lands or breaks missing
+orcTorchItem	-	lotr:orc_torch	merged	the double torch block item registered by the utility bucket (LOTRItemDoubleTorch -> its block item)
+tauredainDoubleTorchItem	-	lotr:taurethrim_torch	merged	the double torch block item registered by the utility bucket (LOTRItemDoubleTorch -> its block item)
+armorStand	-	minecraft:armor_stand	vanilla	LOTR armour-stand block (TE + renderer) replaced by the vanilla armour stand entity
+armorStandItem	-	minecraft:armor_stand	vanilla	vanilla armour stand item (old recipe: 2 sticks over 3 stone; vanilla recipe uses a smooth stone slab)
+bookshelfStorage	-	minecraft:chiseled_bookshelf	vanilla	old technical block that turned a vanilla bookshelf into book storage on right-click; vanilla chiseled bookshelf is the 26.3 book storage

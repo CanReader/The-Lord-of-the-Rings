@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/dorwinion_crafting_table_side",
+    "down": "lotr:block/rock_chalk",
+    "up": "lotr:block/dorwinion_crafting_table_top",
+    "north": "lotr:block/dorwinion_crafting_table_side",
+    "south": "lotr:block/dorwinion_crafting_table_side",
+    "east": "lotr:block/dorwinion_crafting_table_side",
+    "west": "lotr:block/dorwinion_crafting_table_side"
+  }
+}

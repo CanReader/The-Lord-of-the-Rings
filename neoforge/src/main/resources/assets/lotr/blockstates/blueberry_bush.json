@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "berries=false": {
+      "model": "lotr:block/blueberry_bush_bare"
+    },
+    "berries=true": {
+      "model": "lotr:block/blueberry_bush"
+    }
+  }
+}

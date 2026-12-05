@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "lotr:block/kebab_stand"
+    },
+    "facing=east": {
+      "model": "lotr:block/kebab_stand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "lotr:block/kebab_stand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lotr:block/kebab_stand",
+      "y": 270
+    }
+  }
+}

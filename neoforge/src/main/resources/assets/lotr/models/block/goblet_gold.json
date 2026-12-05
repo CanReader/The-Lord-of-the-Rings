@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "particle": "minecraft:block/gold_block",
+    "gold_block": "minecraft:block/gold_block"
+  },
+  "elements": [
+    {
+      "from": [
+        6.125,
+        0,
+        6.125
+      ],
+      "to": [
+        9.875,
+        6.75,
+        9.875
+      ],
+      "faces": {
+        "down": {
+          "texture": "#gold_block"
+        },
+        "up": {
+          "texture": "#gold_block"
+        },
+        "north": {
+          "texture": "#gold_block"
+        },
+        "south": {
+          "texture": "#gold_block"
+        },
+        "west": {
+          "texture": "#gold_block"
+        },
+        "east": {
+          "texture": "#gold_block"
+        }
+      }
+    }
+  ]
+}

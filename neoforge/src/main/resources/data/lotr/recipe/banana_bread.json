@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "minecraft:wheat",
+    "Y": "lotr:banana"
+  },
+  "pattern": [
+    "XYX"
+  ],
+  "result": {
+    "id": "lotr:banana_bread"
+  }
+}

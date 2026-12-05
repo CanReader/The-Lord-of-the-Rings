@@ -1,0 +1,189 @@
+{
+  "textures": {
+    "particle": "lotr:block/orc_bomb_fire_side",
+    "orc_bomb_fire_top": "lotr:block/orc_bomb_fire_top",
+    "orc_bomb_fire_side": "lotr:block/orc_bomb_fire_side"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        3,
+        2
+      ],
+      "to": [
+        14,
+        15,
+        14
+      ],
+      "faces": {
+        "down": {
+          "texture": "#orc_bomb_fire_top"
+        },
+        "up": {
+          "texture": "#orc_bomb_fire_top"
+        },
+        "north": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "south": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "west": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "east": {
+          "texture": "#orc_bomb_fire_side"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        15,
+        6
+      ],
+      "to": [
+        10,
+        16,
+        10
+      ],
+      "faces": {
+        "down": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "up": {
+          "texture": "#orc_bomb_fire_top"
+        },
+        "north": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "south": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "west": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "east": {
+          "texture": "#orc_bomb_fire_side"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        0,
+        4
+      ],
+      "to": [
+        3,
+        3,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "north": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "south": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "west": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "east": {
+          "texture": "#orc_bomb_fire_side"
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        0,
+        4
+      ],
+      "to": [
+        14,
+        3,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "north": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "south": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "west": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "east": {
+          "texture": "#orc_bomb_fire_side"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        0,
+        2
+      ],
+      "to": [
+        12,
+        3,
+        3
+      ],
+      "faces": {
+        "down": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "north": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "south": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "west": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "east": {
+          "texture": "#orc_bomb_fire_side"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        0,
+        13
+      ],
+      "to": [
+        12,
+        3,
+        14
+      ],
+      "faces": {
+        "down": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "north": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "south": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "west": {
+          "texture": "#orc_bomb_fire_side"
+        },
+        "east": {
+          "texture": "#orc_bomb_fire_side"
+        }
+      }
+    }
+  ]
+}

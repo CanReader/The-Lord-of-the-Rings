@@ -1,0 +1,102 @@
+old_field	meta	new_id	status	note
+helmetOrc	-	lotr:helmet_orc	existing	registered by LOTRArmory
+bodyOrc	-	lotr:body_orc	existing	registered by LOTRArmory
+legsOrc	-	lotr:legs_orc	existing	registered by LOTRArmory
+bootsOrc	-	lotr:boots_orc	existing	registered by LOTRArmory
+helmetUruk	-	lotr:helmet_uruk	existing	registered by LOTRArmory
+bodyUruk	-	lotr:body_uruk	existing	registered by LOTRArmory
+legsUruk	-	lotr:legs_uruk	existing	registered by LOTRArmory
+bootsUruk	-	lotr:boots_uruk	existing	registered by LOTRArmory
+helmetRohan	-	lotr:helmet_rohan	existing	registered by LOTRArmory
+bodyRohan	-	lotr:body_rohan	existing	registered by LOTRArmory
+legsRohan	-	lotr:legs_rohan	existing	registered by LOTRArmory
+bootsRohan	-	lotr:boots_rohan	existing	registered by LOTRArmory
+helmetWoodElven	-	lotr:helmet_wood_elven	existing	registered by LOTRArmory
+bodyWoodElven	-	lotr:body_wood_elven	existing	registered by LOTRArmory
+legsWoodElven	-	lotr:legs_wood_elven	existing	registered by LOTRArmory
+bootsWoodElven	-	lotr:boots_wood_elven	existing	registered by LOTRArmory
+helmetRivendell	-	lotr:helmet_rivendell	existing	registered by LOTRArmory
+bodyRivendell	-	lotr:body_rivendell	existing	registered by LOTRArmory
+legsRivendell	-	lotr:legs_rivendell	existing	registered by LOTRArmory
+bootsRivendell	-	lotr:boots_rivendell	existing	registered by LOTRArmory
+helmetWoodElvenScout	-	lotr:helmet_wood_elven_scout	ported	armor, repairs with minecraft:leather
+bodyWoodElvenScout	-	lotr:body_wood_elven_scout	ported	armor, repairs with minecraft:leather
+legsWoodElvenScout	-	lotr:legs_wood_elven_scout	ported	armor, repairs with minecraft:leather
+bootsWoodElvenScout	-	lotr:boots_wood_elven_scout	ported	armor, repairs with minecraft:leather
+helmetRanger	-	lotr:helmet_ranger	ported	armor, repairs with minecraft:leather
+bodyRanger	-	lotr:body_ranger	ported	armor, repairs with minecraft:leather
+legsRanger	-	lotr:legs_ranger	ported	armor, repairs with minecraft:leather
+bootsRanger	-	lotr:boots_ranger	ported	armor, repairs with minecraft:leather
+helmetUtumno	-	lotr:helmet_utumno	ported	armor, repairs with lotr:orc_steel_ingot
+bodyUtumno	-	lotr:body_utumno	ported	armor, repairs with lotr:orc_steel_ingot
+legsUtumno	-	lotr:legs_utumno	ported	armor, repairs with lotr:orc_steel_ingot
+bootsUtumno	-	lotr:boots_utumno	ported	armor, repairs with lotr:orc_steel_ingot
+helmetRohanMarshal	-	lotr:helmet_rohan_marshal	placeholder	custom 3D helmet model (LOTRModelRohanMarshalHelmet) not ported: its own texture is drawn on the vanilla helmet shape; repairs with minecraft:iron_ingot
+bodyRohanMarshal	-	lotr:body_rohan_marshal	ported	armor, repairs with minecraft:iron_ingot
+legsRohanMarshal	-	lotr:legs_rohan_marshal	ported	armor, repairs with minecraft:iron_ingot
+bootsRohanMarshal	-	lotr:boots_rohan_marshal	ported	armor, repairs with minecraft:iron_ingot
+helmetTauredain	-	lotr:helmet_tauredain	ported	armor, repairs with lotr:bronze_ingot
+bodyTauredain	-	lotr:body_tauredain	ported	armor, repairs with lotr:bronze_ingot
+legsTauredain	-	lotr:legs_tauredain	ported	armor, repairs with lotr:bronze_ingot
+bootsTauredain	-	lotr:boots_tauredain	ported	armor, repairs with lotr:bronze_ingot
+helmetTauredainGold	-	lotr:helmet_tauredain_gold	placeholder	custom 3D helmet model (LOTRModelTauredainGoldHelmet) not ported: its own texture is drawn on the vanilla helmet shape; repairs with minecraft:gold_ingot
+bodyTauredainGold	-	lotr:body_tauredain_gold	ported	armor, repairs with minecraft:gold_ingot
+legsTauredainGold	-	lotr:legs_tauredain_gold	ported	armor, repairs with minecraft:gold_ingot
+bootsTauredainGold	-	lotr:boots_tauredain_gold	ported	armor, repairs with minecraft:gold_ingot
+helmetRangerIthilien	-	lotr:helmet_ranger_ithilien	ported	armor, repairs with minecraft:leather
+bodyRangerIthilien	-	lotr:body_ranger_ithilien	ported	armor, repairs with minecraft:leather
+legsRangerIthilien	-	lotr:legs_ranger_ithilien	ported	armor, repairs with minecraft:leather
+bootsRangerIthilien	-	lotr:boots_ranger_ithilien	ported	armor, repairs with minecraft:leather
+helmetPelargir	-	lotr:helmet_pelargir	ported	armor, repairs with minecraft:iron_ingot
+bodyPelargir	-	lotr:body_pelargir	ported	armor, repairs with minecraft:iron_ingot
+legsPelargir	-	lotr:legs_pelargir	ported	armor, repairs with minecraft:iron_ingot
+bootsPelargir	-	lotr:boots_pelargir	ported	armor, repairs with minecraft:iron_ingot
+helmetPinnathGelin	-	lotr:helmet_pinnath_gelin	ported	armor, repairs with minecraft:iron_ingot
+bodyPinnathGelin	-	lotr:body_pinnath_gelin	ported	armor, repairs with minecraft:iron_ingot
+legsPinnathGelin	-	lotr:legs_pinnath_gelin	ported	armor, repairs with minecraft:iron_ingot
+bootsPinnathGelin	-	lotr:boots_pinnath_gelin	ported	armor, repairs with minecraft:iron_ingot
+helmetRhun	-	lotr:helmet_rhun	ported	armor, repairs with minecraft:iron_ingot
+bodyRhun	-	lotr:body_rhun	ported	armor, repairs with minecraft:iron_ingot
+legsRhun	-	lotr:legs_rhun	ported	armor, repairs with minecraft:iron_ingot
+bootsRhun	-	lotr:boots_rhun	ported	armor, repairs with minecraft:iron_ingot
+helmetRhunGold	-	lotr:helmet_rhun_gold	placeholder	custom 3D helmet model (LOTRModelEasterlingHelmet) not ported: its own texture is drawn on the vanilla helmet shape; repairs with lotr:gilded_iron
+bodyRhunGold	-	lotr:body_rhun_gold	ported	armor, repairs with lotr:gilded_iron
+legsRhunGold	-	lotr:legs_rhun_gold	ported	armor, repairs with lotr:gilded_iron
+bootsRhunGold	-	lotr:boots_rhun_gold	ported	armor, repairs with lotr:gilded_iron
+helmetUmbar	-	lotr:helmet_umbar	placeholder	custom 3D helmet model (LOTRModelUmbarHelmet) not ported: its own texture is drawn on the vanilla helmet shape; repairs with minecraft:iron_ingot
+bodyUmbar	-	lotr:body_umbar	ported	armor, repairs with minecraft:iron_ingot
+legsUmbar	-	lotr:legs_umbar	ported	armor, repairs with minecraft:iron_ingot
+bootsUmbar	-	lotr:boots_umbar	ported	armor, repairs with minecraft:iron_ingot
+helmetNomad	-	lotr:helmet_nomad	ported	armor, repairs with lotr:dried_reeds
+bodyNomad	-	lotr:body_nomad	ported	armor, repairs with lotr:dried_reeds
+legsNomad	-	lotr:legs_nomad	ported	armor, repairs with lotr:dried_reeds
+bootsNomad	-	lotr:boots_nomad	ported	armor, repairs with lotr:dried_reeds
+helmetNearHaradWarlord	-	lotr:helmet_near_harad_warlord	placeholder	custom 3D helmet model (LOTRModelNearHaradWarlordHelmet) not ported: its own texture is drawn on the vanilla helmet shape
+helmetTauredainChieftain	-	lotr:helmet_tauredain_chieftain	placeholder	custom 3D helmet model (LOTRModelTauredainChieftainHelmet) not ported: its own texture is drawn on the vanilla helmet shape
+helmetUrukBerserker	-	lotr:helmet_uruk_berserker	placeholder	custom 3D helmet model (LOTRModelUrukHelmet) not ported: its own texture is drawn on the vanilla helmet shape
+helmetRhunWarlord	-	lotr:helmet_rhun_warlord	placeholder	custom 3D helmet model (LOTRModelEasterlingHelmet (warlord horns)) not ported: its own texture is drawn on the vanilla helmet shape
+leatherHat	-	lotr:leather_hat	placeholder	dyeable cosmetic helmet (crafting_dye + cauldron wash); feather decoration (FeatherColor, feather recipes) and custom LOTRModelLeatherHat brim model not ported
+partyHat	-	lotr:party_hat	placeholder	dyeable cosmetic helmet (crafting_dye + cauldron wash); custom LOTRModelPartyHat cone model not ported
+horseArmorGondor	-	lotr:horse_armor_gondor	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorRohan	-	lotr:horse_armor_rohan	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorHighElven	-	lotr:horse_armor_high_elven	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorGaladhrim	-	lotr:horse_armor_galadhrim	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorMorgul	-	lotr:horse_armor_morgul	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorMithril	-	lotr:horse_armor_mithril	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorDolAmroth	-	lotr:horse_armor_dol_amroth	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorNearHarad	-	lotr:horse_armor_near_harad	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorDale	-	lotr:horse_armor_dale	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorLamedon	-	lotr:horse_armor_lamedon	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorRhunGold	-	lotr:horse_armor_rhun_gold	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorRivendell	-	lotr:horse_armor_rivendell	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorUmbar	-	lotr:horse_armor_umbar	ported	vanilla horse body armor; old 128x128 horse texture remapped to the 64x64 horse UV
+horseArmorIron	-	minecraft:iron_horse_armor	vanilla	old item wrapped vanilla horse armor; old recipe kept as lotr recipe
+horseArmorGold	-	minecraft:golden_horse_armor	vanilla	old item wrapped vanilla horse armor; old recipe kept as lotr recipe
+horseArmorDiamond	-	minecraft:diamond_horse_armor	vanilla	old item wrapped vanilla horse armor; old recipe kept as lotr recipe
+wargArmorUruk	-	lotr:warg_armor_uruk	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
+wargArmorMordor	-	lotr:warg_armor_mordor	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
+wargArmorAngmar	-	lotr:warg_armor_angmar	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
+elkArmorWoodElven	-	lotr:elk_armor_wood_elven	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
+rhinoArmorHalfTroll	-	lotr:rhino_armor_half_troll	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
+boarArmorDwarven	-	lotr:boar_armor_dwarven	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item
+boarArmorBlueDwarven	-	lotr:boar_armor_blue_dwarven	placeholder	mount entity missing (warg/elk/rhino/boar not ported): plain item

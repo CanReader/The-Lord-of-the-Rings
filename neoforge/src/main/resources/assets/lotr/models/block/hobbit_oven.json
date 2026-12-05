@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "lotr:block/hobbit_oven_top",
+    "front": "lotr:block/hobbit_oven_front",
+    "side": "lotr:block/hobbit_oven_side"
+  }
+}

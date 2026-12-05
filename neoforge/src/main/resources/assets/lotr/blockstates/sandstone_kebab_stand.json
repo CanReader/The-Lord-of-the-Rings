@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "lotr:block/sandstone_kebab_stand"
+    },
+    "facing=east": {
+      "model": "lotr:block/sandstone_kebab_stand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "lotr:block/sandstone_kebab_stand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lotr:block/sandstone_kebab_stand",
+      "y": 270
+    }
+  }
+}

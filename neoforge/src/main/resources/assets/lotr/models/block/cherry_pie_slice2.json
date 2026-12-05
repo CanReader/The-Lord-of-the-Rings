@@ -1,0 +1,43 @@
+{
+  "textures": {
+    "particle": "lotr:block/cherry_pie_side",
+    "cherry_pie_bottom": "lotr:block/cherry_pie_bottom",
+    "cherry_pie_top": "lotr:block/cherry_pie_top",
+    "cherry_pie_side": "lotr:block/cherry_pie_side",
+    "cherry_pie_inner": "lotr:block/cherry_pie_inner"
+  },
+  "elements": [
+    {
+      "from": [
+        5.6667,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        8,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#cherry_pie_bottom"
+        },
+        "up": {
+          "texture": "#cherry_pie_top"
+        },
+        "north": {
+          "texture": "#cherry_pie_side"
+        },
+        "south": {
+          "texture": "#cherry_pie_side"
+        },
+        "west": {
+          "texture": "#cherry_pie_inner"
+        },
+        "east": {
+          "texture": "#cherry_pie_side"
+        }
+      }
+    }
+  ]
+}

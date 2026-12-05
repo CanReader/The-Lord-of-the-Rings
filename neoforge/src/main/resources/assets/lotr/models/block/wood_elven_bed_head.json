@@ -1,0 +1,10 @@
+{
+  "parent": "lotr:block/template_bed_head",
+  "textures": {
+    "particle": "lotr:block/planks_mirk_oak",
+    "down": "lotr:block/planks_mirk_oak",
+    "east": "lotr:block/wood_elven_bed_head_side",
+    "up": "lotr:block/wood_elven_bed_head_top",
+    "north": "lotr:block/wood_elven_bed_head_end"
+  }
+}

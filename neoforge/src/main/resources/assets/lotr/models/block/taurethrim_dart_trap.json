@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "lotr:block/brick4_tauredain",
+    "front": "lotr:block/tauredain_dart_trap_face",
+    "side": "lotr:block/brick4_tauredain"
+  }
+}

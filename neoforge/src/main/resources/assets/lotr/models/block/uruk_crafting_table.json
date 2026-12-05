@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/uruk_crafting_table_side",
+    "down": "lotr:block/brick2_uruk",
+    "up": "lotr:block/uruk_crafting_table_top",
+    "north": "lotr:block/uruk_crafting_table_side",
+    "south": "lotr:block/uruk_crafting_table_side",
+    "east": "lotr:block/uruk_crafting_table_side",
+    "west": "lotr:block/uruk_crafting_table_side"
+  }
+}
