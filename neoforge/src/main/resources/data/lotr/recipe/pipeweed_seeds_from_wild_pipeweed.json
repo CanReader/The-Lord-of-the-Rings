@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:wild_pipeweed"
+  ],
+  "result": {
+    "id": "lotr:pipeweed_seeds",
+    "count": 2
+  }
+}

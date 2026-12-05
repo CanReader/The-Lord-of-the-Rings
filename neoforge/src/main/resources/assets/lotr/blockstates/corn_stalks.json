@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "corn=false": {
+      "model": "lotr:block/corn_stalks"
+    },
+    "corn=true": {
+      "model": "lotr:block/corn_stalks_corn"
+    }
+  }
+}

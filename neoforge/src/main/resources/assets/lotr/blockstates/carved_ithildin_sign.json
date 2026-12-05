@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "lotr:block/carved_ithildin_sign"
+    },
+    "facing=east": {
+      "model": "lotr:block/carved_ithildin_sign",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "lotr:block/carved_ithildin_sign",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lotr:block/carved_ithildin_sign",
+      "y": 270
+    }
+  }
+}

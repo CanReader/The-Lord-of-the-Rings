@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:marigold"
+  ],
+  "result": {
+    "id": "minecraft:orange_dye"
+  }
+}

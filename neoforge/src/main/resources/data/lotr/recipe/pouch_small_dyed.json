@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_dye",
+  "dye": "#minecraft:dyes",
+  "result": {
+    "id": "lotr:pouch_small"
+  },
+  "target": "lotr:pouch_small"
+}

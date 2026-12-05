@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/rivendell_crafting_table_side",
+    "down": "minecraft:block/birch_planks",
+    "up": "lotr:block/rivendell_crafting_table_top",
+    "north": "lotr:block/rivendell_crafting_table_side",
+    "south": "lotr:block/rivendell_crafting_table_side",
+    "east": "lotr:block/rivendell_crafting_table_side",
+    "west": "lotr:block/rivendell_crafting_table_side"
+  }
+}

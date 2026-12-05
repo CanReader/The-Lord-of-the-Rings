@@ -1,0 +1,106 @@
+old_field	meta	new_id	status	note
+simbelmyne	-	simbelmyne	existing	
+shireHeather	-	shire_heather	existing	
+pipeweedPlant	-	wild_pipeweed	ported	wild plant with vanilla smoke particles; id pipeweed_plant is the crop (LOTRPlants)
+pipeweedCrop	-	pipeweed_plant	existing	
+lettuceCrop	-	lettuce_plant	existing	
+elanor	-	elanor	existing	
+niphredil	-	niphredil	existing	
+athelas	-	athelas	existing	
+quenditeGrass	-	elvengrass	ported	drops dirt unless silk touch; custom quenditeSmoke particle not ported
+bluebell	-	bluebell	ported	
+morgulShroom	-	morgul_shroom	placeholder	block + Mordor-soil rule + spreading near water ported; eating gives the non-aligned effect (poison 4 s, no food) because the Mordor-alignment food bonus (4/0.4) needs the alignment system
+clover	0	clover	ported	grass-tinted (LOTRPlants2Client)
+clover	1	four_leaf_clover	ported	grass-tinted, not replaceable
+marshLights	-	marsh_lights	placeholder	invisible no-item block that must sit on water; custom marshLight/marshFlame particles missing
+deadPlant	-	dead_marsh_plant	existing	
+asphodel	-	asphodel	ported	
+dwarfHerb	-	dwarfwort	ported	
+mordorThorn	-	stabbing_thorn	existing	
+mordorMoss	-	withered_moss	existing	
+doubleFlower	0	black_iris	existing	
+doubleFlower	1	yellow_iris	existing	
+doubleFlower	2	hibiscus	existing	
+doubleFlower	3	flame_of_harad	existing	
+bananaBlock	-	banana	ported	hanging fruit on log sides, placed by the banana item; drops lotr:banana
+dateBlock	-	date	ported	hanging fruit on log sides, placed by the date item; drops lotr:date
+thatch	0	thatch	existing	
+thatch	1	reed_thatch	existing	
+fangornPlant	0	tears_of_yavanna	existing	
+fangornPlant	1	fangorns_beard	existing	
+fangornPlant	2	huorn_leaf	existing	
+fangornPlant	3	elfsong	existing	
+fangornPlant	4	sunfruit	existing	
+fangornPlant	5	moonflower	existing	
+fangornRiverweed	-	riverweed	existing	
+thatchFloor	-	thatch_flooring	ported	vanilla CarpetBlock
+aridGrass	-	arid_grass	ported	also survives on sand; drops like vanilla short grass
+tallGrass	0	short_grass	existing	biome grass tint added (LOTRPlants2Client + tinted models)
+tallGrass	1	flowery_grass	existing	biome grass tint added (LOTRPlants2Client + tinted models)
+tallGrass	2	wheatgrass	existing	biome grass tint added (LOTRPlants2Client + tinted models)
+tallGrass	3	thistle	existing	biome grass tint added (LOTRPlants2Client + tinted models)
+tallGrass	4	nettles	existing	biome grass tint added (LOTRPlants2Client + tinted models)
+tallGrass	5	jungle_sprout	existing	biome grass tint added (LOTRPlants2Client + tinted models)
+haradFlower	0	red_sand_gem	existing	
+haradFlower	1	yellow_sand_gem	existing	
+haradFlower	2	harad_daisy	existing	
+haradFlower	3	southbells	existing	
+flaxPlant	-	wild_flax	ported	wild plant; id flax_plant is the crop (LOTRPlants)
+flaxCrop	-	flax_plant	existing	
+berryBush	0	blueberry_bush	ported	state berries=false
+berryBush	1	blackberry_bush	ported	state berries=false
+berryBush	2	raspberry_bush	ported	state berries=false
+berryBush	3	cranberry_bush	ported	state berries=false
+berryBush	4	elderberry_bush	ported	state berries=false
+berryBush	5	wildberry_bush	ported	state berries=false
+berryBush	8	blueberry_bush	merged	state berries=true of lotr:blueberry_bush
+berryBush	9	blackberry_bush	merged	state berries=true of lotr:blackberry_bush
+berryBush	10	raspberry_bush	merged	state berries=true of lotr:raspberry_bush
+berryBush	11	cranberry_bush	merged	state berries=true of lotr:cranberry_bush
+berryBush	12	elderberry_bush	merged	state berries=true of lotr:elderberry_bush
+berryBush	13	wildberry_bush	merged	state berries=true of lotr:wildberry_bush
+mordorGrass	-	mordor_scrub	existing	
+mordorDirt	-	mordor_dirt	existing	
+mud	0	jungle_mud	ported	
+mud	1	barren_jungle_mud	ported	grass does not spread onto it
+mudGrass	-	jungle_grass	ported	spreads onto / decays into jungle_mud; hoe -> jungle_mud_farmland (neoforge transformables data map)
+mudFarmland	-	jungle_mud_farmland	ported	vanilla FarmlandBlock reverting to jungle_mud
+reeds	-	reeds	existing	
+cornStalk	-	corn_stalks	ported	grows 3 high, upper segments grow lotr:corn (right-click to pick)
+dirtPath	0	dirt_path	ported	
+dirtPath	1	jungle_mud_path	ported	
+willowVines	-	willow_vines	ported	vanilla VineBlock
+leekCrop	-	leek_plant	ported	
+turnipCrop	-	turnip_plant	existing	
+driedReeds	-	dried_reeds	existing	
+grapevine	-	grapevine_post	ported	
+grapevineRed	-	red_grapevine	ported	grows on a post over farmland; harvest/break returns the post. Grapes item (i4 bucket) not registered yet, so it drops seeds only; Dorwinion 1.6x growth bonus missing (no biomes yet)
+grapevineWhite	-	green_grapevine	ported	grows on a post over farmland; harvest/break returns the post. Grapes item (i4 bucket) not registered yet, so it drops seeds only; Dorwinion 1.6x growth bonus missing (no biomes yet)
+mirkVines	-	mirkwood_vines	ported	vanilla VineBlock
+morgulFlower	-	morgul_flower	existing	
+blackroot	-	blackroot	ported	
+marigold	-	marigold	ported	
+rhunFlower	0	blue_chrysanthemum	existing	
+rhunFlower	1	orange_chrysanthemum	existing	
+rhunFlower	2	pink_chrysanthemum	existing	
+rhunFlower	3	yellow_chrysanthemum	existing	
+rhunFlower	4	white_chrysanthemum	existing	
+yamCrop	-	yam_plant	ported	
+coralReef	-	coral_reef	ported	hurts land mobs like cactus; lotr:coral item not registered yet, so it drops itself (no XP); coral plant overlay render approximated by a plain cube
+lavender	-	lavender	ported	
+pipeweedSeeds	-	pipeweed_seeds	existing	
+lettuce	-	lettuce	existing	
+banana	-	banana	ported	food 2/0.5, places the banana block on logs
+date	-	date	ported	food 2/0.3, places the date block on logs
+flaxSeeds	-	flax_seeds	existing	
+blueberry	-	blueberry	ported	food 2/0.2
+blackberry	-	blackberry	ported	food 2/0.2
+raspberry	-	raspberry	ported	food 2/0.2
+cranberry	-	cranberry	ported	food 2/0.2
+elderberry	-	elderberry	ported	food 2/0.2
+leek	-	leek	ported	food 2/0.3, plants leek_plant
+turnip	-	turnip	existing	
+seedsGrapeRed	-	red_grape_seeds	ported	plants red_grapevine on a grapevine post
+seedsGrapeWhite	-	green_grape_seeds	ported	plants green_grapevine on a grapevine post
+wildberry	-	wildberry	ported	food 2/0.2 + poison 4.5 s (1.7.10: random 3-6 s)
+yam	-	yam	ported	food 1/0.4, 40% hunger 15 s, plants yam_plant

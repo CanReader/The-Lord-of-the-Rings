@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_dye",
+  "dye": "#minecraft:dyes",
+  "result": {
+    "id": "lotr:feather_dyed"
+  },
+  "target": [
+    "minecraft:feather",
+    "lotr:feather_dyed"
+  ]
+}

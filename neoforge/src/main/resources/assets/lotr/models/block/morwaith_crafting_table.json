@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/moredain_crafting_table_side",
+    "down": "minecraft:block/terracotta",
+    "up": "lotr:block/moredain_crafting_table_top",
+    "north": "lotr:block/moredain_crafting_table_side",
+    "south": "lotr:block/moredain_crafting_table_side",
+    "east": "lotr:block/moredain_crafting_table_side",
+    "west": "lotr:block/moredain_crafting_table_side"
+  }
+}

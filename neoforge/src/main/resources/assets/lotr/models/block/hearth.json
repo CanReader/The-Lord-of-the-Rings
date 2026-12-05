@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "lotr:block/hearth_bottom",
+    "top": "lotr:block/hearth_top",
+    "side": "lotr:block/hearth_side"
+  }
+}

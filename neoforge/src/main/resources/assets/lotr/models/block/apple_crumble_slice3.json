@@ -1,0 +1,43 @@
+{
+  "textures": {
+    "particle": "lotr:block/apple_crumble_side",
+    "apple_crumble_bottom": "lotr:block/apple_crumble_bottom",
+    "apple_crumble_top": "lotr:block/apple_crumble_top",
+    "apple_crumble_side": "lotr:block/apple_crumble_side",
+    "apple_crumble_inner": "lotr:block/apple_crumble_inner"
+  },
+  "elements": [
+    {
+      "from": [
+        8.0,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        8,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#apple_crumble_bottom"
+        },
+        "up": {
+          "texture": "#apple_crumble_top"
+        },
+        "north": {
+          "texture": "#apple_crumble_side"
+        },
+        "south": {
+          "texture": "#apple_crumble_side"
+        },
+        "west": {
+          "texture": "#apple_crumble_inner"
+        },
+        "east": {
+          "texture": "#apple_crumble_side"
+        }
+      }
+    }
+  ]
+}

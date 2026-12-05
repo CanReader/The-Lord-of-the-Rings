@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "lotr:jungle_mud"
+  },
+  "pattern": [
+    "XX"
+  ],
+  "result": {
+    "id": "lotr:jungle_mud_path",
+    "count": 2
+  }
+}

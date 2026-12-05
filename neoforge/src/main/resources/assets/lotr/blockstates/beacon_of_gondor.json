@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "lotr:block/beacon_of_gondor"
+    }
+  }
+}

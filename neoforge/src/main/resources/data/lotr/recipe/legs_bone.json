@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"X":["minecraft:bone","lotr:orc_bone","lotr:elf_bone","lotr:dwarf_bone","lotr:hobbit_bone","lotr:troll_bone","lotr:warg_bone"]},"pattern":["XXX","X X","X X"],"result":{"id":"lotr:legs_bone"}}
