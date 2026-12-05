@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "minecraft:stick",
+    "Y": "#minecraft:planks"
+  },
+  "pattern": [
+    "X X",
+    "YYY"
+  ],
+  "result": {
+    "id": "lotr:weapon_rack"
+  }
+}

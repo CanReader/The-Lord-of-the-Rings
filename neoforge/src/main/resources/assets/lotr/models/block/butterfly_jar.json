@@ -1,0 +1,99 @@
+{
+  "textures": {
+    "particle": "lotr:block/butterfly_jar_glass",
+    "butterfly_jar_glass": "lotr:block/butterfly_jar_glass",
+    "butterfly_jar_lid": "lotr:block/butterfly_jar_lid"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        9,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#butterfly_jar_glass"
+        },
+        "up": {
+          "texture": "#butterfly_jar_glass"
+        },
+        "north": {
+          "texture": "#butterfly_jar_glass"
+        },
+        "south": {
+          "texture": "#butterfly_jar_glass"
+        },
+        "west": {
+          "texture": "#butterfly_jar_glass"
+        },
+        "east": {
+          "texture": "#butterfly_jar_glass"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        9,
+        4
+      ],
+      "to": [
+        12,
+        11,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#butterfly_jar_glass"
+        },
+        "south": {
+          "texture": "#butterfly_jar_glass"
+        },
+        "west": {
+          "texture": "#butterfly_jar_glass"
+        },
+        "east": {
+          "texture": "#butterfly_jar_glass"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        11,
+        3
+      ],
+      "to": [
+        13,
+        12,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#butterfly_jar_lid"
+        },
+        "up": {
+          "texture": "#butterfly_jar_lid"
+        },
+        "north": {
+          "texture": "#butterfly_jar_lid"
+        },
+        "south": {
+          "texture": "#butterfly_jar_lid"
+        },
+        "west": {
+          "texture": "#butterfly_jar_lid"
+        },
+        "east": {
+          "texture": "#butterfly_jar_lid"
+        }
+      }
+    }
+  ]
+}

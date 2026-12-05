@@ -1,0 +1,10 @@
+{
+  "parent": "lotr:block/template_bed_head",
+  "textures": {
+    "particle": "minecraft:block/oak_planks",
+    "down": "minecraft:block/oak_planks",
+    "east": "lotr:block/straw_bed_head_side",
+    "up": "lotr:block/straw_bed_head_top",
+    "north": "lotr:block/straw_bed_head_end"
+  }
+}

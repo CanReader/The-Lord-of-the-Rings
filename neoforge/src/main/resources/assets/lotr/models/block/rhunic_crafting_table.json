@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/rhun_crafting_table_side",
+    "down": "lotr:block/brick5_rhun",
+    "up": "lotr:block/rhun_crafting_table_top",
+    "north": "lotr:block/rhun_crafting_table_side",
+    "south": "lotr:block/rhun_crafting_table_side",
+    "east": "lotr:block/rhun_crafting_table_side",
+    "west": "lotr:block/rhun_crafting_table_side"
+  }
+}

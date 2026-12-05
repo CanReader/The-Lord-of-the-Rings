@@ -1,0 +1,10 @@
+{
+  "parent": "lotr:block/template_bed_head",
+  "textures": {
+    "particle": "lotr:block/planks_charred",
+    "down": "lotr:block/planks_charred",
+    "east": "lotr:block/orc_bed_head_side",
+    "up": "lotr:block/orc_bed_head_top",
+    "north": "lotr:block/orc_bed_head_end"
+  }
+}

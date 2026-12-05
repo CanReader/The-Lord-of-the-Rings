@@ -1,0 +1,43 @@
+{
+  "textures": {
+    "particle": "lotr:block/lemon_cake_side",
+    "lemon_cake_bottom": "lotr:block/lemon_cake_bottom",
+    "lemon_cake_top": "lotr:block/lemon_cake_top",
+    "lemon_cake_side": "lotr:block/lemon_cake_side",
+    "lemon_cake_inner": "lotr:block/lemon_cake_inner"
+  },
+  "elements": [
+    {
+      "from": [
+        5.6667,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        8,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#lemon_cake_bottom"
+        },
+        "up": {
+          "texture": "#lemon_cake_top"
+        },
+        "north": {
+          "texture": "#lemon_cake_side"
+        },
+        "south": {
+          "texture": "#lemon_cake_side"
+        },
+        "west": {
+          "texture": "#lemon_cake_inner"
+        },
+        "east": {
+          "texture": "#lemon_cake_side"
+        }
+      }
+    }
+  ]
+}

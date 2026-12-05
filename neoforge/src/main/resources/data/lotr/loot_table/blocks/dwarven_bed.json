@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lotr:dwarven_bed",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "lotr:dwarven_bed",
+            "state": {
+              "part": "head"
+            }
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "lotr:blocks/dwarven_bed"
+}

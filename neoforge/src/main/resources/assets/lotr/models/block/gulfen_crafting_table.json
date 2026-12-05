@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/gulf_crafting_table_side",
+    "down": "minecraft:block/sandstone_bottom",
+    "up": "lotr:block/gulf_crafting_table_top",
+    "north": "lotr:block/gulf_crafting_table_side",
+    "south": "lotr:block/gulf_crafting_table_side",
+    "east": "lotr:block/gulf_crafting_table_side",
+    "west": "lotr:block/gulf_crafting_table_side"
+  }
+}

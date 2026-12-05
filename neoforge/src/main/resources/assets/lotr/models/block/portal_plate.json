@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "particle": "minecraft:block/nether_portal",
+    "nether_portal": "minecraft:block/nether_portal"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        1,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#nether_portal"
+        },
+        "up": {
+          "texture": "#nether_portal"
+        },
+        "north": {
+          "texture": "#nether_portal"
+        },
+        "south": {
+          "texture": "#nether_portal"
+        },
+        "west": {
+          "texture": "#nether_portal"
+        },
+        "east": {
+          "texture": "#nether_portal"
+        }
+      }
+    }
+  ]
+}

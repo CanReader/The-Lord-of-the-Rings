@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "#minecraft:logs"
+  },
+  "pattern": [
+    "XX"
+  ],
+  "result": {
+    "id": "lotr:wooden_plate",
+    "count": 2
+  }
+}
