@@ -1,0 +1,194 @@
+{
+  "feature": "lotr:patch/pine_leaves",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 3
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 70
+        },
+        "max_inclusive": {
+          "absolute": 160
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:count",
+      "count": 64
+    },
+    {
+      "type": "minecraft:offset",
+      "x": {
+        "type": "minecraft:uniform",
+        "min_inclusive": -2,
+        "max_inclusive": 2
+      },
+      "y": {
+        "type": "minecraft:uniform",
+        "min_inclusive": -2,
+        "max_inclusive": 2
+      },
+      "z": {
+        "type": "minecraft:uniform",
+        "min_inclusive": -2,
+        "max_inclusive": 2
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          {
+            "type": "minecraft:any_of",
+            "predicates": [
+              {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_block_tag",
+                    "tag": "minecraft:base_stone_overworld",
+                    "offset": [
+                      -1,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "lotr:mordor_rock",
+                      "lotr:gondor_rock",
+                      "lotr:rohan_rock",
+                      "lotr:blue_rock",
+                      "lotr:red_rock",
+                      "lotr:chalk",
+                      "minecraft:sandstone",
+                      "minecraft:cobblestone"
+                    ],
+                    "offset": [
+                      -1,
+                      0,
+                      0
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_block_tag",
+                    "tag": "minecraft:base_stone_overworld",
+                    "offset": [
+                      1,
+                      0,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "lotr:mordor_rock",
+                      "lotr:gondor_rock",
+                      "lotr:rohan_rock",
+                      "lotr:blue_rock",
+                      "lotr:red_rock",
+                      "lotr:chalk",
+                      "minecraft:sandstone",
+                      "minecraft:cobblestone"
+                    ],
+                    "offset": [
+                      1,
+                      0,
+                      0
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_block_tag",
+                    "tag": "minecraft:base_stone_overworld",
+                    "offset": [
+                      0,
+                      0,
+                      -1
+                    ]
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "lotr:mordor_rock",
+                      "lotr:gondor_rock",
+                      "lotr:rohan_rock",
+                      "lotr:blue_rock",
+                      "lotr:red_rock",
+                      "lotr:chalk",
+                      "minecraft:sandstone",
+                      "minecraft:cobblestone"
+                    ],
+                    "offset": [
+                      0,
+                      0,
+                      -1
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_block_tag",
+                    "tag": "minecraft:base_stone_overworld",
+                    "offset": [
+                      0,
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "lotr:mordor_rock",
+                      "lotr:gondor_rock",
+                      "lotr:rohan_rock",
+                      "lotr:blue_rock",
+                      "lotr:red_rock",
+                      "lotr:chalk",
+                      "minecraft:sandstone",
+                      "minecraft:cobblestone"
+                    ],
+                    "offset": [
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

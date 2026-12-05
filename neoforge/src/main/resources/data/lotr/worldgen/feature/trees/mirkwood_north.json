@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/green_oak",
+      "weight": 1000
+    },
+    {
+      "data": "lotr:tree/green_oak_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/red_oak",
+      "weight": 15
+    },
+    {
+      "data": "lotr:tree/red_oak_large",
+      "weight": 10
+    },
+    {
+      "data": "lotr:tree/oak",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/mirk_oak",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/spruce",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/spruce_thin",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/spruce_mega",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/spruce_mega_thin",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/chestnut",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/chestnut_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/larch",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/fir",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/pine",
+      "weight": 400
+    },
+    {
+      "data": "lotr:tree/aspen",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/aspen_large",
+      "weight": 10
+    }
+  ]
+}

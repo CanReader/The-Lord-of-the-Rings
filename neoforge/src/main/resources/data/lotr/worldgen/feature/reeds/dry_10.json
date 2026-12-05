@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/dried_reeds_16",
+      "weight": 10
+    },
+    {
+      "data": "lotr:patch/reeds_16",
+      "weight": 90
+    }
+  ]
+}

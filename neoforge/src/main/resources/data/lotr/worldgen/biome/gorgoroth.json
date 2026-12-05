@@ -13,16 +13,34 @@
   },
   "features": [
     [],
+    [
+      "lotr:lake_water",
+      "lotr:lake_lava"
+    ],
+    [
+      "lotr:surface_gravel"
+    ],
     [],
     [],
     [],
     [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+      "lotr:cave_cobwebs",
+      "lotr:stalactites"
+    ],
+    [
+      "lotr:spring_lava_mordor"
+    ],
+    [
+      "lotr:trees_extra/mordor",
+      "lotr:mushrooms/brown_mushroom_random_y",
+      "lotr:mushrooms/red_mushroom_random_y",
+      "lotr:cane/10",
+      "lotr:reeds/dry_100_1"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
   ],
   "has_precipitation": false,
   "temperature": 2.0

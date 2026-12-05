@@ -1,0 +1,20 @@
+{
+  "feature": "lotr:trees/anduin_hills",
+  "placement": [
+    {
+      "type": "lotr:tree_cluster",
+      "size": 4,
+      "chance": 20
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "MOTION_BLOCKING"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

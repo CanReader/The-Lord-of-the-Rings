@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/dark_oak",
+      "weight": 400
+    },
+    {
+      "data": "lotr:tree/oak",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/oak_tall",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/oak_taller",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/birch",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/birch_tall",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/birch_large",
+      "weight": 10
+    },
+    {
+      "data": "lotr:tree/beech",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/beech_large",
+      "weight": 10
+    },
+    {
+      "data": "lotr:tree/oak_fangorn",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/beech_fangorn",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/aspen",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/aspen_large",
+      "weight": 10
+    }
+  ]
+}

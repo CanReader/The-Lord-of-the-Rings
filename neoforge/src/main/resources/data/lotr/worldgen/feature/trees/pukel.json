@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/oak",
+      "weight": 400
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/oak_party",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/birch",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/birch_large",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/beech",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/beech_large",
+      "weight": 20
+    },
+    {
+      "data": "lotr:tree/chestnut",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/chestnut_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/dark_oak",
+      "weight": 500
+    },
+    {
+      "data": "lotr:tree/dark_oak_party",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/fir",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/pine",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/spruce",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/larch",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/apple",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/pear",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/plum",
+      "weight": 5
+    },
+    {
+      "data": "lotr:tree/oak_shrub",
+      "weight": 300
+    }
+  ]
+}

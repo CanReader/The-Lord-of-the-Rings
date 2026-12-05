@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:patch/athelas",
+      "weight": 10
+    }
+  ]
+}

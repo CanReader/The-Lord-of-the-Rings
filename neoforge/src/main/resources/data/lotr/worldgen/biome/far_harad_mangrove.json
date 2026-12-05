@@ -11,8 +11,17 @@
   },
   "features": [
     [],
-    [],
-    [],
+    [
+      "lotr:lake_water",
+      "lotr:lake_lava"
+    ],
+    [
+      "lotr:patch_water/quagmire_in_dirt_sand_1",
+      "lotr:patch_water/sand_in_dirt_sand_4",
+      "lotr:patch_water/clay_in_dirt_sand_3",
+      "lotr:surface_gravel",
+      "lotr:local/mangrove_roots"
+    ],
     [],
     [],
     [],
@@ -32,10 +41,35 @@
       "lotr:ore_tin",
       "lotr:ore_topaz"
     ],
-    [],
-    [],
-    [],
-    []
+    [
+      "lotr:cave_cobwebs",
+      "lotr:stalactites"
+    ],
+    [
+      "lotr:spring_water",
+      "lotr:spring_lava"
+    ],
+    [
+      "lotr:trees/far_harad_mangrove",
+      "lotr:trees_extra/far_harad_mangrove_water",
+      "lotr:fallen_leaves/3",
+      "lotr:leaf_bushes/2",
+      "lotr:vines/20",
+      "lotr:flowers/river_3",
+      "lotr:double_flowers/harad_mountains_1",
+      "lotr:grass/default_fern_8",
+      "lotr:double_grass/tall_grass_2_12",
+      "lotr:waterlily/3",
+      "lotr:mushrooms/brown_mushroom_random_y",
+      "lotr:mushrooms/red_mushroom_random_y",
+      "lotr:cane/10",
+      "lotr:reeds/dry_10_1",
+      "lotr:pumpkins",
+      "lotr:berry_bushes"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
   ],
   "has_precipitation": true,
   "temperature": 1.0

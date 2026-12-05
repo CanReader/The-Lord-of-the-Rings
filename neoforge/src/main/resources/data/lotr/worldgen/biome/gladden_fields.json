@@ -9,8 +9,16 @@
   },
   "features": [
     [],
-    [],
-    [],
+    [
+      "lotr:lake_water",
+      "lotr:lake_lava"
+    ],
+    [
+      "lotr:patch_water/clay_in_dirt_grass_block_3",
+      "lotr:patch_water/quagmire_in_dirt_grass_block_1",
+      "lotr:surface_gravel",
+      "lotr:local/anduin_hills_boulders"
+    ],
     [],
     [],
     [],
@@ -30,10 +38,35 @@
       "lotr:ore_tin",
       "lotr:ore_topaz"
     ],
-    [],
-    [],
-    [],
-    []
+    [
+      "lotr:cave_cobwebs",
+      "lotr:stalactites"
+    ],
+    [
+      "lotr:spring_water",
+      "lotr:spring_lava"
+    ],
+    [
+      "lotr:trees/gladden_fields",
+      "lotr:trees_cluster/gladden_fields",
+      "lotr:willows/1",
+      "lotr:fallen_leaves/0_or_1_3in20",
+      "lotr:leaf_bushes/0_or_1_3in20",
+      "lotr:flowers/river_2",
+      "lotr:double_flowers/gladden_fields_10",
+      "lotr:grass/default_8",
+      "lotr:double_grass/tall_grass_8",
+      "lotr:waterlily/4",
+      "lotr:mushrooms/brown_mushroom_random_y",
+      "lotr:mushrooms/red_mushroom_random_y",
+      "lotr:cane/20",
+      "lotr:reeds/dry_10_3",
+      "lotr:pumpkins",
+      "lotr:berry_bushes"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
   ],
   "has_precipitation": true,
   "temperature": 0.6

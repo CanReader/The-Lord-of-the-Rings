@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/pine",
+      "weight": 1000
+    },
+    {
+      "data": "lotr:tree/pine_shrub",
+      "weight": 200
+    },
+    {
+      "data": "lotr:tree/fir",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/spruce",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/aspen",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/aspen_large",
+      "weight": 50
+    },
+    {
+      "data": "lotr:tree/oak",
+      "weight": 100
+    },
+    {
+      "data": "lotr:tree/oak_large",
+      "weight": 50
+    }
+  ]
+}

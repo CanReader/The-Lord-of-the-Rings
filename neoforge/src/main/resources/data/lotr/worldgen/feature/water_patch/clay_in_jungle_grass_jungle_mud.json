@@ -1,0 +1,13 @@
+{
+  "type": "lotr:water_patch",
+  "state": "minecraft:clay",
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "lotr:jungle_grass",
+      "lotr:jungle_mud"
+    ]
+  },
+  "radius": 5,
+  "half_height": 1
+}

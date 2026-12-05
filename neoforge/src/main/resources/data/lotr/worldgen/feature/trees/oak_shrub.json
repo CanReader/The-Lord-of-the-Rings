@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": "lotr:tree/oak_shrub",
+      "weight": 1
+    }
+  ]
+}
