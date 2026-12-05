@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "lotr:block/rusted_orc_plating"
+      },
+      {
+        "model": "lotr:block/rusted_orc_plating",
+        "y": 90
+      },
+      {
+        "model": "lotr:block/rusted_orc_plating",
+        "y": 180
+      },
+      {
+        "model": "lotr:block/rusted_orc_plating",
+        "y": 270
+      }
+    ]
+  }
+}

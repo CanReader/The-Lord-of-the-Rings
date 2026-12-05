@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "lotr:coral"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:coral_block"
+  ],
+  "result": {
+    "count": 4,
+    "id": "lotr:coral"
+  }
+}

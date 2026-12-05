@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "lotr:block/smooth_stone_rohan_top",
+    "side": "lotr:block/smooth_stone_rohan_side"
+  }
+}

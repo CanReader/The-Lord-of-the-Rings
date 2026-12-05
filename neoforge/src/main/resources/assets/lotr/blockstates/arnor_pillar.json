@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "lotr:block/arnor_pillar"
+    },
+    "axis=x": {
+      "model": "lotr:block/arnor_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "lotr:block/arnor_pillar",
+      "x": 90
+    }
+  }
+}

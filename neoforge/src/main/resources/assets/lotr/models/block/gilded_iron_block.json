@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "lotr:block/ore_storage2_gilded_iron"
+  }
+}

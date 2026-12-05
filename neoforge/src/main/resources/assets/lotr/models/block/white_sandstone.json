@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "lotr:block/white_sandstone_top",
+    "bottom": "lotr:block/white_sandstone_bottom",
+    "side": "lotr:block/white_sandstone"
+  }
+}

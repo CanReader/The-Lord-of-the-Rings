@@ -1,0 +1,300 @@
+old_field	meta	new_id	status	note
+rock	0	lotr:mordor_rock	existing	registered by LOTRBuildingBlocks
+rock	1	lotr:gondor_rock	existing	registered by LOTRBuildingBlocks
+rock	2	lotr:rohan_rock	existing	registered by LOTRBuildingBlocks
+rock	3	lotr:blue_rock	existing	registered by LOTRBuildingBlocks
+rock	4	lotr:red_rock	existing	registered by LOTRBuildingBlocks
+rock	5	lotr:chalk	existing	registered by LOTRBuildingBlocks
+oreCopper	-	lotr:ore_copper	existing	registered by LOTR
+oreTin	-	lotr:ore_tin	existing	registered by LOTR
+oreSilver	-	lotr:ore_silver	existing	registered by LOTR
+oreMithril	-	lotr:ore_mithril	existing	registered by LOTR
+oreNaurite	-	lotr:ore_naurite	existing	registered by LOTROres
+oreQuendite	-	lotr:ore_quendite	existing	registered by LOTROres
+oreGlowstone	-	lotr:ore_glowstone	existing	registered by LOTROres
+oreSulfur	-	lotr:ore_sulfur	existing	registered by LOTROres
+oreSaltpeter	-	lotr:ore_saltpeter	existing	registered by LOTROres
+oreSalt	-	lotr:ore_salt	existing	registered by LOTROres
+brick	0	lotr:mordor_brick	existing	registered by LOTRBuildingBlocks
+brick	1	lotr:gondor_brick	existing	registered by LOTRBuildingBlocks
+brick	2	lotr:gondor_brick_mossy	existing	registered by LOTRBuildingBlocks
+brick	3	lotr:gondor_brick_cracked	existing	registered by LOTRBuildingBlocks
+brick	4	lotr:rohan_brick	existing	registered by LOTRBuildingBlocks
+brick	5	lotr:gondor_brick_carved	existing	registered by LOTRBuildingBlocks
+brick	6	lotr:dwarven_brick	existing	registered by LOTRBuildingBlocks
+brick	7	lotr:mordor_brick_cracked	existing	registered by LOTRBuildingBlocks
+brick	11	lotr:galadhrim_brick	existing	registered by LOTRDecorBlocks
+brick	12	lotr:galadhrim_brick_mossy	existing	registered by LOTRDecorBlocks
+brick	13	lotr:galadhrim_brick_cracked	existing	registered by LOTRDecorBlocks
+brick	14	lotr:blue_rock_brick	existing	registered by LOTRDecorBlocks
+brick	15	lotr:near_harad_brick	existing	registered by LOTRDecorBlocks
+brick	8	lotr:dwarven_brick_silver	ported	connected-texture trim baked into one texture (isolated-block look)
+brick	9	lotr:dwarven_brick_gold	ported	connected-texture trim baked into one texture (isolated-block look)
+brick	10	lotr:dwarven_brick_mithril	ported	connected-texture trim baked into one texture (isolated-block look)
+brick2	0	lotr:angmar_brick	existing	registered by LOTRDecorBlocks
+brick2	1	lotr:angmar_brick_cracked	existing	registered by LOTRDecorBlocks
+brick2	2	lotr:red_rock_brick	existing	registered by LOTRDecorBlocks
+brick2	3	lotr:arnor_brick	existing	registered by LOTRDecorBlocks
+brick2	4	lotr:arnor_brick_mossy	existing	registered by LOTRDecorBlocks
+brick2	5	lotr:arnor_brick_cracked	existing	registered by LOTRDecorBlocks
+brick2	6	lotr:arnor_brick_carved	existing	registered by LOTRDecorBlocks
+brick2	7	lotr:uruk_brick	existing	registered by LOTRDecorBlocks
+brick2	8	lotr:dol_guldur_brick	existing	registered by LOTRDecorBlocks
+brick2	9	lotr:dol_guldur_brick_cracked	existing	registered by LOTRDecorBlocks
+brick2	10	lotr:mordor_brick_carved	existing	registered by LOTRDecorBlocks
+brick2	11	lotr:numenorean_brick	existing	registered by LOTRDecorBlocks
+brick2	12	lotr:dwarven_brick_carved	existing	registered by LOTRDecorBlocks
+brick2	13	lotr:high_elven_brick_carved	existing	registered by LOTRDecorBlocks
+brick2	14	lotr:wood_elven_brick_carved	existing	registered by LOTRDecorBlocks
+brick2	15	lotr:galadhrim_brick_carved	existing	registered by LOTRDecorBlocks
+brick3	0	lotr:blue_rock_brick_carved	existing	registered by LOTRDecorBlocks
+brick3	1	lotr:red_rock_brick_carved	existing	registered by LOTRDecorBlocks
+brick3	2	lotr:high_elven_brick	existing	registered by LOTRDecorBlocks
+brick3	3	lotr:high_elven_brick_mossy	existing	registered by LOTRDecorBlocks
+brick3	4	lotr:high_elven_brick_cracked	existing	registered by LOTRDecorBlocks
+brick3	5	lotr:wood_elven_brick	existing	registered by LOTRDecorBlocks
+brick3	6	lotr:wood_elven_brick_mossy	existing	registered by LOTRDecorBlocks
+brick3	7	lotr:wood_elven_brick_cracked	existing	registered by LOTRDecorBlocks
+brick3	8	lotr:near_harad_brick_carved	existing	registered by LOTRDecorBlocks
+brick3	9	lotr:dol_amroth_brick	existing	registered by LOTRDecorBlocks
+brick3	10	lotr:morwaith_brick	existing	registered by LOTRDecorBlocks
+brick3	11	lotr:near_harad_brick_cracked	existing	registered by LOTRDecorBlocks
+brick3	13	lotr:near_harad_brick_red	existing	registered by LOTRDecorBlocks
+brick3	14	lotr:near_harad_brick_red_cracked	existing	registered by LOTRDecorBlocks
+brick3	15	lotr:near_harad_brick_red_carved	existing	registered by LOTRDecorBlocks
+brick3	12	lotr:dwarven_brick_glowing	ported	light 15 like the old glowstone light value
+brick4	0	lotr:tauredain_brick	existing	registered by LOTRDecorBlocks
+brick4	1	lotr:tauredain_brick_mossy	existing	registered by LOTRDecorBlocks
+brick4	2	lotr:tauredain_brick_cracked	existing	registered by LOTRDecorBlocks
+brick4	3	lotr:tauredain_brick_gold	existing	registered by LOTRDecorBlocks
+brick4	4	lotr:tauredain_brick_obsidian	existing	registered by LOTRDecorBlocks
+brick4	5	lotr:dwarven_brick_cracked	existing	registered by LOTRDecorBlocks
+brick4	6	lotr:black_gondor_brick_carved	existing	registered by LOTRDecorBlocks
+brick4	7	lotr:near_harad_brick_lapis	existing	registered by LOTRDecorBlocks
+brick4	8	lotr:high_elven_brick_silver	existing	registered by LOTRDecorBlocks
+brick4	9	lotr:galadhrim_brick_silver	existing	registered by LOTRDecorBlocks
+brick4	10	lotr:wood_elven_brick_silver	existing	registered by LOTRDecorBlocks
+brick4	11	lotr:high_elven_brick_gold	existing	registered by LOTRDecorBlocks
+brick4	12	lotr:galadhrim_brick_gold	existing	registered by LOTRDecorBlocks
+brick4	13	lotr:wood_elven_brick_gold	existing	registered by LOTRDecorBlocks
+brick4	14	lotr:dwarven_brick_obsidian	existing	registered by LOTRDecorBlocks
+brick4	15	lotr:chalk_brick	existing	registered by LOTRDecorBlocks
+brick5	0	lotr:mud_brick	ported	-
+brick5	1	lotr:dale_brick	ported	-
+brick5	2	lotr:dorwinion_brick	ported	-
+brick5	3	lotr:rohan_brick_carved	ported	-
+brick5	4	lotr:dorwinion_brick_mossy	ported	-
+brick5	5	lotr:dorwinion_brick_cracked	ported	-
+brick5	6	lotr:dorwinion_brick_carved	ported	-
+brick5	7	lotr:dorwinion_brick_flowers	ported	-
+brick5	8	lotr:gondor_brick_rustic	ported	-
+brick5	9	lotr:gondor_brick_rustic_mossy	ported	-
+brick5	10	lotr:gondor_brick_rustic_cracked	ported	-
+brick5	11	lotr:rhun_brick	ported	-
+brick5	12	lotr:rhun_brick_carved	ported	-
+brick5	13	lotr:rhun_brick_mossy	ported	-
+brick5	14	lotr:rhun_brick_cracked	ported	-
+brick5	15	lotr:rhun_brick_flowers	ported	-
+brick6	0	lotr:rhun_brick_gold	ported	-
+brick6	1	lotr:rhun_brick_red	ported	-
+brick6	2	lotr:rhun_brick_red_carved	ported	-
+brick6	3	lotr:dale_brick_mossy	ported	-
+brick6	4	lotr:dale_brick_cracked	ported	-
+brick6	5	lotr:dale_brick_carved	ported	-
+brick6	6	lotr:umbar_brick	ported	-
+brick6	7	lotr:umbar_brick_cracked	ported	-
+brick6	8	lotr:umbar_brick_carved	ported	-
+brick6	9	lotr:black_umbar_brick_carved	ported	-
+brick6	10	lotr:angmar_brick_snow	ported	-
+brick6	11	lotr:dol_guldur_brick_mossy	ported	-
+brick6	12	lotr:dol_guldur_brick_carved	ported	-
+brick6	13	lotr:morwaith_brick_cracked	ported	-
+redBrick	0	lotr:brick_mossy	ported	id fixed by the merged brick_mossy_stairs recipe
+redBrick	1	lotr:brick_cracked	ported	id fixed by the merged brick_cracked_stairs recipe
+cobblebrick	0	lotr:drystone	ported	connected-texture border baked into one texture (isolated-block look)
+pillar	0	lotr:dwarven_pillar	existing	registered by LOTRDecorBlocks
+pillar	1	lotr:galadhrim_pillar	existing	registered by LOTRDecorBlocks
+pillar	2	lotr:galadhrim_cracked_pillar	existing	registered by LOTRDecorBlocks
+pillar	3	lotr:blue_rock_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar	4	lotr:red_rock_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar	5	lotr:near_harad_pillar	existing	registered by LOTRDecorBlocks
+pillar	6	lotr:gondor_pillar	existing	registered by LOTRDecorBlocks
+pillar	7	lotr:mordor_pillar	existing	registered by LOTRDecorBlocks
+pillar	8	lotr:rohan_pillar	existing	registered by LOTRDecorBlocks
+pillar	9	lotr:numenorean_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar	10	lotr:high_elven_pillar	existing	registered by LOTRDecorBlocks
+pillar	11	lotr:high_elven_cracked_pillar	existing	registered by LOTRDecorBlocks
+pillar	12	lotr:wood_elven_pillar	existing	registered by LOTRDecorBlocks
+pillar	13	lotr:wood_elven_cracked_pillar	existing	registered by LOTRDecorBlocks
+pillar	14	lotr:tauredain_pillar	existing	registered by LOTRDecorBlocks
+pillar	15	lotr:near_harad_red_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	0	lotr:dwarven_cracked_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	1	lotr:chalk_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	2	lotr:stone_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	3	lotr:brick_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	4	lotr:angmar_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	5	lotr:dale_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	6	lotr:dorwinion_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	7	lotr:dorwinion_mossy_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	8	lotr:rhun_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	9	lotr:rhun_red_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	10	lotr:umbar_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	11	lotr:tauredain_gold_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	12	lotr:tauredain_obsidian_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	13	lotr:arnor_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	14	lotr:arnor_cracked_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar2	15	lotr:uruk_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+pillar3	0	lotr:dol_guldur_pillar	ported	plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+smoothStone	0	lotr:smooth_mordor_rock	ported	-
+smoothStone	1	lotr:smooth_gondor_rock	ported	-
+smoothStone	2	lotr:smooth_rohan_rock	ported	-
+smoothStone	3	lotr:smooth_blue_rock	ported	-
+smoothStone	4	lotr:smooth_red_rock	ported	-
+smoothStone	5	lotr:smooth_chalk	ported	-
+smoothStoneV	0	minecraft:smooth_stone	vanilla	old block reused the vanilla double stone slab top texture
+utumnoBrick	0	lotr:utumno_brick_fire	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); fire source: burns forever on top (infiniburn tag)
+utumnoBrick	1	lotr:utumno_brick_burning	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); light 12; fire source (infiniburn tag)
+utumnoBrick	2	lotr:utumno_brick_ice	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet)
+utumnoBrick	3	lotr:utumno_brick_ice_glowing	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); light 12
+utumnoBrick	4	lotr:utumno_brick_obsidian	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet)
+utumnoBrick	5	lotr:utumno_brick_obsidian_fire	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); light 12
+utumnoBrick	6	lotr:utumno_tile_ice	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet)
+utumnoBrick	7	lotr:utumno_tile_obsidian	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet)
+utumnoBrick	8	lotr:utumno_tile_fire	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet)
+utumnoPillar	0	lotr:utumno_pillar_fire	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+utumnoPillar	1	lotr:utumno_pillar_ice	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+utumnoPillar	2	lotr:utumno_pillar_obsidian	placeholder	missing UtumnoBlock rule (in the Utumno dimension only the Utumno pickaxe can mine it; no Utumno dimension yet); plain side texture (old connected top/middle/bottom side textures not used), like LOTRDecorBlocks
+utumnoBrickEntrance	-	lotr:utumno_entrance_brick	ported	unbreakable; drops lotr:utumno_brick_ice like the old block
+utumnoReturnLight	-	minecraft:light	vanilla	invisible non-collidable light-15 marker placed by the Utumno return portal = vanilla light block
+guldurilBrick	0	lotr:gulduril_mordor_brick	placeholder	missing animated gulduril glow overlay (LOTRTileEntityGulduril + TESR); looks like mordor_brick with light 11; drops mordor_brick (itself with silk touch)
+guldurilBrick	1	lotr:gulduril_mordor_brick_cracked	placeholder	missing animated gulduril glow overlay (LOTRTileEntityGulduril + TESR); looks like mordor_brick_cracked with light 11; drops mordor_brick_cracked (itself with silk touch)
+guldurilBrick	2	lotr:gulduril_angmar_brick	placeholder	missing animated gulduril glow overlay (LOTRTileEntityGulduril + TESR); looks like angmar_brick with light 11; drops angmar_brick (itself with silk touch)
+guldurilBrick	3	lotr:gulduril_angmar_brick_cracked	placeholder	missing animated gulduril glow overlay (LOTRTileEntityGulduril + TESR); looks like angmar_brick_cracked with light 11; drops angmar_brick_cracked (itself with silk touch)
+guldurilBrick	4	lotr:gulduril_dol_guldur_brick	placeholder	missing animated gulduril glow overlay (LOTRTileEntityGulduril + TESR); looks like dol_guldur_brick with light 11; drops dol_guldur_brick (itself with silk touch)
+guldurilBrick	5	lotr:gulduril_dol_guldur_brick_cracked	placeholder	missing animated gulduril glow overlay (LOTRTileEntityGulduril + TESR); looks like dol_guldur_brick_cracked with light 11; drops dol_guldur_brick_cracked (itself with silk touch)
+guldurilBrick	6	lotr:gulduril_gondor_brick	placeholder	missing animated gulduril glow overlay (LOTRTileEntityGulduril + TESR); looks like gondor_brick with light 11; drops gondor_brick (itself with silk touch)
+guldurilBrick	7	lotr:gulduril_gondor_brick_mossy	placeholder	missing animated gulduril glow overlay (LOTRTileEntityGulduril + TESR); looks like gondor_brick_mossy with light 11; drops gondor_brick_mossy (itself with silk touch)
+guldurilBrick	8	lotr:gulduril_gondor_brick_cracked	placeholder	missing animated gulduril glow overlay (LOTRTileEntityGulduril + TESR); looks like gondor_brick_cracked with light 11; drops gondor_brick_cracked (itself with silk touch)
+guldurilBrick	9	lotr:gulduril_numenorean_brick	placeholder	missing animated gulduril glow overlay (LOTRTileEntityGulduril + TESR); looks like numenorean_brick with light 11; drops numenorean_brick (itself with silk touch)
+blockOreStorage	0	lotr:copper_block	existing	registered by LOTRStorageBlocks
+blockOreStorage	1	lotr:tin_block	existing	registered by LOTRStorageBlocks
+blockOreStorage	2	lotr:bronze_block	existing	registered by LOTRArmory
+blockOreStorage	3	lotr:silver_block	existing	registered by LOTRFoodDrink
+blockOreStorage	4	lotr:mithril_block	existing	registered by LOTRStorageBlocks
+blockOreStorage	5	lotr:orc_steel_block	existing	registered by LOTRStorageBlocks
+blockOreStorage	6	lotr:quendite_block	ported	light 11
+blockOreStorage	7	lotr:dwarf_steel_block	existing	registered by LOTRStorageBlocks
+blockOreStorage	8	lotr:galvorn_block	existing	registered by LOTRArmory
+blockOreStorage	9	lotr:uruk_steel_block	existing	registered by LOTRStorageBlocks
+blockOreStorage	10	lotr:naurite_block	ported	light 7
+blockOreStorage	11	lotr:gulduril_block	ported	light 11; old animated glow overlay (TESR) not ported
+blockOreStorage	12	lotr:morgul_steel_block	existing	registered by LOTRStorageBlocks
+blockOreStorage	13	lotr:sulfur_block	ported	-
+blockOreStorage	14	lotr:saltpeter_block	ported	-
+blockOreStorage	15	lotr:blue_dwarf_steel_block	existing	registered by LOTRStorageBlocks
+blockOreStorage2	0	lotr:black_uruk_steel_block	existing	registered by LOTRStorageBlocks
+blockOreStorage2	1	lotr:elf_steel_block	existing	registered by LOTRStorageBlocks
+blockOreStorage2	2	lotr:gilded_iron_block	ported	-
+blockOreStorage2	3	lotr:salt_block	ported	recipes guarded by neoforge:registered lotr:salt (item comes with open PR #23)
+blockGem	0	lotr:topaz_block	ported	-
+blockGem	1	lotr:amethyst_block	ported	-
+blockGem	2	lotr:sapphire_block	ported	-
+blockGem	3	lotr:ruby_block	ported	-
+blockGem	4	lotr:amber_block	ported	-
+blockGem	5	lotr:diamond_block	ported	-
+blockGem	6	lotr:pearl_block	ported	recipes guarded by neoforge:registered lotr:pearl (item comes with open PR #23)
+blockGem	7	lotr:opal_block	ported	-
+blockGem	8	lotr:coral_block	ported	recipes guarded by neoforge:registered lotr:coral (item comes with open PR #23)
+blockGem	9	lotr:emerald_block	ported	-
+oreGem	0	lotr:ore_topaz	existing	registered by LOTROres
+oreGem	1	lotr:ore_amethyst	existing	registered by LOTROres
+oreGem	2	lotr:ore_sapphire	existing	registered by LOTROres
+oreGem	3	lotr:ore_ruby	existing	registered by LOTROres
+oreGem	4	lotr:ore_amber	existing	registered by LOTROres
+oreGem	5	lotr:ore_diamond	existing	registered by LOTROres
+oreGem	6	lotr:ore_opal	existing	registered by LOTROres
+oreGem	7	lotr:ore_emerald	existing	registered by LOTROres
+oreMorgulIron	0	lotr:ore_morgul_iron	existing	registered by LOTROres
+oreMorgulIron	1	lotr:ore_morgul_iron_mordor	ported	Mordor-rock variant; drops itself like the old block
+oreGulduril	0	lotr:ore_gulduril	existing	registered by LOTROres
+oreGulduril	1	lotr:ore_gulduril_mordor	ported	Mordor-rock variant; drops gulduril crystal + 2-5 xp, light 11
+scorchedStone	-	lotr:scorched_stone	ported	id fixed by the merged scorched_stone_stairs recipe
+clayTile	-	lotr:clay_tile	ported	id fixed by the merged clay_tile_stairs recipe
+clayTileDyed	0	lotr:clay_tile_dyed_white	ported	id fixed by the merged stairs recipe
+clayTileDyed	1	lotr:clay_tile_dyed_orange	ported	id fixed by the merged stairs recipe
+clayTileDyed	2	lotr:clay_tile_dyed_magenta	ported	id fixed by the merged stairs recipe
+clayTileDyed	3	lotr:clay_tile_dyed_light_blue	ported	id fixed by the merged stairs recipe
+clayTileDyed	4	lotr:clay_tile_dyed_yellow	ported	id fixed by the merged stairs recipe
+clayTileDyed	5	lotr:clay_tile_dyed_lime	ported	id fixed by the merged stairs recipe
+clayTileDyed	6	lotr:clay_tile_dyed_pink	ported	id fixed by the merged stairs recipe
+clayTileDyed	7	lotr:clay_tile_dyed_gray	ported	id fixed by the merged stairs recipe
+clayTileDyed	8	lotr:clay_tile_dyed_light_gray	ported	id fixed by the merged stairs recipe
+clayTileDyed	9	lotr:clay_tile_dyed_cyan	ported	id fixed by the merged stairs recipe
+clayTileDyed	10	lotr:clay_tile_dyed_purple	ported	id fixed by the merged stairs recipe
+clayTileDyed	11	lotr:clay_tile_dyed_blue	ported	id fixed by the merged stairs recipe
+clayTileDyed	12	lotr:clay_tile_dyed_brown	ported	id fixed by the merged stairs recipe
+clayTileDyed	13	lotr:clay_tile_dyed_green	ported	id fixed by the merged stairs recipe
+clayTileDyed	14	lotr:clay_tile_dyed_red	ported	id fixed by the merged stairs recipe
+clayTileDyed	15	lotr:clay_tile_dyed_black	ported	id fixed by the merged stairs recipe
+boneBlock	-	lotr:bone_block	ported	id fixed by the merged bone_stairs recipe
+whiteSandstone	-	lotr:white_sandstone	ported	-
+redSandstone	-	minecraft:red_sandstone	vanilla	same block as vanilla red sandstone (old pre-1.8 backport)
+goran	0	lotr:goran	placeholder	op-only flood-with-water-on-right-click debug mechanic not ported; hidden in old creative tabs
+goran	1	lotr:cargoran	placeholder	op-only flood-with-water-on-right-click debug mechanic not ported; hidden in old creative tabs
+orcPlating	0	lotr:orc_plating	ported	old random texture rotation -> random y-rotated blockstate variants
+orcPlating	1	lotr:rusted_orc_plating	ported	old random texture rotation -> random y-rotated blockstate variants
+remains	-	lotr:remains	ported	drops 1-4 MARSH_REMAINS items via loot table (bones, skull, nuggets); silver coins/ancient item parts and the mine-remains achievement omitted (not ported yet), no fortune bonus
+mordorGravel	-	lotr:mordor_gravel	ported	old LOTRBlockGravel extends plain Block (not BlockFalling): kept non-falling; shovel, needs tool like old rock material
+Gravel	-	lotr:gravel	ported	old LOTRBlockGravel extends plain Block (not BlockFalling): kept non-falling; shovel, needs tool like old rock material; lotr:gravel is a separate block from minecraft:gravel
+obsidianGravel	-	lotr:obsidian_gravel	ported	old LOTRBlockGravel extends plain Block (not BlockFalling): kept non-falling; shovel, needs tool like old rock material
+whiteSand	-	lotr:white_sand	ported	ColoredFallingBlock; smelts to glass via minecraft:smelts_to_glass
+redClay	-	lotr:red_clay	ported	drops 4 lotr:red_clay_ball (itself with silk touch) like vanilla clay
+daub	-	lotr:wattle_and_daub	ported	connected-texture border baked into one texture (isolated-block look)
+termiteMound	1	lotr:termite_mound	ported	recipe guarded by neoforge:registered lotr:termite (item comes with open PR #23)
+termiteMound	0	lotr:infested_termite_mound	placeholder	missing termite spawning on break/explosion (no termite entity yet); drops nothing, termite_mound with silk touch
+quagmire	-	lotr:quagmire	ported	WebBlock: no collision, entities get stuck (old setInWeb); old spider-specific quag state not ported
+wasteBlock	-	lotr:waste_block	ported	14px collision, speedFactor 0.4, fire burns forever on top (infiniburn tag), random texture variants
+glass	-	lotr:fine_glass	ported	TransparentBlock; drops only with silk touch like the old BlockGlass
+glassPane	-	lotr:fine_glass_pane	ported	IronBarsBlock pane; drops only with silk touch
+stainedGlass	0	lotr:white_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	1	lotr:orange_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	2	lotr:magenta_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	3	lotr:light_blue_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	4	lotr:yellow_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	5	lotr:lime_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	6	lotr:pink_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	7	lotr:gray_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	8	lotr:light_gray_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	9	lotr:cyan_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	10	lotr:purple_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	11	lotr:blue_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	12	lotr:brown_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	13	lotr:green_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	14	lotr:red_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlass	15	lotr:black_fine_glass	ported	StainedGlassBlock; silk touch only
+stainedGlassPane	0	lotr:white_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	1	lotr:orange_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	2	lotr:magenta_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	3	lotr:light_blue_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	4	lotr:yellow_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	5	lotr:lime_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	6	lotr:pink_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	7	lotr:gray_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	8	lotr:light_gray_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	9	lotr:cyan_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	10	lotr:purple_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	11	lotr:blue_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	12	lotr:brown_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	13	lotr:green_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	14	lotr:red_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+stainedGlassPane	15	lotr:black_fine_glass_pane	ported	StainedGlassPaneBlock; silk touch only
+webUngoliant	-	lotr:web_of_ungoliant	ported	WebBlock (vanilla cobweb behaviour), hardness 2; drops string, itself with shears/silk touch
+stalactite	0	lotr:stalactite	ported	hangs from a solid face, breaks without it; no drip particles
+stalactite	1	lotr:stalagmite	ported	stands on a solid face, extra fall damage (pointed dripstone formula); no drip particles
+stalactiteIce	0	lotr:ice_stalactite	ported	hangs from a solid face, breaks without it; no drip particles
+stalactiteIce	1	lotr:ice_stalagmite	ported	stands on a solid face, extra fall damage (pointed dripstone formula); no drip particles
+stalactiteObsidian	0	lotr:obsidian_stalactite	ported	hangs from a solid face, breaks without it; no drip particles
+stalactiteObsidian	1	lotr:obsidian_stalagmite	ported	stands on a solid face, extra fall damage (pointed dripstone formula); no drip particles
+treasureCopper	-	lotr:copper_treasure_pile	ported	SnowLayerBlock-based 8 layers (stack by placing more), drops one pile item per layer; no falling, vanilla chain sound instead of the custom treasure sounds; pile-merging recipe -> 8 piles = 4 ingots
+treasureSilver	-	lotr:silver_treasure_pile	ported	SnowLayerBlock-based 8 layers (stack by placing more), drops one pile item per layer; no falling, vanilla chain sound instead of the custom treasure sounds; pile-merging recipe -> 8 piles = 4 ingots
+treasureGold	-	lotr:gold_treasure_pile	ported	SnowLayerBlock-based 8 layers (stack by placing more), drops one pile item per layer; no falling, vanilla chain sound instead of the custom treasure sounds; pile-merging recipe -> 8 piles = 4 ingots

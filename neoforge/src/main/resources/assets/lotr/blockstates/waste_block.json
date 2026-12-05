@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "lotr:block/waste_block_0"
+      },
+      {
+        "model": "lotr:block/waste_block_1"
+      },
+      {
+        "model": "lotr:block/waste_block_2"
+      },
+      {
+        "model": "lotr:block/waste_block_3"
+      },
+      {
+        "model": "lotr:block/waste_block_4"
+      },
+      {
+        "model": "lotr:block/waste_block_5"
+      },
+      {
+        "model": "lotr:block/waste_block_6"
+      },
+      {
+        "model": "lotr:block/waste_block_7"
+      }
+    ]
+  }
+}

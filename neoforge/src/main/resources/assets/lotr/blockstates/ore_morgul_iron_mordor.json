@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "lotr:block/ore_morgul_iron_mordor"
+    }
+  }
+}

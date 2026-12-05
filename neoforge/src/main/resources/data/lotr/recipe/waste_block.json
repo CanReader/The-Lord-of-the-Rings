@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "minecraft:rotten_flesh",
+    "Y": "minecraft:dirt",
+    "Z": "#c:bones"
+  },
+  "pattern": [
+    "XY",
+    "YZ"
+  ],
+  "result": {
+    "count": 4,
+    "id": "lotr:waste_block"
+  }
+}
