@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "lotr:mug",
+    [
+      "minecraft:apple",
+      "lotr:apple_green"
+    ],
+    [
+      "minecraft:apple",
+      "lotr:apple_green"
+    ]
+  ],
+  "result": {
+    "id": "lotr:mug_apple_juice"
+  }
+}
