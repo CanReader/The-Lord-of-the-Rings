@@ -9,6 +9,13 @@
     "lotr:beech_leaves",
     "lotr:holly_leaves",
     "lotr:banana_leaves",
-    "lotr:mirk_oak_red_leaves"
+    "lotr:mirk_oak_red_leaves",
+    "lotr:thatch_flooring",
+    "lotr:blueberry_bush",
+    "lotr:blackberry_bush",
+    "lotr:raspberry_bush",
+    "lotr:cranberry_bush",
+    "lotr:elderberry_bush",
+    "lotr:wildberry_bush"
   ]
 }

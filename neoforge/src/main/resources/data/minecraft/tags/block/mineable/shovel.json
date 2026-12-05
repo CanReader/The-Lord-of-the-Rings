@@ -1,5 +1,12 @@
 {
   "values": [
-    "lotr:mordor_dirt"
+    "lotr:mordor_dirt",
+    "lotr:elvengrass",
+    "lotr:jungle_mud",
+    "lotr:barren_jungle_mud",
+    "lotr:jungle_grass",
+    "lotr:jungle_mud_farmland",
+    "lotr:dirt_path",
+    "lotr:jungle_mud_path"
   ]
 }
