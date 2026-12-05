@@ -1,0 +1,73 @@
+{
+  "textures": {
+    "particle": "lotr:block/ceramic_plate_top",
+    "ceramic_plate_base": "lotr:block/ceramic_plate_base",
+    "ceramic_plate_top": "lotr:block/ceramic_plate_top"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        1,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#ceramic_plate_base"
+        },
+        "up": {
+          "texture": "#ceramic_plate_base"
+        },
+        "north": {
+          "texture": "#ceramic_plate_base"
+        },
+        "south": {
+          "texture": "#ceramic_plate_base"
+        },
+        "west": {
+          "texture": "#ceramic_plate_base"
+        },
+        "east": {
+          "texture": "#ceramic_plate_base"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        1,
+        2
+      ],
+      "to": [
+        14,
+        2,
+        14
+      ],
+      "faces": {
+        "down": {
+          "texture": "#ceramic_plate_base"
+        },
+        "up": {
+          "texture": "#ceramic_plate_top"
+        },
+        "north": {
+          "texture": "#ceramic_plate_top"
+        },
+        "south": {
+          "texture": "#ceramic_plate_top"
+        },
+        "west": {
+          "texture": "#ceramic_plate_top"
+        },
+        "east": {
+          "texture": "#ceramic_plate_top"
+        }
+      }
+    }
+  ]
+}

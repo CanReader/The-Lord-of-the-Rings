@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": "minecraft:milk_bucket",
+    "C": "minecraft:sugar",
+    "D": "minecraft:wheat",
+    "B": "lotr:lemon"
+  },
+  "pattern": [
+    "AAA",
+    "BCB",
+    "DDD"
+  ],
+  "result": {
+    "id": "lotr:lemon_cake"
+  }
+}

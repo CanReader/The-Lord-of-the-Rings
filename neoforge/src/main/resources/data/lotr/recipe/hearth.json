@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "#minecraft:coals",
+    "Y": "minecraft:brick"
+  },
+  "pattern": [
+    "XXX",
+    "YYY"
+  ],
+  "result": {
+    "id": "lotr:hearth",
+    "count": 3
+  }
+}

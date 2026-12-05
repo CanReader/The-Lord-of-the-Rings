@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/elven_crafting_table_side",
+    "down": "lotr:block/planks_mallorn",
+    "up": "lotr:block/elven_crafting_table_top",
+    "north": "lotr:block/elven_crafting_table_side",
+    "south": "lotr:block/elven_crafting_table_side",
+    "east": "lotr:block/elven_crafting_table_side",
+    "west": "lotr:block/elven_crafting_table_side"
+  }
+}

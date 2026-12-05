@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": "minecraft:iron_ingot",
+    "Y": "minecraft:stick",
+    "Z": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "X X",
+    "YXY",
+    "ZZZ"
+  ],
+  "result": {
+    "id": "lotr:unsmeltery"
+  }
+}

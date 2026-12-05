@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "particle": "lotr:block/ore_storage_silver",
+    "ore_storage_silver": "lotr:block/ore_storage_silver"
+  },
+  "elements": [
+    {
+      "from": [
+        6.125,
+        0,
+        6.125
+      ],
+      "to": [
+        9.875,
+        6.75,
+        9.875
+      ],
+      "faces": {
+        "down": {
+          "texture": "#ore_storage_silver"
+        },
+        "up": {
+          "texture": "#ore_storage_silver"
+        },
+        "north": {
+          "texture": "#ore_storage_silver"
+        },
+        "south": {
+          "texture": "#ore_storage_silver"
+        },
+        "west": {
+          "texture": "#ore_storage_silver"
+        },
+        "east": {
+          "texture": "#ore_storage_silver"
+        }
+      }
+    }
+  ]
+}

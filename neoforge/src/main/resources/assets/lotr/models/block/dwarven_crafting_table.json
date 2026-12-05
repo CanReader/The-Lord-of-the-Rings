@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "lotr:block/dwarven_crafting_table_side1",
+    "down": "lotr:block/brick_dwarven",
+    "up": "lotr:block/dwarven_crafting_table_top",
+    "north": "lotr:block/dwarven_crafting_table_side1",
+    "south": "lotr:block/dwarven_crafting_table_side1",
+    "east": "lotr:block/dwarven_crafting_table_side0",
+    "west": "lotr:block/dwarven_crafting_table_side0"
+  }
+}
