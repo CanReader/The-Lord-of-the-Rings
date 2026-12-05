@@ -1367,5 +1367,8 @@
   "item.lotr.crossbow_bolt": "Samostrelska Strijela",
   "item.lotr.throwing_axe_dwarven": "Patuljačka Bacajuća Sjekirica",
   "item.lotr.sling": "Praćka",
-  "item.lotr.pebble": "Kamenčić"
+  "item.lotr.pebble": "Kamenčić",
+  "entity.lotr.butterfly": "Leptir",
+  "entity.lotr.midges": "Mušice",
+  "entity.lotr.crocodile": "Krokodil"
 }

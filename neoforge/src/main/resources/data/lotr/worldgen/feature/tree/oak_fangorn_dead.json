@@ -1,0 +1,8 @@
+{
+  "type": "lotr:fangorn",
+  "wood": "minecraft:oak_log",
+  "leaves": "minecraft:oak_leaves",
+  "options": [
+    "no_leaves"
+  ]
+}

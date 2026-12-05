@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": {
+      "type": "lotr:desert",
+      "wood": "lotr:mango_log",
+      "leaves": "lotr:mango_leaves"
+    },
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.33333334,
+      "feature": {
+        "feature": {
+          "type": "lotr:olive",
+          "wood": "lotr:mango_log",
+          "leaves": "lotr:mango_leaves"
+        },
+        "placement": []
+      }
+    }
+  ]
+}

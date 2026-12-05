@@ -1,0 +1,8 @@
+{
+  "type": "lotr:mirk_oak",
+  "wood": "lotr:green_oak_log",
+  "leaves": "lotr:green_oak_leaves",
+  "min_height": 25,
+  "max_height": 45,
+  "trunk_width": 2
+}

@@ -1,0 +1,5 @@
+{
+  "type": "lotr:party",
+  "wood": "minecraft:dark_oak_log",
+  "leaves": "minecraft:dark_oak_leaves"
+}

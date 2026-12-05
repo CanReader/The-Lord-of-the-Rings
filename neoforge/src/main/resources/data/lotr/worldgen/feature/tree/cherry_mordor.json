@@ -1,0 +1,8 @@
+{
+  "type": "lotr:party",
+  "wood": "lotr:cherry_log",
+  "leaves": "lotr:cherry_leaves",
+  "options": [
+    "no_restrictions"
+  ]
+}

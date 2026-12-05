@@ -1,0 +1,6 @@
+{
+  "type": "lotr:willow",
+  "options": [
+    "needs_water"
+  ]
+}

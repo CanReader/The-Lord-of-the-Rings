@@ -1,94 +1,94 @@
 old_field	meta	new_id	status	note
 fruitWood	0	apple_log	ported	RotatedPillarBlock; log->planks recipe
 fruitLeaves	0	apple_leaves	ported	LeavesBlock; sapling chance 1/20; drops minecraft:apple/lotr:apple_green 1/16
-fruitSapling	0	apple_sapling	ported	SaplingBlock growing oak-shaped lotr:apple_tree (old custom tree shape not ported)
+fruitSapling	0	apple_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: apple
 fruitWood	1	pear_log	ported	RotatedPillarBlock; log->planks recipe
 fruitLeaves	1	pear_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:pear 1/16
-fruitSapling	1	pear_sapling	ported	SaplingBlock growing oak-shaped lotr:pear_tree (old custom tree shape not ported)
+fruitSapling	1	pear_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: pear
 fruitWood	2	cherry_log	ported	RotatedPillarBlock; log->planks recipe
 fruitLeaves	2	cherry_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:cherry 1/8
-fruitSapling	2	cherry_sapling	ported	SaplingBlock growing oak-shaped lotr:cherry_tree (old custom tree shape not ported)
+fruitSapling	2	cherry_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: cherry
 fruitWood	3	mango_log	ported	RotatedPillarBlock; log->planks recipe
 fruitLeaves	3	mango_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:mango 1/16
-fruitSapling	3	mango_sapling	ported	SaplingBlock growing oak-shaped lotr:mango_tree (old custom tree shape not ported)
+fruitSapling	3	mango_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: mango
 wood3	0	maple_log	ported	RotatedPillarBlock; log->planks recipe
 leaves3	0	maple_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling3	0	maple_sapling	ported	SaplingBlock growing oak-shaped lotr:maple_tree (old custom tree shape not ported)
+sapling3	0	maple_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 3x3 -> maple_party, else maple (1 in 10 maple_large)
 wood3	1	larch_log	ported	RotatedPillarBlock; log->planks recipe
 leaves3	1	larch_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling3	1	larch_sapling	ported	SaplingBlock growing oak-shaped lotr:larch_tree (old custom tree shape not ported)
+sapling3	1	larch_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: larch
 wood3	2	date_palm_log	ported	RotatedPillarBlock; log->planks recipe
 leaves3	2	date_palm_leaves	ported	LeavesBlock; sapling chance 1/15
-sapling3	2	date_palm_sapling	ported	SaplingBlock growing oak-shaped lotr:date_palm_tree (old custom tree shape not ported)
+sapling3	2	date_palm_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: date_palm
 wood3	3	mangrove_log	ported	RotatedPillarBlock; log->planks recipe
 leaves3	3	mangrove_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling3	3	mangrove_sapling	ported	SaplingBlock growing oak-shaped lotr:mangrove_tree (old custom tree shape not ported)
+sapling3	3	mangrove_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: mangrove
 wood4	0	chestnut_log	ported	RotatedPillarBlock; log->planks recipe
 leaves4	0	chestnut_leaves	ported	LeavesBlock; sapling chance 1/20; chestnut 1/20 (fortune-scaled)
-sapling4	0	chestnut_sapling	ported	SaplingBlock growing oak-shaped lotr:chestnut_tree (old custom tree shape not ported)
+sapling4	0	chestnut_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 3x3 -> chestnut_party, else chestnut (1 in 10 chestnut_large)
 wood4	1	baobab_log	ported	RotatedPillarBlock; log->planks recipe
 leaves4	1	baobab_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling4	1	baobab_sapling	ported	SaplingBlock growing oak-shaped lotr:baobab_tree (old custom tree shape not ported)
+sapling4	1	baobab_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: baobab
 wood4	2	cedar_log	ported	RotatedPillarBlock; log->planks recipe
 leaves4	2	cedar_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling4	2	cedar_sapling	ported	SaplingBlock growing oak-shaped lotr:cedar_tree (old custom tree shape not ported)
+sapling4	2	cedar_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: cedar
 wood4	3	fir_log	ported	RotatedPillarBlock; log->planks recipe
 leaves4	3	fir_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling4	3	fir_sapling	ported	SaplingBlock growing oak-shaped lotr:fir_tree (old custom tree shape not ported)
+sapling4	3	fir_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: fir
 wood5	0	pine_log	ported	RotatedPillarBlock; log->planks recipe
 leaves5	0	pine_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling5	0	pine_sapling	ported	SaplingBlock growing oak-shaped lotr:pine_tree (old custom tree shape not ported)
+sapling5	0	pine_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: pine
 wood5	1	lemon_log	ported	RotatedPillarBlock; log->planks recipe
 leaves5	1	lemon_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:lemon 1/16
-sapling5	1	lemon_sapling	ported	SaplingBlock growing oak-shaped lotr:lemon_tree (old custom tree shape not ported)
+sapling5	1	lemon_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: lemon
 wood5	2	orange_log	ported	RotatedPillarBlock; log->planks recipe
 leaves5	2	orange_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:orange 1/16
-sapling5	2	orange_sapling	ported	SaplingBlock growing oak-shaped lotr:orange_tree (old custom tree shape not ported)
+sapling5	2	orange_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: orange
 wood5	3	lime_log	ported	RotatedPillarBlock; log->planks recipe
 leaves5	3	lime_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:lime 1/16
-sapling5	3	lime_sapling	ported	SaplingBlock growing oak-shaped lotr:lime_tree (old custom tree shape not ported)
+sapling5	3	lime_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: lime
 wood6	0	mahogany_log	ported	RotatedPillarBlock; log->planks recipe
 leaves6	0	mahogany_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling6	0	mahogany_sapling	ported	SaplingBlock growing oak-shaped lotr:mahogany_tree (old custom tree shape not ported)
+sapling6	0	mahogany_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: mahogany
 wood6	1	willow_log	ported	RotatedPillarBlock; log->planks recipe
 leaves6	1	willow_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling6	1	willow_sapling	ported	SaplingBlock growing oak-shaped lotr:willow_tree (old custom tree shape not ported)
+sapling6	1	willow_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: willow
 wood6	2	cypress_log	ported	RotatedPillarBlock; log->planks recipe
 leaves6	2	cypress_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling6	2	cypress_sapling	ported	SaplingBlock growing oak-shaped lotr:cypress_tree (old custom tree shape not ported)
+sapling6	2	cypress_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 2x2 -> cypress_large, else cypress
 wood6	3	olive_log	ported	RotatedPillarBlock; log->planks recipe
 leaves6	3	olive_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:olive 1/10
-sapling6	3	olive_sapling	ported	SaplingBlock growing oak-shaped lotr:olive_tree (old custom tree shape not ported)
+sapling6	3	olive_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 2x2 -> olive_large, else olive
 wood7	0	aspen_log	ported	RotatedPillarBlock; log->planks recipe
 leaves7	0	aspen_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling7	0	aspen_sapling	ported	SaplingBlock growing oak-shaped lotr:aspen_tree (old custom tree shape not ported)
+sapling7	0	aspen_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 2x2 -> aspen_large, else aspen
 wood7	1	green_oak_log	ported	RotatedPillarBlock; log->planks recipe
 leaves7	1	green_oak_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling7	1	green_oak_sapling	ported	SaplingBlock growing oak-shaped lotr:green_oak_tree (old custom tree shape not ported)
+sapling7	1	green_oak_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 3x3 -> green_oak_large, else green_oak
 wood7	2	lairelosse_log	ported	RotatedPillarBlock; log->planks recipe
 leaves7	2	lairelosse_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling7	2	lairelosse_sapling	ported	SaplingBlock growing oak-shaped lotr:lairelosse_tree (old custom tree shape not ported)
+sapling7	2	lairelosse_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 2x2 -> lairelosse_large, else lairelosse
 wood7	3	almond_log	ported	RotatedPillarBlock; log->planks recipe
 leaves7	3	almond_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:almond 1/12
-sapling7	3	almond_sapling	ported	SaplingBlock growing oak-shaped lotr:almond_tree (old custom tree shape not ported)
+sapling7	3	almond_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: almond
 wood8	0	plum_log	ported	RotatedPillarBlock; log->planks recipe
 leaves8	0	plum_leaves	ported	LeavesBlock; sapling chance 1/20; drops lotr:plum 1/16
-sapling8	0	plum_sapling	ported	SaplingBlock growing oak-shaped lotr:plum_tree (old custom tree shape not ported)
+sapling8	0	plum_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: plum
 wood8	1	redwood_log	ported	RotatedPillarBlock; log->planks recipe
 leaves8	1	redwood_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling8	1	redwood_sapling	ported	SaplingBlock growing oak-shaped lotr:redwood_tree (old custom tree shape not ported)
+sapling8	1	redwood_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 5x5 -> redwood_5, 4x4 -> redwood_4, 3x3 -> redwood_3, 2x2 -> redwood_2, else redwood
 wood8	2	pomegranate_log	ported	RotatedPillarBlock; log->planks recipe
 leaves8	2	pomegranate_leaves	ported	LeavesBlock; sapling chance 1/20; pomegranate 1/16 (fortune-scaled)
-sapling8	2	pomegranate_sapling	ported	SaplingBlock growing oak-shaped lotr:pomegranate_tree (old custom tree shape not ported)
+sapling8	2	pomegranate_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: pomegranate
 wood8	3	palm_log	ported	RotatedPillarBlock; log->planks recipe
 leaves8	3	palm_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling8	3	palm_sapling	ported	SaplingBlock growing oak-shaped lotr:palm_tree (old custom tree shape not ported)
+sapling8	3	palm_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: palm
 wood9	0	dragonblood_log	ported	RotatedPillarBlock; log->planks recipe
 leaves9	0	dragonblood_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling9	0	dragonblood_sapling	ported	SaplingBlock growing oak-shaped lotr:dragonblood_tree (old custom tree shape not ported)
+sapling9	0	dragonblood_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 5x5 -> dragonblood_huge, 3x3 -> dragonblood_large, else dragonblood
 wood9	1	kanuka_log	ported	RotatedPillarBlock; log->planks recipe
 leaves9	1	kanuka_leaves	ported	LeavesBlock; sapling chance 1/20
-sapling9	1	kanuka_sapling	ported	SaplingBlock growing oak-shaped lotr:kanuka_tree (old custom tree shape not ported)
+sapling9	1	kanuka_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: kanuka
 rottenLog	0	rotten_log	ported	RotatedPillarBlock; log->planks recipe
 planks3	0	plum_planks	ported	plain block, hardness 2 / resistance 5
 planks3	1	redwood_planks	ported	plain block, hardness 2 / resistance 5
@@ -106,21 +106,21 @@ wood2	1	beech_log	existing	LOTRWood
 wood2	2	holly_log	existing	LOTRWood
 wood2	3	banana_log	existing	LOTRWood
 leaves	0	shire_pine_leaves	existing	LOTRWood
-sapling	0	shire_pine_sapling	existing	LOTRWood
+sapling	0	shire_pine_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: shire_pine
 leaves	1	mallorn_leaves	existing	LOTRWood
-sapling	1	mallorn_sapling	existing	LOTRWood
+sapling	1	mallorn_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 5x5 on elvengrass -> mallorn_extreme_sapling, 3x3 -> mallorn_party, plus-shaped 5 -> mallorn_boughs, else mallorn
 leaves	2	mirk_oak_leaves	existing	LOTRWood
-sapling	2	mirk_oak_sapling	existing	LOTRWood
+sapling	2	mirk_oak_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 3x3 -> mirk_oak_large, else mirk_oak
 leaves	3	mirk_oak_red_leaves	existing	LOTRWood
-sapling	3	mirk_oak_red_sapling	existing	LOTRWood
+sapling	3	mirk_oak_red_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 3x3 -> red_oak_large, else red_oak
 leaves2	0	lebethron_leaves	existing	LOTRWood
-sapling2	0	lebethron_sapling	existing	LOTRWood
+sapling2	0	lebethron_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 3x3 -> lebethron_party, else lebethron (1 in 10 lebethron_large)
 leaves2	1	beech_leaves	existing	LOTRWood
-sapling2	1	beech_sapling	existing	LOTRWood
+sapling2	1	beech_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 3x3 -> beech_party, else beech (1 in 10 beech_large)
 leaves2	2	holly_leaves	existing	LOTRWood
-sapling2	2	holly_sapling	existing	LOTRWood
+sapling2	2	holly_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: 2x2 -> holly_large, else holly
 leaves2	3	banana_leaves	existing	LOTRWood
-sapling2	3	banana_sapling	existing	LOTRWood
+sapling2	3	banana_sapling	ported	LOTRTreesSapling grows lotr:tree/<type> like the old growTree: banana
 planks	0	shire_pine_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
 planks	1	mallorn_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag
 planks	2	mirk_oak_planks	existing	LOTRBuildingBlocks; added to minecraft:planks tag

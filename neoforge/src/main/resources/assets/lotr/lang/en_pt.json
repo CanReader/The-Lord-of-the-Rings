@@ -545,7 +545,7 @@
   "lotr.gui.options": "Methods",
   "lotr.gui.map.title": "Chart o' yer' Course",
   "lotr.gui.map.tp": "Press '%s' to travel here with all speed",
-  "lotr.gui.map.customWaypoint.allUsed.1": "All %d points on yer' chart be written",
+  "lotr.gui.map.customWaypoint.allUsed.1": "All %s points on yer' chart be written",
   "lotr.gui.map.customWaypoint.allUsed.2": "Delete several o' yer' points",
   "lotr.gui.map.customWaypoint.create.1": "Custom waypoint name:",
   "lotr.gui.map.customWaypoint.create.2": "Press %s to create waypoint",
@@ -1284,5 +1284,6 @@
   "item.lotr.iron_crossbow": "Crossbow o' Steel",
   "item.lotr.mithril_crossbow": "Crossbow o' True-Silver",
   "item.lotr.crossbow_bolt": "Bolt o' Crossbows",
-  "item.lotr.throwing_axe_dwarven": "Boardin' Axe o' the Dwarves"
+  "item.lotr.throwing_axe_dwarven": "Boardin' Axe o' the Dwarves",
+  "entity.lotr.crebain": "Crebain"
 }

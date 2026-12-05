@@ -1,0 +1,8 @@
+{
+  "type": "lotr:cedar",
+  "wood": "lotr:mahogany_log",
+  "leaves": "lotr:mahogany_leaves",
+  "options": [
+    "hanging_leaves"
+  ]
+}

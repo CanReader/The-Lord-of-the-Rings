@@ -1,0 +1,7 @@
+{
+  "type": "lotr:palm",
+  "wood": "lotr:palm_log",
+  "leaves": "lotr:palm_leaves",
+  "min_height": 6,
+  "max_height": 11
+}

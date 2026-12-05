@@ -1,0 +1,6 @@
+{
+  "type": "lotr:dragonblood",
+  "min_height": 8,
+  "max_height": 16,
+  "trunk_width": 2
+}

@@ -1,0 +1,6 @@
+{
+  "type": "lotr:fangorn",
+  "wood": "minecraft:jungle_log",
+  "leaves": "minecraft:jungle_leaves",
+  "height_factor": 1.5
+}

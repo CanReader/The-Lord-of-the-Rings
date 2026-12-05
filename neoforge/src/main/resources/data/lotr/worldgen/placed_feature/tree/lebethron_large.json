@@ -1,0 +1,12 @@
+{
+  "feature": "lotr:tree/lebethron_large",
+  "placement": [
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:would_survive",
+        "state": "lotr:lebethron_sapling"
+      }
+    }
+  ]
+}
