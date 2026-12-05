@@ -7005,5 +7005,10 @@
   "item.lotr.mutton_cooked": "Cooked Mutton",
   "item.lotr.deer_raw": "Raw Venison",
   "item.lotr.deer_cooked": "Cooked Venison",
-  "item.lotr.olive_bread": "Olive Bread"
+  "item.lotr.olive_bread": "Olive Bread",
+  "item.lotr.sword_mithril": "Mithril Sword",
+  "item.lotr.pickaxe_mithril": "Mithril Pickaxe",
+  "item.lotr.axe_mithril": "Mithril Axe",
+  "item.lotr.shovel_mithril": "Mithril Shovel",
+  "item.lotr.hoe_mithril": "Mithril Hoe"
 }
